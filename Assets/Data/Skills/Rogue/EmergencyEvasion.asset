@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3dacdeac4da10468ccf41f3d292f2c, type: 3}
+  m_Name: EmergencyEvasion
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.UISkillData
+  skillId: rogue.emergencyevasion
+  displayName: Emergency Evasion
+  icon: {fileID: 21300000, guid: e8fcfc83dea3c9b43b06f62c7f89e324, type: 3}
+  description: Heighten your evasion.
+  skillClass: 3
+  kind: 0
+  requiredLevel: 1
+  skillPointCost: 1
+  prerequisites: []
+  anyPrerequisites:
+  - {fileID: 11400000, guid: 1e283aadaceb075418babb54586071de, type: 2}
+  - {fileID: 11400000, guid: 023f6f4923db63a4a8c4d430c1135623, type: 2}
+  treePointsRequired: 6
+  replaces: {fileID: 0}
+  anyWeapon: 1
+  effect: 10
+  power: 0
+  range: 0
+  manaCost: 16
+  cooldownTurns: 10
+  previewOnly: 0
+  previewEffect: {fileID: 6690858014554809941, guid: 0ff1bcac40b34dde9292220f4c40f68c, type: 3}
+  previewColor: {r: 0.82, g: 0.62, b: 1, a: 1}
+  areaRadius: 0
+  previewHits: 1
+  fireball: {fileID: 0}
+  frost: {fileID: 0}
+  weaponSkill:
+    warriorAction: 0
+    stunTurns: 0
+    buffTurns: 3
+    healthBonusPercent: 30
+    damageReductionPercent: 50
+    warriorSword: {fileID: 0}
+    warriorShield: {fileID: 0}
+    buffFrames:
+    - {fileID: 3171972827462539587, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 5363536553375973366, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -3755655068633323426, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 6392302218099003730, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -7230922632723711517, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 8908361121404800313, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -7408886261593333991, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 6243517973362129543, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -8346141264578712829, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 7724028789636353274, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 92972839890463020, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -8459664742540293258, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -8770096385191042197, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 2362323543159121241, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 5554548586531537088, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: 4981192585953637600, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -7603268986833681940, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    - {fileID: -7394147572084730108, guid: 035961f5f3d54b44e990a1ad59907b7f, type: 3}
+    smokeFrames: []
+    smokeTurns: 2
+    smokeAccuracyPenalty: 30
+    warriorSequenceEffect: {fileID: 0}
+    warriorSequenceImpactTime: 0
+    shape: 0
+    hits: 1
+    requiredWeapon: 1
+    pushOnHit: 0
+    interruptWindUp: 0
+    manaRestoreOnHit: 0
+    primaryAttribute: 1
+    primaryPercentPerPoint: 1.3
+    swingEffect: {fileID: 1523896328166545244, guid: d17a92e5eae02145a215011ef9318807, type: 3}
+    movementEffect: {fileID: 0}
+    swingAtTarget: 1
+    swingOffset: 0.6
+    projectileEffect: {fileID: 0}
+    projectileFromSky: 0
+    impactEffect: {fileID: 6690858014554809941, guid: 2397c6a1ef7cc434384fe87a15b61893, type: 3}
+    alternatingImpactEffects: []
+    orientImpactToAttack: 0
+    impactAtTargetNeck: 0
+    guaranteedHit: 0
+    guaranteedCritical: 0
+    targetWindupEffect: {fileID: 0}
+    impactHoldExtra: 0
+    impactShakeDistance: 0
+    impactShakeDuration: 0
+    swingOnceAround: 0
+    tint: {r: 0.82, g: 0.62, b: 1, a: 1}
+    impactDelay: 0.21176471
+    hitInterval: 0.2
+    recoveryDelay: 0.35
+    finisherMultiplier: 1
+    finisherSwingEffect: {fileID: 0}
+    finisherImpactEffect: {fileID: 0}
+    finisherImpactDelay: 0
+    combo:
+      enabled: 0
+      intervals:
+      - 0.06
+      - 0.05
+      - 0.04
+      - 0.1
+      slashColor: {r: 0.72, g: 0.55, b: 1, a: 1}
+      slashLength: 0.95
+      growToward: 1.35
+      slashTilt: 40
+      angleJitter: 12
+      slashHeight: 0.3
+      slashLife: 0.12
+      finisherLength: 1.7
+      finisherLife: 0.24
+      hitStop: 0
+      finisherHitStop: 0.05
+      finisherShake: 0.12
+      finisherShakeTime: 0.2
+      afterimageFromHit: 2
+      afterimageLife: 0.15
+      showTotal: 1
+      sparks: 0
+    flourish:
+      preStrikeGlint: 0
+      groundCrack: 0
+      afterimageTrail: 0
+      swapTrail: 0
+      color: {r: 1, g: 0.86, b: 0.45, a: 1}
+    extra: 0
+    fanPierces: 0
+    chainTargets: 4
+    chainJumpRange: 2
+    statusTurns: 0
+    accuracyBonus: 0
+    armorReductionPercent: 0
+    exposedBonusPercent: 0
+    lowHealthBonusPercent: 0
+    lowHealthThreshold: 0
+    venomBurstPercent: 0
+    moveSteps: 0
+    charges: 0
+    poisonDamage: 0
+    statusEffect: {fileID: 0}
+    armorIgnorePercent: 0
+    dodgeBonusPercent: 15
+    lifestealPercent: 20
+  element: 0
+  passive: 0
+  guardPercent: 0
+  armorBreakPercent: 0
+  armorBreakTurns: 0
+  isTestData: 1

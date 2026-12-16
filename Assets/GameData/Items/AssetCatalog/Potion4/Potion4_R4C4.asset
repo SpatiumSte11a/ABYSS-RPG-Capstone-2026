@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Potion4_R4C4
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uD478\uB978 \uB9C8\uB098 \uBB3C\uC57D (\uAC01\uC9C4 \uBCD1, \uC911)"
+  icon: {fileID: -1970895115164267567, guid: 72ffb0bf91e280544a66f805154ba09e, type: 3}
+  description: Restores 64 MP immediately.
+  category: 0
+  maxStack: 99
+  equipment: {fileID: 0}
+  materialSalePrice: 0
+  healAmount: 0
+  manaAmount: 64
+  potionBuff: 0
+  potionBuffPercent: 0
+  potionBuffTurns: 10
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0
+  raisesAttribute: 0
+  bookAttribute: 0
+  bookAttributeAmount: 1
+  bookSkillPoints: 0
+  resetsSkills: 0

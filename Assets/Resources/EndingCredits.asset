@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e3c1a9b5d2f4c6a8e0b1d3f5a7c9e21, type: 3}
+  m_Name: EndingCredits
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.EndingCreditsSettings
+  winTitle: WIN
+  winMessage: Thank you for playing!
+  gameTitle: ABYSS RPG
+  sections:
+  - heading: DEVELOPMENT TEAM
+    names:
+    - Pak Denis
+    - Cho Hyeongwoo
+    - Heo Jongin
+    - Yoon Taehoon
+  - heading: ADVISORS
+    names:
+    - "Song Minseok \u2014 Professor"
+    - "Lee Sunwoo \u2014 Mentor"
+  - heading: PLAYTESTERS
+    names:
+    - Wi-Fi4ik
+    - willywonka
+    - ArthasEdit
+    - "\u0411\u0435\u0437\u0437\u0443\u0431\u044B\u0439 \u0410\u0440\u0442\u0438\u0448\u043E\u043A"
+    - limlishk.
+    - Nesh
+    - talialik
+    - CherrySweetPie
+    - linxhaze
+    - arql1s
+    - He6orpycmum
+    - Masya
+    - Shiawase
+    - Whyskeyk
+    - Confil
+    - Lee Ji-Min
+  thanksMessage: A heartfelt thank you to everyone who supported us throughout development.
+  footerLines:
+  - https://spatiumstella.itch.io/abyss-rpg
+  creditsScrollSpeed: 70
+  logScrollSpeed: 60
+  speedUpMultiplier: 4

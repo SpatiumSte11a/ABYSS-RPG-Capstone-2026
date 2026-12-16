@@ -1,0 +1,986 @@
+# ABYSS character, shop and reforge UI
+re:Physical\ attack  ([+\-]?[\d.]+%?|—)	물리 공격력  $1
+re:Magic\ attack  ([+\-]?[\d.]+%?|—)	마법 공격력  $1
+re:Magic\ power  ([+\-]?[\d.]+%?|—)	마법 위력  $1
+re:Accuracy  ([+\-]?[\d.]+%?|—)	명중률  $1
+re:Evasion  ([+\-]?[\d.]+%?|—)	회피율  $1
+re:Critical\ chance  ([+\-]?[\d.]+%?|—)	치명타 확률  $1
+re:Critical\ damage  ([+\-]?[\d.]+%?|—)	치명타 피해량  $1
+re:Armor  ([+\-]?[\d.]+%?|—)	방어력  $1
+re:Block\ chance  ([+\-]?[\d.]+%?|—)	막기 확률  $1
+re:Block\ absorption  ([+\-]?[\d.]+%?|—)	막기 피해 감소  $1
+re:Magic\ resistance  ([+\-]?[\d.]+%?|—)	마법 저항  $1
+re:Armor\ penetration  ([+\-]?[\d.]+%?|—)	방어 관통  $1
+re:Magic\ penetration  ([+\-]?[\d.]+%?|—)	마법 관통  $1
+re:Attack\ range  ([+\-]?[\d.]+%?|—)	공격 사거리  $1
+re:MP\ cost\ reduction  ([+\-]?[\d.]+%?|—)	MP 소모 감소  $1
+re:Cooldown\ reduction  ([+\-]?[\d.]+%?|—)	재사용 대기시간 감소  $1
+Physical attack power, blocking and critical damage.	물리 공격력, 막기, 치명타 피해에 영향을 줘요.
+Health, mana and magic resistance.	최대 HP, 최대 MP, 마법 저항에 영향을 줘요.
+Magic power, magic penetration and skill costs.	마법 위력, 마법 관통, 스킬 소모량과 재사용 대기시간에 영향을 줘요.
+re:\+([\d.]+)% block chance \(with an active weapon\)	막기 확률 +$1% (주무기 장착 시)
+re:\+([\d.]+)% critical damage	치명타 피해량 +$1%
+re:\+([\d.]+)% magic penetration	마법 관통 +$1%
+re:-([\d.]+)% skill MP cost	스킬 MP 소모 -$1%
+re:-([\d.]+)% skill cooldown	스킬 재사용 대기시간 -$1%
+re:\+([\d.]+) max HP	최대 HP +$1
+re:\+([\d.]+) max MP	최대 MP +$1
+re:\+([\d.]+)% magic resistance	마법 저항 +$1%
+re:\+([\d.]+)% basic attack damage \(non-magic weapons\)	기본 공격 피해 +$1% (마법 무기 제외)
+re:\+([\d.]+)% dodge	회피율 +$1%
+re:\+([\d.]+)% critical chance	치명타 확률 +$1%
+re:\+([\d.]+)% magic power \(magic weapon attacks\)	마법 위력 +$1% (마법 무기 공격)
+re:\+([\d.]+)% accuracy \(over 100% lowers enemy dodge\)	명중률 +$1% (100% 초과분은 적 회피율 감소)
+re:\+([\d.]+)% armor penetration \(non-magic attacks\)	방어 관통 +$1% (마법 공격 제외)
+re:\+([\d.]+) vision range	시야 +$1칸
+re:\+([\d.]+) basic attack range \(ranged and magic weapons\)	기본 공격 사거리 +$1칸 (원거리·마법 무기)
+SCROLLS	두루마리
+MATERIALS	재료
+BUY	구매
+SELL	판매
+No priced items to sell in this category.	이 분류에는 판매할 수 있는 아이템이 없어요.
+No items in this category.	이 분류에는 아이템이 없어요.
+Select an item.	아이템을 선택하세요.
+Select an item and quantity, then SELL.	아이템과 수량을 선택한 뒤 [판매]를 누르세요.
+Double-click an item or select it and press BUY.	아이템을 더블클릭하거나 선택 후 [구매]를 누르세요.
+re:YOUR GOLD  (\d+)	보유 골드  $1
+re:PRICE  (\d+) G	가격  $1 G
+re:SELL  (\d+) G	판매  $1 G
+re:SELL \(70%\)  (\d+) G	판매 (70%)  $1 G
+re:OWNED  (\d+)	보유  $1개
+re:Bought (.+)\.	$1 구매 완료.
+Not enough gold.	골드가 부족해요.
+Your bag is full.	가방이 가득 찼어요.
+Reforge Equipment	장비 재설정
+Drag equipment here, or right-click it in your inventory.	장비를 여기로 끌어오거나 가방에서 우클릭하세요.
+This item cannot be reforged.	이 아이템은 재설정할 수 없어요.
+REFORGE	재설정
+Before	이전
+re:REFORGE  \((\d+) G\)	재설정 ($1 G)
+re:Cost  (\d+) G	비용  $1 G
+re:Gold  (\d+) G	보유 골드  $1 G
+re:(.+)  \(Equipped\)	$1  (장착 중)
+re:(.+)  x(\d+)	$1  x$2
+# 메뉴·HUD·창 글자 (영어<TAB>한국어). 대문자로만 된 글은 대소문자를 가리지 않고 찾는다.
+# 말투: 버튼·제목은 짧은 명사, 안내·알림은 "~해요/~하세요".
+
+# 메인 메뉴
+START GAME	게임 시작
+LOAD GAME	불러오기
+SETTINGS	설정
+QUIT	게임 종료
+BACK	뒤로
+CONTINUE	계속하기
+SAVE GAME	저장하기
+EXIT	나가기
+MAIN MENU	메인 메뉴
+RETRY	다시 도전
+YES	예
+NO	아니요
+OVERWRITE	덮어쓰기
+CANCEL	취소
+APPLY	적용
+LOG	기록
+D E S C E N D   I N T O   T H E   A B Y S S	어 비 스 의   심 연 으 로
+ARROWS  MOVE     ENTER  SELECT     ESC  BACK	방향키  이동     ENTER  선택     ESC  뒤로
+FAREWELL, ADVENTURER	또 만나요, 모험가님
+YOUR STORY BEGINS...	이야기가 시작돼요...
+ENTERING TOWN...	마을로 가는 중...
+CLASS SELECTION IS NOT CONFIGURED.	직업 선택 화면이 연결되지 않았어요.
+CHOOSE AN ADVENTURE TO CONTINUE	이어서 할 모험을 고르세요
+NO SAVED ADVENTURES YET	아직 저장된 모험이 없어요
+CHOOSE A SLOT TO SAVE	저장할 칸을 고르세요
+EMPTY	비어 있음
+DAMAGED SAVE	손상된 저장 파일
+UNSAVED PROGRESS WILL BE LOST.	저장하지 않은 진행 상황은 사라져요.
+EXIT TO MAIN MENU?	메인 메뉴로 나갈까요?
+OVERWRITE SLOT?	이 칸에 덮어쓸까요?
+re:OVERWRITE SLOT (\d+)\?	$1번 칸에 덮어쓸까요?
+re:SAVED TO SLOT (\d+)	$1번 칸에 저장했어요
+re:SLOT (\d+)	$1번 칸
+re:LOADING SLOT (\d+)\.\.\.	$1번 칸 불러오는 중...
+re:SAVE FAILED: (.+)	저장 실패: $1
+re:'(.+)' is missing from the build scene list\.	'$1' 씬이 빌드 목록에 없어요.
+MAIN MENU SCENE NOT FOUND	메인 메뉴 씬을 찾을 수 없어요
+YOU DIED	쓰러졌습니다
+v1.0	v1.0
+RPG	RPG
+ABYSS	어비스
+
+# 설정
+MASTER VOLUME	전체 음량
+MUSIC VOLUME	배경음
+SOUND EFFECTS	효과음
+FULLSCREEN	전체 화면
+VSYNC	수직 동기화
+LANGUAGE	언어 (LANGUAGE)
+CONTROLS	조작법
+
+# 직업 선택
+CHOOSE YOUR CLASS	직업 선택
+BEGIN ADVENTURE	모험 시작
+Your origin sets your look, starting weapon and attributes.	고른 직업에 따라 외모와 시작 무기, 능력치가 달라져요.
+STARTING WEAPON	시작 무기
+STARTING ATTRIBUTES	시작 능력치
+SIGNATURE SKILLS	대표 스킬
+PLAYSTYLE	플레이 스타일
+NO CLASS DATA	직업 정보 없음
+CLASS DATA IS INCOMPLETE	직업 정보가 다 채워지지 않았어요
+NO WEAPON	무기 없음
+re:DMG (\d+)   RANGE (\d+)   \+(\d+) (STR|AGI|VIT|WIS|PER)	공격력 $1   사거리 $2   $4 +$3
+re:DMG (\d+)   RANGE (\d+)	공격력 $1   사거리 $2
+WARRIOR	전사
+ARCHER	궁수
+MAGE	마법사
+ROGUE	도적
+
+# 능력치 이름
+STR	힘
+AGI	민첩
+VIT	체력
+WIS	지혜
+PER	통찰
+STRENGTH	힘
+AGILITY	민첩
+VITALITY	체력
+WISDOM	지혜
+PERCEPTION	통찰
+ATTRIBUTES	능력치
+ABILITIES	스킬
+
+# HUD
+I  Bag	I  가방
+J  Quest	J  퀘스트
+C  Stats	C  능력치
+O  Gear	O  장비
+Skills	스킬
+Skip Turn	턴 넘기기
+Skip Turn [SPACE]	턴 넘기기 [SPACE]
+Inventory [I]	가방 [I]
+Quests [J]	퀘스트 [J]
+Stats [C]	능력치 [C]
+Skills [K]	스킬 [K]
+Game Menu [Esc]	메뉴 [Esc]
+Menu	메뉴
+re:HP  (\d+) / (\d+)	HP  $1 / $2
+re:HP (\d+) / (\d+)	HP $1 / $2
+re:MP  (\d+) / (\d+)	MP  $1 / $2
+HP -- / --	HP -- / --
+MP  -- / --	MP  -- / --
+re:LV\. (\d+)	Lv. $1
+LV. --	Lv. --
++ Assign	+ 등록
+re:Level Up!  LV\. (\d+)	레벨 업!  Lv. $1
+LEVEL UP!	레벨 업!
+Stop	이동 멈춤
+Turn skipped.	턴을 넘겼어요.
+COMBAT  -  YOUR TURN	전투 중  -  내 턴
+COMBAT  -  ENEMY TURN	전투 중  -  적 턴
+Combat started!	전투 시작!
+Combat ended.	전투 끝!
+Unit Info	적 정보
+Hold Left Alt	왼쪽 Alt를 누르고 있기
+re:Hotbar preset (\d+)	단축바 $1번 세트
+re:ASSIGN SLOT (\d+)	$1번 칸에 등록
+ASSIGN SLOT	칸에 등록
+Choose a skill. Right-click any hotbar slot to change it.	넣을 스킬을 고르세요. 단축바 칸을 오른쪽 클릭하면 언제든 바꿀 수 있어요.
+CLEAR SLOT	칸 비우기
+Right-click a slot to assign a skill	칸을 오른쪽 클릭해 스킬을 넣으세요
+Choose hotbar slot 1-9. ESC to cancel.	넣을 단축바 칸(1~9)을 고르세요. ESC로 취소할 수 있어요.
+re:(.+) assigned to slot (\d+)\.	$2번 칸에 $1 등록 완료.
+re:(.+) is on cooldown\.	$1: 아직 재사용 대기 중이에요.
+
+# 조작법 (게임 메뉴 왼쪽)
+Move	이동
+Attack	공격
+Move Camera	화면 이동
+Stop Moving	이동 멈추기
+Windows	창 열기
+WASD / Left Click	WASD / 왼쪽 클릭
+Right Click (next to enemy)	오른쪽 클릭 (적 옆에서)
+Manual Attack	수동 공격
+Ctrl + Right Click (any tile)	Ctrl + 오른쪽 클릭 (아무 칸)
+Arrows / Middle Drag	방향키 / 휠 끌기
+I   J   C   K	I   J   C   K
+1 - 9	1 - 9
+Space	Space
+Esc	Esc
+Skill	스킬
+Debug	디버그
+F8 Fog   F9 New Map	F8 안개   F9 새 맵
+
+# 가방
+INVENTORY	가방
+EQUIPMENT	장비
+WEAPON	무기
+OFF-HAND	보조 무기
+ARMOR	갑옷
+HELMET	투구
+BOOTS	신발
+RING 1	반지 1
+RING 2	반지 2
+NECKLACE	목걸이
+Item	아이템
+Item details	아이템 정보
+Select an item	아이템을 고르세요
+EQUIP	장착
+USE	사용
+DISCARD	버리기
+re:GOLD  (\d+)	골드  $1
+re:(\d+) / (\d+) slots used	$1 / $2칸 사용 중
+re:(.+) used	$1 사용!
+re:(.+) equipped	$1 장착 완료
+re:(.+) unequipped	$1 장착 해제
+re:(.+) x(\d+) discarded	$1 x$2 버림
+re:(.+) x(\d+) acquired	획득: $1 x$2
+re:Received (.+) x(\d+)	획득: $1 x$2
+re:Received (.+)	획득: $1
+re:Found (\d+) Gold!	골드 $1 발견!
+re:Found (.+)	$1 발견!
+re:\+(\d+) Gold	+$1 골드
+re:\+(\d+) XP	+$1 경험치
+Item is unavailable.	지금은 쓸 수 없는 아이템이에요.
+HP / MP is already full.	HP와 MP가 이미 가득 찼어요.
+HP is already full.	HP가 이미 가득 찼어요.
+Cannot equip this item.	장착할 수 없는 아이템이에요.
+Equipment data is missing.	장비 정보가 없어요.
+This item does not fit this equipment slot.	이 칸에는 장착할 수 없어요.
+Already equipped.	이미 장착하고 있어요.
+Inventory is full.	가방이 꽉 찼어요.
+Your bag is full!	가방이 꽉 찼어요!
+Not enough inventory space.	가방 자리가 부족해요.
+No reserve weapon in the off-hand slot.	보조 무기 칸에 바꿔 들 무기가 없어요.
+Quest items cannot be discarded.	퀘스트 아이템은 버릴 수 없어요.
+Wait until movement and the current turn finish.	이동과 지금 턴이 끝날 때까지 기다려 주세요.
+Stop moving before opening this window.	이동을 멈춘 뒤에 창을 열 수 있어요.
+Stop moving before saving.	이동을 멈춘 뒤에 저장할 수 있어요.
+Wait for your turn.	내 턴이 올 때까지 기다려 주세요.
+Cannot save during combat.	전투 중에는 저장할 수 없어요.
+Cannot save after death.	쓰러진 뒤에는 저장할 수 없어요.
+Player data is still loading.	플레이어 정보를 불러오는 중이에요.
+Finish the current skill first.	지금 쓰는 스킬부터 마무리하세요.
+No player to save.	저장할 플레이어가 없어요.
+Replaces reserve weapon	보조 무기와 교체
+Reserve: no bonuses until swapped with R	보조 무기: R로 바꿔 들기 전에는 효과 없음
+No stat change	능력치 변화 없음
+re:Ring1 vs (.+)	비교 (반지 1): $1
+re:Ring2 vs (.+)	비교 (반지 2): $1
+re:vs (.+)	비교: $1
+Empty slot	빈 칸
+
+# 능력치 창
+CHARACTER	캐릭터
+re:Level  (\d+)	레벨  $1
+Level  —	레벨  —
+re:XP  (\d+) / (\d+)	경험치  $1 / $2
+XP  MAX	경험치  최대
+XP  -- / --	경험치  -- / --
+re:Skill Point: (.+)	스킬 포인트: $1
+Stat Point:	능력치 포인트:
+Name  —	이름  —
+Class  —	직업  —
+re:Class  (.+)	직업  $1
+re:ATTACK  (.+)	공격력  $1
+re:ACCURACY  (.+)	명중률  $1
+re:DODGE  (.+)	회피율  $1
+re:CRIT  (.+)	치명타  $1
+re:ARMOR  (.+)	방어력  $1
+re:BLOCK  (.+)	막기  $1
+re:RANGE  (.+)	사거리  $1
+re:WEAPON  (.+)	무기  $1
+re:OFF-HAND  (.+)	보조 무기  $1
+re:BODY  (.+)	갑옷  $1
+re:MAX HP +(.+)	최대 HP  $1
+re:ATTACK +(.+)	공격력  $1
+re:DEFENSE +(.+)	방어력  $1
+MAX HP          --	최대 HP          --
+ATTACK          --	공격력          --
+DEFENSE         --	방어력          --
+ACCURACY	명중률
+PERCEPTION	통찰
+
+# 퀘스트 창·추적
+QUESTS	퀘스트
+JOURNAL	퀘스트 일지
+OBJECTIVES	목표
+REWARDS	보상
+COMPLETED	완료
+CLAIMED	보상 받음
+REPORT	보고 필요
+CLAIM	보상 받기
+CLAIM REWARD	보상 받기
+REWARD CLAIMED	보상을 받았어요
+Objective	목표
+Quest name	퀘스트 이름
+Quest objectives will appear here.	퀘스트 목표가 여기에 나와요.
+No active quests.	진행 중인 퀘스트가 없어요.
+No completed quests.	완료한 퀘스트가 없어요.
+No quest selected	선택한 퀘스트 없음
+No quests tracked.	추적 중인 퀘스트가 없어요.
+Report back	보고하러 가기
+Claim reward [J]	보상 받기 [J]
+Complete all objectives to claim.	목표를 모두 끝내면 보상을 받을 수 있어요.
+Complete all objectives first.	먼저 목표를 모두 끝내세요.
+Report back to the quest giver.	퀘스트를 준 사람에게 보고하세요.
+Reward already claimed.	이미 보상을 받았어요.
+Select a quest.	퀘스트를 고르세요.
+This quest is not in the quest log.	퀘스트 목록에 없는 퀘스트예요.
+Player progression is missing.	플레이어 성장 정보가 없어요.
+re:Gold: (\d+)	골드: $1
+re:XP: (\d+)	경험치: $1
+re:(\d+) XP	경험치 $1
+re:(\d+) Gold	골드 $1
+re:Reward: (.+)	보상: $1
+re:New quest: (.+)	새 퀘스트: $1
+re:Quest complete: (.+)	퀘스트 완료: $1
+re:Reward claimed: (.+)	보상 획득: $1
+re:(.+) (\d+)/(\d+)	$1 $2/$3
+None	없음
+
+# 스킬창
+SKILLS	스킬
+CATEGORIES	분류
+ACTIVE	액티브
+PASSIVE	패시브
+<size=9>PASSIVE</size>	<size=9>패시브</size>
+LEARN	배우기
+Select a skill	스킬을 고르세요
+Select a skill.	스킬을 고르세요.
+Click a skill to see how to learn it.	스킬을 누르면 배우는 조건이 나와요.
+Drag learned skills to the hotbar.	배운 스킬은 단축바로 끌어다 놓으세요.
+re:(WARRIOR|ARCHER|MAGE|ROGUE)  -  (\d+) SP SPENT	$1  -  사용한 SP $2
+re:LEARNED  -  replaced by (.+)	배움  -  강화됨: $1
+LEARNED  -  drag to the hotbar	배움  -  단축바로 끌어다 놓으세요
+LEARNED  -  passive	배움  -  패시브 (항상 적용)
+Learned - drag to the hotbar	배움 - 단축바로 끌어다 놓으세요
+Learned	배움
+Ready to learn	배울 수 있어요
+Click, then LEARN	누른 뒤 [배우기]
+Double-click or LEARN	더블클릭 또는 [배우기]
+Other choice taken	다른 쪽을 배움
+Locked	잠김
+PREVIEW ONLY	미리보기 전용
+Player not found	플레이어를 찾을 수 없어요
+Already learned.	이미 배운 스킬이에요.
+Not enough skill points.	스킬 포인트가 부족해요.
+Not enough MP.	MP가 부족해요.
+Learn the linked skill first.	이어진 스킬을 먼저 배우세요.
+Learn one of the listed skills first.	선행 스킬 중 하나를 먼저 배우세요.
+Learn this skill first.	이 스킬을 먼저 배우세요.
+Passive skills cannot be used.	패시브 스킬은 직접 쓸 수 없어요.
+Passive skills cannot be assigned.	패시브 스킬은 단축바에 넣을 수 없어요.
+Preview only: no gameplay effect is connected.	미리보기 전용 스킬이라 실제 효과는 없어요.
+Weapon skills are not connected.	무기 스킬이 연결되지 않았어요.
+Skill is unavailable: check MP, cooldown and configuration.	지금은 쓸 수 없어요. MP와 재사용 대기를 확인하세요.
+Skill is not configured.	스킬 설정이 없어요.
+re:Requires level (\d+)\.	레벨 $1부터 배울 수 있어요.
+re:Requires (\d+) SP spent in the (Warrior|Archer|Mage|Rogue) tree \(now (\d+)\)\.	$2 트리에 SP를 $1 이상 써야 해요. (지금 $3)
+re:Only one (.+) upgrade: (.+) was chosen\.	$1 강화는 하나만 고를 수 있어요. (이미 고른 강화: $2)
+re:(.+) was replaced by (.+)\.	$1 스킬은 $2 스킬로 강화됐어요.
+re:(.+): effect is not connected yet\.	$1: 아직 효과가 연결되지 않았어요.
+re:(.+) learned	$1 배움!
+re:Skill Point: (\d+)	스킬 포인트: $1
+
+# 상점
+GENERAL STORE	잡화점
+POTIONS	물약
+FOOD	음식
+re:(\d+) G	$1 G
+Select an item, then BUY to purchase one.	아이템을 고르고 [구매]를 누르면 1개 살 수 있어요.
+No goods available.	파는 물건이 없어요.
+X	X
+
+# 상자
+CHEST INVENTORY	상자
+CHEST	상자
+YOUR INVENTORY	내 가방
+TAKE ALL	모두 가져가기
+CLOSE  [ESC]	닫기  [ESC]
+ITEM	아이템
+Select an item in the chest to take it. Items go to your bag.	상자 속 아이템을 누르면 가방으로 옮겨져요.
+Click an item to transfer its stack	아이템을 누르면 한 묶음씩 가져와요
+Your items (view only)	내 아이템 (보기만 가능)
+re:(\d+) stacks  \|  (\d+) items	$1묶음  |  아이템 $2개
+Inventory full. Nothing was taken.	가방이 꽉 차서 가져오지 못했어요.
+Chest empty or inventory full.	상자가 비었거나 가방이 꽉 찼어요.
+re:Taken: (.+) x(\d+)	가져옴: $1 x$2
+re:Taken (\d+) items\. Remaining items stay in the chest\.	아이템 $1개를 가져왔어요. 나머지는 상자에 남아 있어요.
+re:Collected (\d+) item\(s\)\.	아이템 $1개를 챙겼어요.
+Close the other window before opening a chest.	다른 창을 닫은 뒤에 상자를 열 수 있어요.
+Cannot open chests during combat.	전투 중에는 상자를 열 수 없어요.
+Chest inventory opened.	상자를 열었어요.
+Get next to the chest to open it.	상자 옆으로 가야 열 수 있어요.
+Box / barrel destroyed.	상자를 부쉈어요.
+re:(.+): (\d+) hit\(s\) remaining	$2번 더 치면 부서져요
+
+# 전투 숫자
+DODGE	회피
+MISS	빗나감
+CRITICAL	치명타
+BLOCK	막음
+VICTORY! BOSS DEFEATED!	승리! 보스를 쓰러뜨렸어요!
+VICTORY! Boss defeated!	승리! 보스를 쓰러뜨렸어요!
+re:FLOOR CLEARED: \+(\d+) XP	층 돌파! 경험치 +$1
+The passage to Floor 2 is open.	2층으로 가는 길이 열렸어요.
+Floor 2 stairs and the Town return portal are now open.	2층 계단과 마을로 돌아가는 포탈이 열렸어요.
+ALARM TRAP! Nearby enemies heard the noise (disarmed)	경보 함정! 근처 적들이 소리를 들었어요 (함정 해제됨)
+re:SPIKE TRAP! -(\d+) HP	가시 함정! HP -$1
+re:FIRE TRAP! -(\d+) HP	불 함정! HP -$1
+re:POISON GAS! -(\d+) HP	독가스! HP -$1
+re:Poison gas! -(\d+) HP	독가스! HP -$1
+The frozen ground holds you in place this turn.	얼어붙은 바닥 때문에 이번 턴엔 움직일 수 없어요.
+You are frozen.	얼어붙어서 움직일 수 없어요.
+re:Move next to (.+) to talk\.	$1 옆으로 가야 말을 걸 수 있어요.
+
+# 맵 이름
+Town	마을
+Abyss Dungeon	어비스 던전
+Test Dungeon	테스트 던전
+Main Menu	메인 메뉴
+Prologue	프롤로그
+Sandstone Garrison	사암 요새
+Hunter's Hollow	사냥꾼의 숲
+Frostspire Retreat	서리 첨탑
+Shadowvein Mine	그림자 광맥
+Floor 1 - Goblin Warrens	1층 - 고블린 소굴
+
+# NPC·적 이름
+Villager	마을 주민
+NPC NAME	NPC 이름
+Dialogue text	대사
+Option	선택지
+Skeleton Sword	해골 검사
+Skeleton Archer	해골 궁수
+Skeleton Dual	해골 쌍검사
+Skeleton General	해골 장군
+Necromancer	네크로맨서
+Slime Small	꼬마 슬라임
+Slime Medium	슬라임
+Slime Hat	모자 슬라임
+Slime Sword	칼 든 슬라임
+Slime Lord	슬라임 군주
+Slime Boss	킹 슬라임
+Gob1	고블린
+Goblin Archer	고블린 궁수
+Gob3	고블린 방패병
+Gob4	고블린 돌격병
+Gob5	고블린 주술사
+Goblin	고블린
+Training Dummy	훈련용 허수아비
+
+# 가방 정리 버튼
+SORT	정리
+Bag sorted.	가방을 정리했어요.
+TUTORIAL	튜토리얼
+VIEW  >	보기  >
+<  PREV	<  이전
+NEXT  >	다음  >
+No tutorials yet.	아직 본 튜토리얼이 없어요.
+Tips you see while playing are collected here.	게임을 하면서 본 안내가 여기에 모여요.
+Closed tutorials can be reread in ESC > SETTINGS > TUTORIAL.	닫은 튜토리얼은 ESC > 설정 > 튜토리얼에서 다시 볼 수 있어요.
+
+# 엔딩 화면과 부서지는 소품
+VICTORY	승리
+The final threat has fallen.	마지막 위협이 사라졌어요.
+Your journey continues beyond this victory.	하지만 여정은 이 승리 너머로 계속돼요.
+re:Reward received: (.+)	보상 획득: $1
+re:(.+)  /  (.+)	$1  /  $2
+Unable to save right now. Please try again.	지금은 저장할 수 없어요. 다시 시도해 주세요.
+re:Barrel destroyed: \+(\d+) Gold\.	통을 부쉈어요: 골드 +$1
+Barrel destroyed. Nothing found.	통을 부쉈지만 아무것도 없었어요.
+re:Box destroyed: \+1 (.+)\.	상자를 부쉈어요: $1 +1
+Box destroyed: inventory full; food not collected.	상자를 부쉈지만 가방이 가득 차서 음식을 챙기지 못했어요.
+Box destroyed. Nothing found.	상자를 부쉈지만 아무것도 없었어요.
+re:(.+): (\d+) hit\(s\) remaining	$1: $2번 더 쳐야 해요
+# 퀘스트 보상 아이템: "Health Potion 20 x3"
+re:Stored: (.+) x(\d+)	보관: $1 x$2
+re:(.+) x(\d+)	$1 x$2
+
+
+# 능력치 툴팁 (STATS [C] 창 STR~PER 이름에 마우스를 올렸을 때. AttributeTooltipRules / AttributeTooltipText)
+# 숫자는 AttributeBalance 값이 들어간다. 영어 문구를 바꾸면 여기 정규식도 같이 고친다.
+# 제목(STRENGTH 등)과 "(.+): effect is not connected yet." 줄은 위에 이미 있다.
+Physical attack power and blocking.	물리 공격력과 막기에 영향을 줘요.
+Evasion and critical hits.	회피와 치명타에 영향을 줘요.
+Health and magic resistance.	최대 HP와 마법 저항에 영향을 줘요.
+Mana, magic power and skill costs.	최대 MP, 마법 위력, 스킬 비용에 영향을 줘요.
+Accuracy, armor penetration and awareness.	명중, 방어 관통, 주변 감지에 영향을 줘요.
+re:Base (\d+)  \|  Gear ([+-]\d+)  \|  Pending \+(\d+)	기본 $1  |  추가(장비·책) $2  |  적용 대기 +$3
+EVERY POINT ABOVE 10	10을 넘는 1포인트마다
+re:Counted now: (\d+) \(base \+ gear\)	지금 계산되는 포인트: $1 (기본 + 장비)
+re:After APPLY: (\d+)	APPLY 후: $1
+MILESTONES (BASE ONLY)	마일스톤 (기본 능력치만)
+Gear bonuses never unlock milestones.	장비·책 추가 능력치로는 마일스톤이 열리지 않아요.
+re:EARNED  (\d+)	달성  $1
+re:PENDING  (\d+)  \(press APPLY\)	적용 대기  $1  (APPLY를 눌러야 적용돼요)
+re:NEXT  (\d+)  \(base needs (\d+) more\)	다음 목표  $1  (기본 능력치 $2 더 필요)
+re:LOCKED  (\d+)	잠김  $1
+re:\+([\d.]+)% block chance \(needs a shield or blocking weapon\)	막기 확률 +$1% (방패나 막기 가능한 무기 필요)
+re:\+([\d.]+) critical multiplier	치명타 배율 +$1
+re:-([\d.]+)% skill MP cost \(rounded, min 1 MP\)	스킬 MP 소모 -$1% (반올림, 최소 1 MP)
+re:-([\d.]+)% skill cooldown \(whole turns, not targeted weapon skills\)	스킬 재사용 대기 -$1% (턴 단위 반올림, 대상 지정 무기 스킬 제외)
+re:\+([\d.]+) trap detection	함정 감지 +$1
+STRENGTH (STR)	힘 (STR)
+AGILITY (AGI)	민첩 (AGI)
+VITALITY (VIT)	체력 (VIT)
+WISDOM (WIS)	지혜 (WIS)
+PERCEPTION (PER)	통찰 (PER)
+
+
+SELL ALL	모두 판매
+
+After ending: cannot recover HP or MP for 3 turns.	효과 종료 후 3턴 동안 HP·MP를 회복할 수 없습니다.
+# Floor 2 display name
+Floor 2 - Mines of the Dead	2층 - 망자의 광산
+
+# 장비 능력치 조건 (툴팁·장착 실패 알림). 줄 끝 </color>는 번역기가 떼고 비교한다
+re:Requires BASE (STR|AGI|VIT|WIS|PER)  (\d+)  <color=#FF7A7A>\(Not met\)	기본 $1 $2 이상 필요  <color=#FF7A7A>(부족)
+re:Requires BASE (STR|AGI|VIT|WIS|PER)  (\d+)	기본 $1 $2 이상 필요
+re:AND BASE (STR|AGI|VIT|WIS|PER)  (\d+)  <color=#FF7A7A>\(Not met\)	그리고 기본 $1 $2 이상  <color=#FF7A7A>(부족)
+re:AND BASE (STR|AGI|VIT|WIS|PER)  (\d+)	그리고 기본 $1 $2 이상
+You can't equip this yet.	아직 장착할 수 없어요. (능력치 조건 부족)
+re:Requires base (STR|AGI|VIT|WIS|PER) (\d+) \(current (STR|AGI|VIT|WIS|PER) (\d+)\)\.	장착하려면 기본 $1 $2 이상이 필요해요. (지금 $4)
+re:Requires base (STR|AGI|VIT|WIS|PER) (\d+) and (STR|AGI|VIT|WIS|PER) (\d+) \(current (STR|AGI|VIT|WIS|PER) (\d+), (STR|AGI|VIT|WIS|PER) (\d+)\)\.	장착하려면 기본 $1 $2, $3 $4 이상이 필요해요. (지금 $1 $6, $3 $8)
+
+# 던전 4층 (사막: 리자드맨·드래곤)
+Floor 4 - Lizard & Dragon Desert	4층 - 리자드 & 드래곤 사막
+The stairs to Floor 3 are open.	3층으로 가는 계단이 열렸어요.
+re:The stairs to Floor (\d+) are open\.	$1층으로 가는 계단이 열렸어요.
+The stairs to Floor 4 are open.	4층으로 가는 계단이 열렸어요.
+Floor 4 stairs and the Town return portal are now open.	4층 계단과 마을로 돌아가는 포탈이 열렸어요.
+Floor 3 stairs and the Town return portal are now open.	3층 계단과 마을로 돌아가는 포탈이 열렸어요.
+The sealed gate opens. Stairs to Floor 4 and a portal back to Town await.	봉인된 석문이 열렸어요. 4층 계단과 마을로 돌아가는 포탈이 생겼어요.
+Stairs to Floor 4 have opened.	4층 계단이 열렸어요.
+To Town	마을로 가는 길
+Floor 2 Stairs	던전 2층 가는 길
+Floor 3 Stairs	던전 3층 가는 길
+Floor 4 Stairs	던전 4층 가는 길
+Floor 3 - Golem Glacier	3층 - 골렘 빙하
+The statues awaken!	석상들이 깨어나요!
+The dragon has fallen! A portal back to Town is open.	드래곤이 쓰러졌어요! 마을로 돌아가는 포탈이 열렸어요.
+
+BOSS ROOM	보스방
+BOSS ROOM! The way back has collapsed. Defeat every monster here to escape.	보스방! 돌아가는 길이 무너졌어요. 이 방의 몬스터를 모두 쓰러뜨려야 나갈 수 있어요.
+The boss room is cleared! A portal back to Town is open.	보스방을 정리했어요! 마을로 돌아가는 포탈이 열렸어요.
+The Lizard Chief's scales turn to stone! Back off!	리자드 우두머리의 비늘이 돌처럼 굳었어요! 물러나세요!
+The Lizard Chief's stone skin crumbles.	리자드 우두머리의 돌 피부가 부서졌어요.
+The dragon breathes in... Get out of the red zone!	드래곤이 숨을 들이마셔요... 붉은 범위에서 벗어나세요!
+DRAGONS!	드래곤 출현!
+The walls crack open... Dragons burst into the boss room!	벽이 갈라진다... 드래곤들이 보스방으로 뛰쳐나왔어요!
+LIZARD CHIEF!	리자드 우두머리 출현!
+The wall crumbles... The Lizard Chief bursts into the boss room!	벽이 무너진다... 리자드 우두머리가 보스방으로 뛰쳐나왔어요!
+re:Venom spit! \(poisoned (\d+) turns\)	독 뱉기! ($1턴 동안 중독)
+The Lizard Chief turns to stone and can't be hurt! It calls for help!	리자드 우두머리가 돌로 굳어 무적이 됐어요! 부하를 불러요!
+re:(\d+) lizards answer the Chief's call!	리자드 $1마리가 우두머리의 부름에 달려왔어요!
+The dragon breathes in... Get out of the red zone! (It can't be hurt while raining fire)	드래곤이 숨을 들이마셔요... 붉은 범위에서 벗어나세요! (불을 퍼붓는 동안은 무적이에요)
+The great dragon gathers an inferno! Run out of the red zone!	거대한 드래곤이 지옥불을 모아요! 붉은 범위 밖으로 달아나세요!
+Engulfed by the inferno!	지옥불에 휩싸였어요!
+
+Select an item in your bag to see its details.	가방의 아이템을 누르면 정보를 확인할 수 있습니다.
+
+Click chest items to take them; click bag items to store them.	상자 아이템을 누르면 가져오고, 가방 아이템을 누르면 보관합니다.
+Click an item to store its stack	아이템을 누르면 한 묶음씩 보관해요
+Select an item to move its stack between chest and bag.	옮길 아이템을 선택하세요. 한 묶음씩 상자와 가방 사이로 이동합니다.
+Item unavailable. Nothing was stored.	아이템이 변경되어 보관하지 못했습니다.
+
+SUPPLIES	물약·재료
+
+ACCESSORIES	장신구
+
+# 체술 스킬트리 (가지 제목, 최종 단계 상자)
+MOBILITY	기동
+EVASION	회피
+ENDURANCE	지구력
+FINAL TIER	최종 단계
+
+# Alt 정보: 상자·부술 수 있는 소품
+Chest	상자
+Barrel	통
+Box	나무 상자
+Minecart	광차
+Breakable Object	부술 수 있는 물건
+re:Breakable  (\d+) / (\d+)	부술 수 있음  $1 / $2
+Opened	열었음
+Click next to it to open	옆에서 클릭하면 열려요
+
+# 보스 체력바 · 버프/디버프 아이콘 (BossHealthDisplay, PlayerStatusIcons, UnitStatusReader)
+Goblin Boss	고블린 우두머리
+Great Dragon	거대한 드래곤
+Lizard Chief	리자드 족장
+Giant Slime	거대한 슬라임
+re:(\d+) turns left	$1턴 남음
+Frozen	빙결
+Rooted	속박
+Poisoned	중독
+Poison	독
+Marked	표식
+Exposed	약점 노출
+Staggered	허덕임
+No Recovery	회복 불가
+Stone Skin	돌 피부
+Guarding	방어 자세
+Enraged	분노
+Invulnerable	무적
+Charging	기 모으는 중
+Regeneration	재생
+Well Fed	배부름
+Refreshed	기력 충전
+Takes fire damage each turn	턴마다 불 피해를 받아요
+Cannot act	행동할 수 없어요
+Cannot move	이동할 수 없어요
+Takes poison damage each turn	턴마다 독 피해를 받아요
+Takes reduced damage	받는 피해가 줄어요
+Guarding until its next turn	다음 턴까지 방어해요
+Uses special attacks more often	특수 공격을 더 자주 써요
+Immune to damage while channeling	큰 기술을 쓰는 동안 피해를 받지 않아요
+Preparing a special attack	특수 공격을 준비하고 있어요
+Skips its turns	턴을 쉬어요
+Cannot recover HP	HP를 회복할 수 없어요
+re:(\d+) damage each turn	턴마다 $1 피해
+re:Bow accuracy \+(\d+)	활 명중 +$1
+re:Dagger attacks ignore (\d+)% armor	단검 공격이 방어력 $1% 무시
+re:Armor -(\d+)%	방어력 -$1%
+re:Max HP \+(\d+)%, skills cost no MP	최대 HP +$1%, 스킬 MP 소모 없음
+re:Damage taken -(\d+)%	받는 피해 -$1%
+re:Life steal (\d+)%	흡혈 $1%
+re:Dodge \+(\d+)%	회피 +$1%
+re:Restores (\d+) HP over time	턴마다 나눠서 HP $1 회복
+re:Restores (\d+) MP over time	턴마다 나눠서 MP $1 회복
+re:Accuracy \+(\d+)%	명중 +$1%
+Off Balance	균형 상실
+re:Next attack accuracy -(\d+)%	다음 공격 명중 -$1%
+re:Evasion \(Preparing\)	회피 (준비 중)
+re:Dodge \+(\d+)% from your next turn	다음 내 턴부터 회피 +$1%
+Move 2 tiles per step	한 걸음에 2칸 이동
+Hits restore MP, spending MP restores HP	맞으면 MP 회복, MP를 쓰면 HP 회복
+Last Push	마지막 저력
+DEFEATED	격파
+Kick: the target resists stun.	발차기: 대상이 기절에 저항했어요.
+Kick: the target resists knockback.	발차기: 대상이 밀쳐내기에 저항했어요.
+Athletics targeting cancelled.	체술 대상 선택을 취소했어요.
+
+Cannot recover MP	MP를 회복할 수 없어요
+
+# Merged teammate additions
+Would you like to play the tutorial?	튜토리얼을 보시겠습니까?
+The tutorial will be skipped.	튜토리얼을 건너뛰어요.
+You can read every tutorial anytime in ESC > SETTINGS > TUTORIAL.	모든 튜토리얼은 언제든지 ESC > 설정 > 튜토리얼에서 볼 수 있어요.
+OK	확인
+re:(STR|AGI|VIT|WIS|PER) (\d+) or higher is needed to equip!	$1 $2 이상이어야 장착할 수 있어요!
+Watch your step: traps!	발밑을 조심하세요: 함정!
+The dungeon hides 4 kinds of traps. Each one fires once, then it is disarmed.	던전에는 4종류의 함정이 숨어 있어요. 함정은 한 번 발동하면 해제돼요.
+SPIKE: spikes shoot up and hurt whoever steps on it.	가시 함정: 밟으면 가시가 솟아올라 피해를 입어요.
+FIRE: a burst of flame deals heavy damage.	불 함정: 불길이 치솟아 큰 피해를 입어요.
+POISON GAS: a toxic cloud spreads and poisons you for a few turns.	독가스 함정: 독구름이 퍼져 몇 턴 동안 중독돼요.
+ALARM: a loud noise calls nearby enemies to you.	경보 함정: 큰 소리가 나서 근처 적들이 몰려와요.
+Press Q to search for hidden traps around you.	Q를 누르면 주변에 숨은 함정을 찾을 수 있어요.
+DUNGEON GUIDE	던전 안내
+Break boxes	박스 부수기
+Boxes and barrels can be broken.	박스와 통은 부술 수 있어요.
+Walk next to the box and RIGHT-CLICK it to smash it.	박스 옆으로 가서 우클릭하면 부서져요.
+Open treasure chests	보물상자 열기
+Stand next to the chest and LEFT-CLICK it to open it.	보물상자 옆에 서서 좌클릭하면 열려요.
+Chests cannot be opened during combat.	전투 중에는 보물상자를 열 수 없어요.
+Loot is everywhere	곳곳에 전리품이 있어요
+Chest items stay inside until you take them, so you can come back later.	보물상자 속 아이템은 가져가기 전까지 그대로 남아 있어서 나중에 다시 와도 돼요.
+Boxes, barrels and chests appear in random places on every floor.	박스, 통, 보물상자는 층마다 무작위 위치에 나타나요.
+Barrels can drop Gold or potions.	통에서는 골드나 물약이 나올 수 있어요.
+Boxes can drop potions, food or gear.	박스에서는 물약, 음식, 장비가 나올 수 있어요.
+Chests hold food, potions and sometimes better gear.	보물상자에는 음식과 물약, 가끔 더 좋은 장비가 들어 있어요.
+Food and potions restore HP and MP, so check every room!	음식과 물약은 HP와 MP를 회복해 주니 방마다 꼭 살펴보세요!
+re:Barrel destroyed: \+1 (.+)\.	통을 부쉈어요: $1 +1
+Box destroyed: inventory full; loot not collected.	박스를 부쉈지만 가방이 가득 차서 아이템을 챙기지 못했어요.
+Barrel destroyed: inventory full; loot not collected.	통을 부쉈지만 가방이 가득 차서 아이템을 챙기지 못했어요.
+Floor 4 - Lizard & Dragon Desert	4층 - 리자드 & 드래곤 사막
+The stairs to Floor 4 are open.	4층으로 가는 계단이 열렸어요.
+Floor 4 stairs and the Town return portal are now open.	4층 계단과 마을로 돌아가는 포탈이 열렸어요.
+re:SPIKE TRAP! -(\d+) HP \(disarmed\)	가시 함정! HP -$1 (함정 해제됨)
+re:FIRE TRAP! -(\d+) HP \(disarmed\)	불 함정! HP -$1 (함정 해제됨)
+re:POISON GAS! -(\d+) HP \(cloud expanding\)	독가스! HP -$1 (독구름이 퍼져요)
+re:Poison: -(\d+) HP \((\d+) turns? left\)	중독: HP -$1 ($2턴 남음)
+re:Poison gas! \(poisoned (\d+) turns\)	독가스! ($1턴 동안 중독)
+Quest is missing.	퀘스트 정보가 없어요.
+Quest already accepted.	이미 받은 퀘스트예요.
+re:Complete and report (.+) first\.	먼저 「$1」을 완료하고 보고하세요.
+Unable to accept this quest.	이 퀘스트는 받을 수 없어요.
+Previous equipment needs an inventory item entry.	지금 낀 장비가 아이템 목록에 없어서 바꿀 수 없어요.
+Equipment needs an inventory item entry.	이 장비가 아이템 목록에 없어서 뺄 수 없어요.
+Reserve weapon does not meet the equipment requirements, or is missing.	예비 무기가 없거나 장착 조건(능력치)을 채우지 못했어요.
+Prop destroyed (no loot profile).	부쉈지만 이 물건에는 보상이 정해져 있지 않아요.
+re:Save failed: (.+)	저장 실패: $1
+Attribute details	능력치 설명
+Compare	비교
+Floor 4 - Scorched Sands	4층 - 불타는 모래사막
+Sound Test	사운드 테스트
+DEV Pak Denis (Jester)	DEV 박데니스 (광대)
+DEV Jongin (Blacksmith)	DEV 종인 (대장장이)
+Dev Quest Giver	개발자 의뢰인
+Dev Shopkeeper	개발자 상인
+
+# 마을 던전 포탈 층 선택 창 (DungeonFloorSelect)
+Dungeon Select	던전 선택
+[B1]	[지하 1층]
+[B2]	[지하 2층]
+[B3]	[지하 3층]
+[B4]	[지하 4층]
+Goblin Den	고블린 소굴
+Skeleton Crypt	해골 묘지
+Golem Ruins	골렘 유적
+Scorched Desert	불타는 사막
+ENTER	입장
+CLEAR	클리어
+SOON	준비 중
+Clear the previous floor's quest and boss	이전 층의 퀘스트와 보스를 클리어하세요
+Coming soon	준비 중인 층이에요
+Choose the floor to descend to	내려갈 층을 고르세요
+Your feet are stuck in slime.	발이 점액에 붙었어요.
+You cannot open quests during combat.	전투 중에는 퀘스트 창을 열 수 없어요.
+Decoy	미끼
+Nearby enemies attack it	주변 적이 이 적을 공격해요
+re:(\d+) HIT  (\d+)	$1연타  $2
+
+# 장비 랜덤 추가 능력치 · 대장장이 재설정 (EquipmentAffixes, ReforgeWindow)
+re:Random bonus stats x(\d+) when obtained	얻을 때 랜덤 추가 능력치 $1개
+Pay the blacksmith to reroll an item's 2 bonus stats.	대장장이에게 돈을 내고 장비의 추가 능력치 2개를 다시 뽑아요.
+Bonus stats	추가 능력치
+No equipment	장비 없음
+You have no equipment to reforge.	재설정할 장비가 없어요.
+No bonus stats.	추가 능력치가 없어요.
+EQUIPPED	장착 중
+re:^(.+)  \(Equipped\)$	$1  (장착 중)
+Only equipment can be reforged.	장비만 재설정할 수 있어요.
+
+# Golem boss display name
+Abyssal Sentinel	심연의 파수꾼
+Golem2	심연의 파수꾼
+Golem Boss1	심연의 파수꾼
+Golem Boss2	심연의 파수꾼
+
+# Character selection and innate passives (presentation only)
+CHOOSE YOUR CHARACTER	캐릭터 선택
+Choose a character. Shape your own path with any weapon or skill.	함께할 캐릭터를 선택하세요. 어떤 무기와 스킬로도 자유롭게 성장할 수 있습니다.
+Aldric	알드릭
+Gareth	가레스
+Elias	엘리아스
+Former garrison soldier	전직 주둔군 병사
+Woodland hunter	숲의 사냥꾼
+Scholar of magic	마법 연구자
+Treasure seeker	보물 탐색가
+BACKGROUND	배경 이야기
+CHARACTER PASSIVES	캐릭터 고유 패시브
+CHARACTER PASSIVE	캐릭터 고유 패시브
+NO CHARACTER DATA	캐릭터 정보가 없습니다
+CHARACTER DATA IS INCOMPLETE	캐릭터 시작 정보가 완성되지 않았습니다
+Fortitude	강인한 생명력
+One Against All	고독한 전선
+Hunter's Instinct	사냥꾼의 감각
+Know Your Enemy	사냥의 경험
+Mana Economy	마력의 순환
+Alchemy Knowledge	연금술 지식
+Treasure Instinct	광맥의 감각
+Merchant's Eye	상인의 안목
++15% maximum HP.	최대 HP가 15% 증가합니다.
+Stronger when facing multiple enemies within 4 tiles.	4칸 범위 안에서 다수의 적을 상대할 때 강화됩니다.
++1 vision tile. Ordinary monsters have a 15% chance to drop food.	시야가 1칸 증가합니다. 일반 몬스터 처치 시 15% 확률로 음식을 얻습니다.
++0.6% damage against a monster family per kill of that family, up to +15% at 25 kills.	같은 계열의 몬스터를 처치할 때마다 해당 계열에 대한 피해가 0.6% 증가합니다. 25마리 처치 시 최대 15%까지 증가합니다.
+Every third skill use costs 50% less MP.	매 3번째 스킬 사용 시 MP 소모량이 50% 감소합니다.
+Potions restore 25% more and cost 20% less to buy.	포션 회복량이 25% 증가하고, 포션 구매 가격이 20% 감소합니다.
++25% ore drop chance.	광석 드롭 확률이 25% 증가합니다.
+Items sell for 15% more.	아이템 판매 가격이 15% 증가합니다.
+Aldric once served in a desert garrison. When the wells ran dry and the soldiers stopped receiving their pay, he left the service to seek adventure.	알드릭은 사막 주둔지에서 복무하던 병사였습니다. 우물이 마르고 급료마저 끊기자, 군을 떠나 새로운 모험을 찾아 나섰습니다.
+Gareth grew up in a woodland settlement and earned his living hunting. When slimes drove the animals out of the forest, he lost his livelihood and set out on a new path.	가레스는 숲속 마을에서 사냥으로 생계를 꾸렸습니다. 슬라임들이 숲의 동물들을 몰아내자, 익숙한 숲을 떠나 새로운 길을 찾아 나섰습니다.
+Elias studied magic at a northern monastery. When its library closed for lack of funds, he set out to find ancient knowledge and the means to continue his research.	엘리아스는 북쪽 수도원에서 마법을 연구했습니다. 자금난으로 도서관이 문을 닫자, 고대의 지식과 연구를 이어 갈 방도를 찾아 길을 떠났습니다.
+Raven grew up among crystal mines and learned the art of thievery. When the deposits ran dry, Raven set out in search of treasure.	레이븐은 수정 광산에서 자라며 도적의 기술을 익혔습니다. 광맥이 고갈되자, 더 큰 보물이 기다리는 곳을 향해 모험을 시작했습니다.
+
+# Basic skill hover descriptions and character identity
+Name	이름
+Trap Search	함정 탐색
+Switch Weapons	무기 교체
+AVAILABLE BY DEFAULT	기본 사용 가능
+Press Q to search within 3 tiles around you and reveal hidden traps. Uses one turn. Can be used on any map.	Q를 눌러 주변 3칸 안의 숨겨진 함정을 찾습니다. 1턴을 소모하며 모든 맵에서 사용할 수 있습니다.
+Equip a reserve weapon in the secondary weapon slot, then press R to swap your main and secondary weapons.	보조 무기 칸에 예비 무기를 장착한 뒤 R을 누르면 주무기와 보조 무기를 서로 교체합니다.
+
+# Character epithets in the stats window
+Deserter of the Desert Garrison	사막 수비대의 탈영병
+Hunter Far from the Forest	숲을 떠난 사냥꾼
+Scholar in Search of Truth	진실을 좇는 연구자
+Treasure Hunter of the Abandoned Mines	폐광의 보물 사냥꾼
+
++10% maximum HP.	최대 HP가 10% 증가합니다.
+Reduce direct enemy damage by 5% per additional hostile enemy within 4 tiles (after the first), up to 20%.	4칸 이내의 적대적인 적이 첫 번째 적을 제외하고 한 명 추가될 때마다 직접 공격 피해가 5% 감소합니다 (최대 20%).
+
+
+
+Reduce direct enemy damage by 5% per additional visible hostile enemy within 4 tiles (after the first), up to 20%.	4칸 이내에 보이는 적대적인 적이 첫 번째 적을 제외하고 한 명 추가될 때마다 직접 공격 피해가 5% 감소합니다 (최대 20%).
+re:Visible hostile enemies within 4 tiles: (\d+)	4칸 이내에 보이는 적대적인 적: $1명
+re:Direct enemy damage reduction: (\d+)%	적 직접 공격 피해 감소: $1%
+Maximum reduction: 20%	최대 피해 감소: 20%
+
++1 vision tile. Eligible ordinary monsters have an additional 15 percentage point food drop chance.	시야 +1칸. 음식 드롭이 가능한 일반 몬스터의 음식 드롭 확률 +15%p.
+Every third paid Mage skill costs 50% less MP.	MP를 소모하는 마법사 스킬을 세 번째 사용할 때 MP 소모량 50% 감소.
+Next skill costs 50% less MP.	다음 스킬의 MP 소모량 50% 감소.
+re:Next paid Mage skill: (.+)	다음 마법사 스킬: $1
+re:Kills: (.+)	처치: $1
+re:Kills remaining: (.+)	남은 처치 수: $1
+re:Damage bonus: \+(.+)%	피해 보너스: +$1%
+Does not affect bosses.	보스에게는 적용되지 않습니다.
+Slimes	슬라임
+Goblins	고블린
+Skeletons	스켈레톤
+Golems	골렘
+Lizards	리자드
+Dragons	드래곤
+
+# 엔딩 (EndingSequence, EndingCredits.asset)
+
+# Character endings
+Gareth sent the first wagon of food to the forest settlement.\nThis time, he walked ahead to guide it home.\nThe hunter had brought back more than a full purse.	가레스는 숲속 고향으로 첫 식량 수레를 보냈다.\n이번에는 그가 앞장서 고향까지 길을 안내했다.\n사냥꾼이 가져온 것은 두둑한 돈주머니만이 아니었다.
+Elias sent gold to reopen the monastery library.\nAlongside it went his notes from the depths.\nWhen the lamps were lit again, there was a new volume on the shelf.	엘리아스는 수도원 도서관을 다시 열 수 있도록 금화를 보냈다.\n심연에서 기록한 연구 노트도 함께였다.\n다시 불이 켜진 서가에는 새로운 책 한 권이 놓였다.
+Raven paid the abandoned mine guild's overdue wages.\nOnce the ledger was settled, a fresh page was opened.\nBy morning, it already held the names of a new expedition.	레이븐은 폐광 길드의 밀린 임금을 갚았다.\n장부를 정리한 뒤, 새로운 페이지를 펼쳤다.\n다음 날 아침, 그곳에는 새 탐사대의 이름들이 적혀 있었다.
+Aldric sent gold to dig a new well at the desert garrison.\nOn the payment ledger, he left his own name.\nWhen the water returned, his former comrades knew who to thank.	알드릭은 사막 수비대에 새 우물을 팔 돈을 보냈다.\n송금 장부에는 자신의 이름을 남겼다.\n물이 다시 솟던 날, 옛 전우들은 그 이름을 기억했다.
+
+# Letters from the mentors
+
+# Quest NPC hands over the ending letter
+Oh, before you go. A letter arrived for you while you were away. I've kept it safe. Here, take it.	아, 가기 전에. 자네가 떠나 있는 동안 자네 앞으로 편지가 한 통 왔네. 잘 보관해 두었지. 자, 받아 보게.
+
+# Letter reading controls
+
+# Ending reflection and final choice
+You've earned your reward. There's something else: a letter arrived for you while you were below. I've kept it safe. Here, take it.	약속한 보상은 모두 받았네. 그리고 자네가 던전에 있는 동안 편지가 한 통 왔지. 잘 보관해 두었네. 자, 받아 보게.
+You made it back. With the dragon gone, we can reopen the roads. Come, let me pay what you are owed.	무사히 돌아왔군. 드래곤이 사라졌으니 길도 다시 열 수 있겠어. 자, 약속한 보상을 받아 가게.
+
+# Linked dungeon quest story
+Small Health Potion	소형 체력 물약
+Medium Health Potion	중형 체력 물약
+Large Health Potion	대형 체력 물약
+Small Mana Potion	소형 마나 물약
+Medium Mana Potion	중형 마나 물약
+Large Mana Potion	대형 마나 물약
+Small Restoration Potion	소형 회복 물약
+Medium Restoration Potion	중형 회복 물약
+Large Restoration Potion	대형 회복 물약
+Critical Potion	치명타 물약
+Accuracy Potion	명중 물약
+Evasion Potion	회피 물약
+Damage Potion	공격력 물약
+Defense Potion	방어력 물약
+re:Restores (\d+) HP immediately\.	즉시 HP $1 회복.
+re:Restores (\d+) MP immediately\.	즉시 MP $1 회복.
+re:Restores (\d+) HP and (\d+) MP immediately\.	즉시 HP $1 및 MP $2 회복.
+Critical +20 percentage points for 10 turns. Drinking again refreshes the duration; does not stack.	10턴 동안 치명타 확률 +20%p. 다시 마시면 지속 시간이 갱신되며 중첩되지 않아요.
+Accuracy +20 percentage points for 10 turns. Drinking again refreshes the duration; does not stack.	10턴 동안 명중률 +20%p. 다시 마시면 지속 시간이 갱신되며 중첩되지 않아요.
+Evasion +20 percentage points for 10 turns. Drinking again refreshes the duration; does not stack.	10턴 동안 회피율 +20%p. 다시 마시면 지속 시간이 갱신되며 중첩되지 않아요.
+Physical and magical damage +5% for 10 turns. Does not increase healing. Drinking again refreshes the duration; does not stack.	10턴 동안 물리 및 마법 피해 +5%. 회복량은 증가하지 않아요. 다시 마시면 지속 시간이 갱신되며 중첩되지 않아요.
+Armor +10% for 10 turns. Drinking again refreshes the duration; does not stack.	10턴 동안 방어력 +10%. 다시 마시면 지속 시간이 갱신되며 중첩되지 않아요.
+Pork Chop	돼지고기
+Shank Cut	사태살
+A ripe avocado. Restores health and mana slowly.	잘 익은 아보카도. 체력과 마나를 서서히 회복해요.
+Character Passive I	캐릭터 패시브 I
+Character Passive II	캐릭터 패시브 II
+Lv. —	레벨 —
+Name : —	이름 : —
+STATS	능력치
+Escape Artist: automatically clears current Root/Stun at player's turn start, then 15-turn CD. TEST BALANCE.	탈출의 달인: 플레이어 턴 시작 시 현재 속박/기절을 자동으로 해제합니다. 재사용 대기시간 15턴. 테스트 밸런스.
+re:x (\d+)	x $1
+re:Restores (\d+) HP gradually over (\d+) turns?\.	HP를 $2턴에 걸쳐 총 $1 회복합니다.
+re:Restores (\d+) MP gradually over (\d+) turns?\.	MP를 $2턴에 걸쳐 총 $1 회복합니다.
+
+# Runtime localization fixes
+Necklace	목걸이
+Inventory full. Item remains on the ground.	가방이 가득 찼어요. 아이템은 바닥에 남아 있어요.
+re:Physical damage  ([+-]?[\d.]+)%	물리 피해  $1%
+re:Magic damage  ([+-]?[\d.]+)%	마법 피해  $1%
+re:Cursed Perfection: (\d+) propert(?:y|ies)	저주받은 완벽함: 속성 $1개
+re:Picked up: (.+)	획득: $1
+re:(STR|AGI|VIT|WIS|PER)  -(\d+)	$1  -$2
+re:(WARRIOR|ARCHER|MAGE|ROGUE)   LV (\d+)   (\d+) G	$1   Lv. $2   $3 G
+re:(\d+) XP, (\d+) Gold, (.+)	경험치 $1, 골드 $2, $3
+
+# ABYSS controls and debug V2
+MOVEMENT & COMBAT	이동 및 전투
+Move / follow path	이동 / 경로 이동
+WASD / LMB	WASD / 좌클릭
+Basic attack (within range)	기본 공격 (사거리 내)
+RMB	우클릭
+Manual attack (within range)	수동 공격 (사거리 내)
+Ctrl + RMB	Ctrl + 우클릭
+Inspect enemy under cursor	커서 아래 적 정보
+Wait one turn	턴 넘기기
+Stop automatic movement	자동 이동 중지
+Pan camera	카메라 이동
+Arrows / hold MMB	방향키 / 휠 드래그
+Talk to nearby NPC	근처 NPC와 대화
+INTERFACE & SKILLS	인터페이스 및 스킬
+Open inventory	인벤토리 열기
+Open quest journal	퀘스트 창 열기
+Open character sheet	캐릭터 정보 열기
+Open skill tree	스킬 창 열기
+Use hotbar slots	단축 슬롯 사용
+Switch hotbar presets	단축 슬롯 프리셋 변경
+Search nearby traps	주변 함정 탐색
+Swap active and reserve weapons	주무기 / 예비 무기 교체
+Open menu / close window	메뉴 열기 / 창 닫기
+DEBUG SHORTCUTS	디버그 단축키
+Clear bag (keep quest items)	가방 비우기 (퀘스트 아이템 유지)
+Toggle fog of war	전장의 안개 켜기 / 끄기
+Regenerate current dungeon	현재 던전 재생성
+Lv. 30, normal SP/AP, +10,000 G	Lv. 30, 일반 SP/AP, 골드 +10,000
+Lv. 30, max base stats, 100+ SP, 100k+ G	Lv. 30, 기본 능력치 최대, SP 100+, 골드 100,000+
+Restore full HP and MP	HP / MP 전부 회복
+Teleport to valid cursor cell	커서의 이동 가능 칸으로 순간이동
+
+# ABYSS controls layout revision 3
+Move / path	이동 / 경로
+Basic attack	기본 공격
+Manual attack	수동 공격
+Enemy info	적 정보
+Hold L-Alt	왼쪽 Alt 길게
+Stop auto-move	자동 이동 중지
+Camera movement	카메라 이동
+Arrows / MMB drag	방향키 / 휠 드래그
+Talk to NPC	NPC와 대화
+Use skills / items	스킬 / 아이템 사용
+Hotbar presets	단축 슬롯 프리셋
+Swap weapons	무기 교체
+Menu / close	메뉴 / 창 닫기
+Clear bag	가방 비우기
+Toggle fog	전장의 안개 전환
+Rebuild dungeon	던전 재생성
+Lv. 30, normal SP/AP, +10k G	Lv. 30, 일반 SP/AP, 골드 +10,000
+Lv. 30, max stats, 100+ SP\n100,000+ G balance	Lv. 30, 능력치 최대, SP 100+\n보유 골드 100,000+
+Restore HP / MP	HP / MP 전부 회복
+Teleport to cursor	커서 위치로 순간이동
+
+# Missing runtime messages (2026-11-29 audit)
+Attributes are not connected.	능력치 기능이 연결되지 않았어요.
+Skills are not connected.	스킬 기능이 연결되지 않았어요.
+Skill points are not connected.	스킬 포인트 기능이 연결되지 않았어요.
+Book attribute bonus already at maximum (+30).	책으로 올릴 수 있는 능력치가 이미 최대(+30)예요.
+Cannot interact during combat.	전투 중에는 상호작용할 수 없어요.
+No accessible path.	갈 수 있는 길이 없어요.
+The Town return portal is open. Waiting for a safe staircase cell.	마을로 돌아가는 포탈이 열렸어요. 계단을 놓을 안전한 칸을 기다리는 중이에요.
+re:Leap: choose an empty tile within (\d+) tiles\. Walls and crates block the jump\.	도약: $1칸 안의 빈 칸을 고르세요. 벽과 상자는 넘을 수 없어요.
+Material	재료
+
+# Class selection START DEMO button
+START DEMO	데모 시작
+STARTING DEMO...	데모를 시작해요...
+Play your class tutorial, then visit a demo town with max level and plenty of gold to explore the dungeons. Nothing is saved.	이 데모는 직업 튜토리얼을 마친 뒤, 최고 레벨과 넉넉한 골드로 던전을 체험하는 데모 마을로 이어집니다. 진행은 저장되지 않습니다.
+
+# Alt inspection
+Dune Dragon	모래언덕 드래곤
+Ashscale Dragon	잿빛비늘 드래곤
+Ember Dragon	잿불 드래곤
+Obsidian Dragon	흑요석 드래곤
+Trident Lizard	삼지창 리자드
+Lizard Spear	리자드 창병
+Lizard Sword	리자드 검사
+Lizard Maiden	리자드 여전사
+Lizard Brute	리자드 투사
+Giant Slime Boss	거대 슬라임
+Golem1	골렘
+Golem3	골렘 3
+Golem4	골렘 4
+Golem5	골렘 5
+Open map	지도 열기

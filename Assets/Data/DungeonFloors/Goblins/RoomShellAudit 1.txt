@@ -1,0 +1,142 @@
+ABYSS room/preset audit
+Generator: Assets/Data/DungeonFloors/Goblins/GoblinFloorGenerator.asset
+Library: Assets/Data/DungeonFloors/Goblins/GoblinRoomLibrary.asset
+Cell Size: 20
+Seed range: 0..99 for Easy, Medium and Hard
+This checks logical generation; inspect rendering in Play Mode separately.
+Validated prefabs: 132
+Easy: passed=100, failed=0, levelsWithFourWay=10
+Medium: passed=100, failed=0, levelsWithFourWay=15
+Hard: passed=100, failed=0, levelsWithFourWay=13
+
+RESULT: PASS; completed=300/300; failures=0; levelsWithFourWay=38
+Four-way frequency is measured, not guaranteed by this tool.
+
+Selections in successful generations:
+G1_Arena_18x18_D: 82
+G1_Arena_18x18_L: 77
+G1_Arena_18x18_R: 81
+G1_Arena_18x18_U: 60
+G1_Arrival_17x17_DL: 77
+G1_Arrival_17x17_DR: 62
+G1_Arrival_17x17_UL: 81
+G1_Arrival_17x17_UR: 80
+G1_BentHall_18x18_D: 19
+G1_BentHall_18x18_DL: 33
+G1_BentHall_18x18_DLR: 25
+G1_BentHall_18x18_DR: 33
+G1_BentHall_18x18_L: 16
+G1_BentHall_18x18_LR: 55
+G1_BentHall_18x18_R: 24
+G1_BentHall_18x18_U: 17
+G1_BentHall_18x18_UD: 50
+G1_BentHall_18x18_UDL: 18
+G1_BentHall_18x18_UDLR: 3
+G1_BentHall_18x18_UDR: 22
+G1_BentHall_18x18_UL: 43
+G1_BentHall_18x18_ULR: 26
+G1_BentHall_18x18_UR: 50
+G1_Court_18x18_D: 28
+G1_Court_18x18_DL: 43
+G1_Court_18x18_DLR: 26
+G1_Court_18x18_DR: 34
+G1_Court_18x18_L: 19
+G1_Court_18x18_LR: 73
+G1_Court_18x18_R: 20
+G1_Court_18x18_U: 23
+G1_Court_18x18_UD: 69
+G1_Court_18x18_UDL: 17
+G1_Court_18x18_UDLR: 8
+G1_Court_18x18_UDR: 28
+G1_Court_18x18_UL: 43
+G1_Court_18x18_ULR: 21
+G1_Court_18x18_UR: 41
+G1_Crossroads_18x18_D: 16
+G1_Crossroads_18x18_DL: 39
+G1_Crossroads_18x18_DLR: 26
+G1_Crossroads_18x18_DR: 35
+G1_Crossroads_18x18_L: 18
+G1_Crossroads_18x18_LR: 57
+G1_Crossroads_18x18_R: 20
+G1_Crossroads_18x18_U: 23
+G1_Crossroads_18x18_UD: 59
+G1_Crossroads_18x18_UDL: 19
+G1_Crossroads_18x18_UDLR: 6
+G1_Crossroads_18x18_UDR: 13
+G1_Crossroads_18x18_UL: 28
+G1_Crossroads_18x18_ULR: 24
+G1_Crossroads_18x18_UR: 33
+G1_Gallery_17x18_D: 14
+G1_Gallery_17x18_DL: 37
+G1_Gallery_17x18_DLR: 30
+G1_Gallery_17x18_DR: 50
+G1_Gallery_17x18_L: 26
+G1_Gallery_17x18_LR: 59
+G1_Gallery_17x18_R: 30
+G1_Gallery_18x17_U: 21
+G1_Gallery_18x17_UD: 48
+G1_Gallery_18x17_UDL: 27
+G1_Gallery_18x17_UDLR: 6
+G1_Gallery_18x17_UDR: 26
+G1_Gallery_18x17_UL: 47
+G1_Gallery_18x17_ULR: 23
+G1_Gallery_18x17_UR: 31
+G1_PillarCourt_18x18_D: 30
+G1_PillarCourt_18x18_DL: 31
+G1_PillarCourt_18x18_DLR: 24
+G1_PillarCourt_18x18_DR: 35
+G1_PillarCourt_18x18_L: 15
+G1_PillarCourt_18x18_LR: 55
+G1_PillarCourt_18x18_R: 22
+G1_PillarCourt_18x18_U: 18
+G1_PillarCourt_18x18_UD: 64
+G1_PillarCourt_18x18_UDL: 23
+G1_PillarCourt_18x18_UDR: 23
+G1_PillarCourt_18x18_UL: 41
+G1_PillarCourt_18x18_ULR: 24
+G1_PillarCourt_18x18_UR: 34
+G1_SplitHall_18x18_D: 16
+G1_SplitHall_18x18_DL: 39
+G1_SplitHall_18x18_DLR: 22
+G1_SplitHall_18x18_DR: 38
+G1_SplitHall_18x18_L: 13
+G1_SplitHall_18x18_LR: 69
+G1_SplitHall_18x18_R: 16
+G1_SplitHall_18x18_U: 23
+G1_SplitHall_18x18_UD: 62
+G1_SplitHall_18x18_UDL: 17
+G1_SplitHall_18x18_UDLR: 7
+G1_SplitHall_18x18_UDR: 20
+G1_SplitHall_18x18_UL: 38
+G1_SplitHall_18x18_ULR: 20
+G1_SplitHall_18x18_UR: 32
+G1_TerracedHall_18x18_D: 17
+G1_TerracedHall_18x18_DL: 40
+G1_TerracedHall_18x18_DLR: 21
+G1_TerracedHall_18x18_DR: 41
+G1_TerracedHall_18x18_L: 15
+G1_TerracedHall_18x18_LR: 58
+G1_TerracedHall_18x18_R: 19
+G1_TerracedHall_18x18_U: 23
+G1_TerracedHall_18x18_UD: 59
+G1_TerracedHall_18x18_UDL: 27
+G1_TerracedHall_18x18_UDLR: 4
+G1_TerracedHall_18x18_UDR: 22
+G1_TerracedHall_18x18_UL: 26
+G1_TerracedHall_18x18_ULR: 28
+G1_TerracedHall_18x18_UR: 32
+G1_TwinBays_18x18_D: 28
+G1_TwinBays_18x18_DL: 33
+G1_TwinBays_18x18_DLR: 22
+G1_TwinBays_18x18_DR: 34
+G1_TwinBays_18x18_L: 19
+G1_TwinBays_18x18_LR: 69
+G1_TwinBays_18x18_R: 24
+G1_TwinBays_18x18_U: 16
+G1_TwinBays_18x18_UD: 45
+G1_TwinBays_18x18_UDL: 30
+G1_TwinBays_18x18_UDLR: 4
+G1_TwinBays_18x18_UDR: 31
+G1_TwinBays_18x18_UL: 53
+G1_TwinBays_18x18_ULR: 25
+G1_TwinBays_18x18_UR: 32

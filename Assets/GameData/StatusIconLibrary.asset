@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fea5f8ced77544d49dad732b43d9b12c, type: 3}
+  m_Name: StatusIconLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.StatusIconLibrary
+  entries:
+  - status: 0
+    icon: {fileID: 7736501855701581505, guid: 60562c070aa15914f8fef49aa8b93d1c, type: 3}
+  - status: 1
+    icon: {fileID: -222394195577785608, guid: 6bd0c23f250bda349a64a42d4090fb6a, type: 3}
+  - status: 2
+    icon: {fileID: 21300000, guid: 1178d73e3c806544c8da481f1b7b08c8, type: 3}
+  - status: 3
+    icon: {fileID: 21300000, guid: 725696fe18d7374448282b88ba452c28, type: 3}
+  - status: 4
+    icon: {fileID: 21300000, guid: 07f68d0badf0d1c4ab4339574264344e, type: 3}
+  - status: 5
+    icon: {fileID: -5105903152727900799, guid: b35153293b0104641ad0b7028998725e, type: 3}
+  - status: 6
+    icon: {fileID: 21300000, guid: 9cc6feb8d88ef9443af7bb5f359dd56f, type: 3}
+  - status: 7
+    icon: {fileID: 21300000, guid: 35a4d6fd876738348b5fca014e619c82, type: 3}
+  - status: 8
+    icon: {fileID: -3622584326319409647, guid: a364cd5315c9bc44a8c50d0ea3aa4526, type: 3}
+  - status: 9
+    icon: {fileID: 1523536435690674171, guid: 45944e35a796a6449890a107b8355404, type: 3}
+  - status: 10
+    icon: {fileID: 1854852795684362043, guid: 7865af9cdcc61f748b3ddc037722de2a, type: 3}
+  - status: 20
+    icon: {fileID: 21300000, guid: 096d26055b404534a9dd0e2f970e1847, type: 3}
+  - status: 21
+    icon: {fileID: 21300000, guid: d925eebec3d54b08bddb7de7e5eb331c, type: 3}
+  - status: 22
+    icon: {fileID: -3356535188324810199, guid: 672df2cc9fbb705468db9233f5160f70, type: 3}
+  - status: 23
+    icon: {fileID: 5088323975148829934, guid: 02240b49bcd800646804923771de809f, type: 3}
+  - status: 24
+    icon: {fileID: 21300000, guid: fbb9457ec168484f92953ccaa52ffdc2, type: 3}
+  - status: 40
+    icon: {fileID: 21300000, guid: a2022b05c1c1ea14bbc6c59811632df1, type: 3}
+  - status: 41
+    icon: {fileID: 21300000, guid: 89f09b02cd2a5aa4485e2a7138c8017f, type: 3}
+  - status: 42
+    icon: {fileID: -902086654454736923, guid: 2e20ebd54150edc4db5e630d0ae6b84b, type: 3}
+  - status: 43
+    icon: {fileID: 21300000, guid: 08d94dac7f707e14bbf271ef2e319e69, type: 3}
+  - status: 44
+    icon: {fileID: 21300000, guid: ab10051ffa5665d4da1056fa78ce39ed, type: 3}
+  - status: 45
+    icon: {fileID: 21300000, guid: f99795d1b062a524ea224b694ecc91a7, type: 3}
+  - status: 46
+    icon: {fileID: 21300000, guid: ff66cd67047057f47a3ac15218b0917c, type: 3}
+  - status: 47
+    icon: {fileID: -3884152799943280152, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+  - status: 48
+    icon: {fileID: -5707559283319598062, guid: 31ba31cc4b3452b47b37e580a9e04155, type: 3}
+  - status: 49
+    icon: {fileID: 21300000, guid: 975b65600ee3b63419adc20222613400, type: 3}
+  - status: 50
+    icon: {fileID: 21300000, guid: f3895a5c2bc233948a0ea089dd048502, type: 3}
+  - status: 51
+    icon: {fileID: 21300000, guid: 1998d495b652e50479e96ef02c4508ee, type: 3}
+  - status: 11
+    icon: {fileID: 21300000, guid: 1950c6646c20a904ea43a9513cc28eba, type: 3}
+  - status: 12
+    icon: {fileID: 21300000, guid: a144b67e2d9634844b0b24e1fe5ddc3e, type: 3}
+  - status: 53
+    icon: {fileID: 21300000, guid: 9cc6feb8d88ef9443af7bb5f359dd56f, type: 3}
+  - status: 54
+    icon: {fileID: 21300000, guid: 9cc6feb8d88ef9443af7bb5f359dd56f, type: 3}
+  - status: 55
+    icon: {fileID: 21300000, guid: 9cc6feb8d88ef9443af7bb5f359dd56f, type: 3}
+  - status: 56
+    icon: {fileID: 21300000, guid: 9cc6feb8d88ef9443af7bb5f359dd56f, type: 3}
+  - status: 57
+    icon: {fileID: 21300000, guid: 9cc6feb8d88ef9443af7bb5f359dd56f, type: 3}
+  - status: 58
+    icon: {fileID: 21300000, guid: 9cc6feb8d88ef9443af7bb5f359dd56f, type: 3}
+  - status: 59
+    icon: {fileID: -5707559283319598062, guid: 31ba31cc4b3452b47b37e580a9e04155, type: 3}
+  - status: 60
+    icon: {fileID: -902086654454736923, guid: 2e20ebd54150edc4db5e630d0ae6b84b, type: 3}
+  - status: 61
+    icon: {fileID: 21300000, guid: 89f09b02cd2a5aa4485e2a7138c8017f, type: 3}
+  - status: 62
+    icon: {fileID: 4916045175291193189, guid: 72ffb0bf91e280544a66f805154ba09e, type: 3}
+  - status: 63
+    icon: {fileID: 21300000, guid: 096d26055b404534a9dd0e2f970e1847, type: 3}
+  - status: 64
+    icon: {fileID: -3356535188324810199, guid: 672df2cc9fbb705468db9233f5160f70, type: 3}

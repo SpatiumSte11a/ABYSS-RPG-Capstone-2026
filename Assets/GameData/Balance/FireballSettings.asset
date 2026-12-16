@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7131305c9a8ed8b4584f7437387725bd, type: 3}
+  m_Name: FireballSettings
+  m_EditorClassIdentifier: Assembly-CSharp::FireballSettings
+  mode: 0
+  wallHalfLength: 1
+  meteorHeight: 5
+  meteorPortalPrefab: {fileID: 0}
+  meteorHorizontalOffset: 0
+  meteorFallDuration: 0
+  missileCount: 5
+  centerHitChancePercent: 60
+  impactDamage: 14
+  wisPercentPerPoint: 1
+  groundDamage: 4
+  burnDamage: 3
+  groundRounds: 3
+  burnTurns: 3
+  missilePrefab: {fileID: 2162828915158077181, guid: cee9151d1c1c175498f193ee26e75458, type: 3}
+  groundPrefab: {fileID: 4892270844012308931, guid: 9af45d0a9e3261647980e01743ba4d4b, type: 3}
+  burnPrefab: {fileID: 4892270844012308931, guid: 7cfa315ab53d6294f8632ad92b46a7f3, type: 3}
+  burnHeight: 1
+  impactPrefab: {fileID: 3011328989191876747, guid: e7522d503eb87c34d990e8befafa8d64, type: 3}
+  cameraShakeDistance: 0
+  cameraShakeDuration: 0

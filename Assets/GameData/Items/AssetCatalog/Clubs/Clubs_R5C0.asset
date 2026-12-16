@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Clubs_R5C0
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uCCAD\uB3D9 \uC804\uD22C \uB9DD\uCE58"
+  icon: {fileID: -4955484472079470592, guid: 0858ea209bea4a64d959cd52d48a140b, type: 3}
+  description: "\uCCAD\uB3D9 \uC7AC\uC9C8\uC758 \uC804\uD22C \uB9DD\uCE58. \uBC29\uC5B4\uB97C \uB6AB\uB294 \uB454\uAE30. \uC804\uC6A9 \uD074\uB798\uC2A4 \uC2A4\uD0AC\uC740 \uC5C6\uB2E4."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 3fb0933f9f64782439c9e45f1c4e96d0, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af13dfb3a4bc490c8b701fe8110970df, type: 3}
+  m_Name: ArcherClass
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerClassDefinition
+  classId: 2
+  displayName: Archer
+  role: RANGED HUNTER
+  description: A hooded ranger who reads the dark from afar and never lets a target close the distance.
+  playstyle: Keep your distance and pick enemies off with precise shots before they reach you.
+  portrait: {fileID: -8301055310668504393, guid: 0bcc108628a2fb14fb6c86a156708634, type: 3}
+  previewFrames:
+  - {fileID: -7132172409892320828, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  - {fileID: -1353735933490891112, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  - {fileID: 3001767060249510921, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  - {fileID: -2936497657700248757, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  - {fileID: 818616984480399886, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  - {fileID: -3506536579647068688, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  - {fileID: 7243941689720402736, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  - {fileID: -5511490489121558247, guid: fa69a1e356722314fa08845c155b5c6e, type: 3}
+  appearance: {fileID: 11400000, guid: 6af98466865a44a3b220b888d6557bd9, type: 2}
+  startingWeapon: {fileID: 11400000, guid: 5c25734882d0676498ae1a5a55e56a53, type: 2}
+  mainAttribute: 4
+  strength: 10
+  agility: 11
+  vitality: 10
+  wisdom: 10
+  perception: 11
+  signatureSkills:
+  - {fileID: 11400000, guid: d88f8f36d269420d9f65e2b2940e0202, type: 2}
+  - {fileID: 11400000, guid: 9c84b935c28e7fd4181f51eea7fa0f27, type: 2}
+  - {fileID: 11400000, guid: f7b78dd5dbb2bc94cbea3590bf42425e, type: 2}

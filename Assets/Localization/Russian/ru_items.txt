@@ -1,0 +1,163 @@
+# Названия, описания и подсказки предметов
+# Классовое снаряжение: «Bronze Warrior Helmet» → «Шлем воина (бронза)».
+# Класс записан прямо в шаблоне (в родительном падеже), чтобы не путать с отдельным словом «Воин».
+re:Gold Warrior (Armor|Boots|Helmet|Robe)	$1 воина (золото)
+re:Gold Archer (Armor|Boots|Helmet|Robe)	$1 лучника (золото)
+re:Gold Mage (Armor|Boots|Helmet|Robe)	$1 мага (золото)
+re:Gold Rogue (Armor|Boots|Helmet|Robe)	$1 разбойника (золото)
+re:(Bronze|Silver|Emerald|Diamond|Adamantite|Arcanite) Warrior (Armor|Boots|Helmet|Robe)	$2 воина ($1)
+re:(Bronze|Silver|Emerald|Diamond|Adamantite|Arcanite) Archer (Armor|Boots|Helmet|Robe)	$2 лучника ($1)
+re:(Bronze|Silver|Emerald|Diamond|Adamantite|Arcanite) Mage (Armor|Boots|Helmet|Robe)	$2 мага ($1)
+re:(Bronze|Silver|Emerald|Diamond|Adamantite|Arcanite) Rogue (Armor|Boots|Helmet|Robe)	$2 разбойника ($1)
+# Описание: «A bronze helmet crafted for a warrior.» → «Шлем из бронзы — снаряжение для воина.»
+re:An? (bronze|silver|gold|emerald|diamond|adamantite|arcanite) (armor|boots|helmet|robe) crafted for an? (warrior|archer|mage|rogue)\.	$2 $1 — снаряжение для $3.
+Bronze	бронза
+Silver	серебро
+Emerald	изумруд
+Diamond	алмаз
+Adamantite	адамантит
+Arcanite	арканит
+bronze	из бронзы
+silver	из серебра
+gold	из золота
+emerald	из изумруда
+diamond	из алмаза
+adamantite	из адамантита
+arcanite	из арканита
+Armor	Доспех
+Boots	Сапоги
+Helmet	Шлем
+Robe	Мантия
+armor	Доспех
+boots	Сапоги
+helmet	Шлем
+robe	Мантия
+Warrior	Воин
+Archer	Лучник
+Mage	Маг
+Rogue	Разбойник
+warrior	воина
+archer	лучника
+mage	мага
+rogue	разбойника
+
+# Оружие и щиты
+Bronze Bow	Бронзовый лук
+Bronze Dagger	Бронзовый кинжал
+Bronze Staff	Бронзовый посох
+Bronze Sword	Бронзовый меч
+Goblin Guard Shield	Щит гоблина-стража
+Goblin Hide	Гоблинская шкура
+Test Spear	Тестовое копьё
+TestSpear	Тестовое копьё
+Wooden Shield	Деревянный щит
+WoodenShield	Деревянный щит
+A light bronze dagger, quick in a rogue's hand.	Лёгкий бронзовый кинжал, быстрый в руке разбойника.
+A simple bronze sword.	Простой бронзовый меч.
+A simple bronze-tipped bow. Required for Archer skills.	Простой лук с бронзовыми накладками. Нужен для навыков лучника.
+A simple bronze-tipped staff carried by apprentice mages.	Простой посох с бронзовым навершием, какие носят ученики магов.
+A temporary item created for testing.	Временный предмет для тестов.
+
+# Зелья
+Health Potion 20	Зелье здоровья 20
+Health Potion 50	Зелье здоровья 50
+Health Potion 100	Зелье здоровья 100
+Mana Potion 20	Зелье маны 20
+Mana Potion 50	Зелье маны 50
+Mana Potion 100	Зелье маны 100
+re:Restores (\d+) HP\.	Восстанавливает $1 ОЗ.
+re:Restores (\d+) MP\.	Восстанавливает $1 ОМ.
+
+# Еда
+Apple	Яблоко
+Abocado	Авокадо
+Avocado	Авокадо
+Banana	Банан
+Chicken	Куриная ножка
+Egg	Варёное яйцо
+Grapes	Виноград
+Pear	Груша
+Pineapple	Ананас
+Porkchop	Свиная отбивная
+Ribs	Рёбрышки
+RoastBeef	Ростбиф
+Roast Beef	Ростбиф
+Steak	Стейк
+Watermelon	Арбуз
+ShankCut	Голяшка
+A boiled egg. A light meal that heals slowly.	Варёное яйцо. Лёгкая еда, медленно восстанавливает здоровье.
+A bunch of grapes. A light snack that restores mana slowly.	Гроздь винограда. Лёгкий перекус, медленно восстанавливает ману.
+A crisp apple. A light snack that restores mana slowly.	Хрустящее яблоко. Лёгкий перекус, медленно восстанавливает ману.
+A juicy pear. A light snack that restores mana slowly.	Сочная груша. Лёгкий перекус, медленно восстанавливает ману.
+A large cut of roast beef. A hearty meal that heals slowly.	Большой кусок ростбифа. Сытная еда, медленно восстанавливает здоровье.
+A marbled steak. A hearty meal that heals slowly.	Мраморный стейк. Сытная еда, медленно восстанавливает здоровье.
+A ripe avocado. A light snack that restores mana slowly.	Спелый авокадо. Лёгкий перекус, медленно восстанавливает ману.
+A roasted drumstick. A hearty meal that heals slowly.	Жареная ножка. Сытная еда, медленно восстанавливает здоровье.
+A round shank cut with the bone in. A hearty meal that heals slowly.	Голяшка на кости. Сытная еда, медленно восстанавливает здоровье.
+A slice of watermelon. A light snack that restores mana slowly.	Ломтик арбуза. Лёгкий перекус, медленно восстанавливает ману.
+A sweet banana. A light snack that restores mana slowly.	Сладкий банан. Лёгкий перекус, медленно восстанавливает ману.
+A thick pork chop. A hearty meal that heals slowly.	Толстая свиная отбивная. Сытная еда, медленно восстанавливает здоровье.
+A whole pineapple. A light snack that restores mana slowly.	Целый ананас. Лёгкий перекус, медленно восстанавливает ману.
+Grilled ribs. A hearty meal that heals slowly.	Рёбрышки на гриле. Сытная еда, медленно восстанавливает здоровье.
+Food recovery is not connected.	Восстановление от еды не подключено.
+
+# Строки подсказки предмета (ItemTooltipText)
+Weapon	Оружие
+Off-hand	Вторая рука
+Ring	Кольцо
+Consumable	Расходуемое
+Equipment	Снаряжение
+Quest	Задание
+re:Damage  (\d+)	Урон  $1
+re:Range  (\d+)	Дальность  $1
+re:(STR|AGI|VIT|WIS|PER)  \+(\d+)	$1  +$2
+re:Armor  ([\d.]+)	Броня  $1
+re:Accuracy  ([\d.]+)%	Меткость  $1%
+re:Critical chance  ([\d.]+)%	Шанс крита  $1%
+re:Dodge  ([\d.]+)%	Уклонение  $1%
+re:Armor penetration  ([\d.]+)%	Пробивание брони  $1%
+re:Block chance  ([\d.]+)%	Шанс блока  $1%
+re:Restore HP  (\d+)	Восст. ОЗ  $1
+re:Restore MP  (\d+)	Восст. ОМ  $1
+re:Recovers (\d+) (HP|MP) total over (\d+) turns?	Восстанавливает $1 $2 (ходов: $3)
+re:Damage  ([+-][\d.]+)	Урон  $1
+re:Range  ([+-][\d.]+)	Дальность  $1
+re:Armor  ([+-][\d.]+)	Броня  $1
+re:Accuracy  ([+-][\d.]+)%	Меткость  $1%
+re:Critical chance  ([+-][\d.]+)%	Шанс крита  $1%
+re:Dodge  ([+-][\d.]+)%	Уклонение  $1%
+re:Armor penetration  ([+-][\d.]+)%	Пробивание брони  $1%
+re:Block chance  ([+-][\d.]+)%	Шанс блока  $1%
+HP	ОЗ
+MP	ОМ
+
+# Оружие высших уровней (серебро — арканит)
+Silver Bow	Серебряный лук
+Silver Dagger	Серебряный кинжал
+Silver Staff	Серебряный посох
+Silver Sword	Серебряный меч
+Gold Bow	Золотой лук
+Gold Dagger	Золотой кинжал
+Gold Staff	Золотой посох
+Gold Sword	Золотой меч
+Emerald Bow	Изумрудный лук
+Emerald Dagger	Изумрудный кинжал
+Emerald Staff	Изумрудный посох
+Emerald Sword	Изумрудный меч
+Diamond Bow	Алмазный лук
+Diamond Dagger	Алмазный кинжал
+Diamond Staff	Алмазный посох
+Diamond Sword	Алмазный меч
+Adamantite Bow	Адамантитовый лук
+Adamantite Dagger	Адамантитовый кинжал
+Adamantite Staff	Адамантитовый посох
+Adamantite Sword	Адамантитовый меч
+Arcanite Bow	Арканитовый лук
+Arcanite Dagger	Арканитовый кинжал
+Arcanite Staff	Арканитовый посох
+Arcanite Sword	Арканитовый меч
+re:An? (silver|gold|emerald|diamond|adamantite|arcanite) (bow|dagger|staff|sword)\.	$2 $1.
+bow	Лук
+dagger	Кинжал
+staff	Посох
+sword	Меч

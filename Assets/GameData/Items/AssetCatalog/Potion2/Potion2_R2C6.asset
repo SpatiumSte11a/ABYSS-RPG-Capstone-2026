@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Potion2_R2C6
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uBCF4\uB78F\uBE5B \uC601\uC57D \uBB3C\uC57D (\uC6D0\uBFD4 \uD50C\uB77C\uC2A4\uD06C, \uB300)"
+  icon: {fileID: 16974230483891853, guid: 00980b8d44d9e354981567fa8c1cc262, type: 3}
+  description: Restores 84 HP and 84 MP immediately.
+  category: 0
+  maxStack: 99
+  equipment: {fileID: 0}
+  materialSalePrice: 0
+  healAmount: 84
+  manaAmount: 84
+  potionBuff: 0
+  potionBuffPercent: 0
+  potionBuffTurns: 10
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0
+  raisesAttribute: 0
+  bookAttribute: 0
+  bookAttributeAmount: 1
+  bookSkillPoints: 0
+  resetsSkills: 0

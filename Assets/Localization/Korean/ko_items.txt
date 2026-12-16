@@ -1,0 +1,174 @@
+# 아이템 이름·설명·툴팁
+# 직업 장비: "Bronze Warrior Helmet" 같은 이름과 "A bronze helmet crafted for a warrior." 설명
+re:Gold (Warrior|Archer|Mage|Rogue) (Armor|Boots|Helmet|Robe)	금 $1 $2
+re:(Bronze|Silver|Gold|Emerald|Diamond|Adamantite|Arcanite) (Warrior|Archer|Mage|Rogue) (Armor|Boots|Helmet|Robe)	$1 $2 $3
+re:A (bronze|silver|gold|emerald|diamond|adamantite|arcanite) (armor|boots|helmet|robe) crafted for a (warrior|archer|mage|rogue)\.	$3 $1 $2.
+re:An? (bronze|silver|gold|emerald|diamond|adamantite|arcanite) (armor|boots|helmet|robe) crafted for an? (warrior|archer|mage|rogue)\.	$3 $1 $2.
+Bronze	청동
+Silver	은
+Emerald	에메랄드
+Diamond	다이아몬드
+Adamantite	아다만타이트
+Arcanite	아케나이트
+bronze	청동
+silver	은
+gold	금
+emerald	에메랄드
+diamond	다이아몬드
+adamantite	아다만타이트
+arcanite	아케나이트
+Armor	갑옷
+Boots	신발
+Helmet	투구
+Robe	로브
+armor	갑옷
+boots	신발
+helmet	투구
+robe	로브
+Warrior	전사
+Archer	궁수
+Mage	마법사
+Rogue	도적
+warrior	전사
+archer	궁수
+mage	마법사
+rogue	도적
+
+# 무기·방패
+Bronze Bow	청동 활
+Bronze Dagger	청동 단검
+Bronze Staff	청동 지팡이
+Bronze Sword	청동 검
+Goblin Guard Shield	고블린 수비 방패
+Goblin Hide	고블린 가죽
+Test Spear	시험용 창
+TestSpear	시험용 창
+Wooden Shield	나무 방패
+WoodenShield	나무 방패
+A light bronze dagger, quick in a rogue's hand.	가벼운 청동 단검. 도적의 손에서 날래게 움직인다.
+A simple bronze sword.	평범한 청동 검.
+A simple bronze-tipped bow. Required for Archer skills.	청동 촉을 단 평범한 활. 궁수 스킬에 필요하다.
+A simple bronze-tipped staff carried by apprentice mages.	견습 마법사들이 드는 청동 장식 지팡이.
+A temporary item created for testing.	시험용으로 만든 임시 아이템.
+
+# 물약
+Health Potion 20	체력 물약 20
+Health Potion 50	체력 물약 50
+Health Potion 100	체력 물약 100
+Mana Potion 20	마나 물약 20
+Mana Potion 50	마나 물약 50
+Mana Potion 100	마나 물약 100
+re:Restores (\d+) HP\.	HP를 $1 회복해요.
+re:Restores (\d+) MP\.	MP를 $1 회복해요.
+
+# 음식
+Apple	사과
+Abocado	아보카도
+Avocado	아보카도
+Banana	바나나
+Chicken	닭다리
+Egg	삶은 달걀
+Grapes	포도
+Pear	배
+Pineapple	파인애플
+Porkchop	돼지갈비
+Ribs	갈비
+RoastBeef	로스트 비프
+Roast Beef	로스트 비프
+Steak	스테이크
+Watermelon	수박
+ShankCut	사태살
+A boiled egg. A light meal that heals slowly.	삶은 달걀. 천천히 체력을 회복하는 가벼운 식사.
+A bunch of grapes. A light snack that restores mana slowly.	포도 한 송이. 천천히 마나를 회복하는 가벼운 간식.
+A crisp apple. A light snack that restores mana slowly.	아삭한 사과. 천천히 마나를 회복하는 가벼운 간식.
+A juicy pear. A light snack that restores mana slowly.	즙이 많은 배. 천천히 마나를 회복하는 가벼운 간식.
+A large cut of roast beef. A hearty meal that heals slowly.	커다란 로스트 비프. 천천히 체력을 회복하는 든든한 식사.
+A marbled steak. A hearty meal that heals slowly.	마블링 가득한 스테이크. 천천히 체력을 회복하는 든든한 식사.
+A ripe avocado. A light snack that restores mana slowly.	잘 익은 아보카도. 천천히 마나를 회복하는 가벼운 간식.
+A roasted drumstick. A hearty meal that heals slowly.	구운 닭다리. 천천히 체력을 회복하는 든든한 식사.
+A round shank cut with the bone in. A hearty meal that heals slowly.	뼈째 썬 사태살. 천천히 체력을 회복하는 든든한 식사.
+A slice of watermelon. A light snack that restores mana slowly.	수박 한 조각. 천천히 마나를 회복하는 가벼운 간식.
+A sweet banana. A light snack that restores mana slowly.	달콤한 바나나. 천천히 마나를 회복하는 가벼운 간식.
+A thick pork chop. A hearty meal that heals slowly.	두툼한 돼지갈비. 천천히 체력을 회복하는 든든한 식사.
+A whole pineapple. A light snack that restores mana slowly.	파인애플 한 통. 천천히 마나를 회복하는 가벼운 간식.
+Grilled ribs. A hearty meal that heals slowly.	구운 갈비. 천천히 체력을 회복하는 든든한 식사.
+Food recovery is not connected.	음식 회복 기능이 연결되지 않았어요.
+
+# 아이템 툴팁 줄 (ItemTooltipText)
+Weapon	무기
+Off-hand	보조 손
+Ring	반지
+Consumable	소모품
+Equipment	장비
+Quest	퀘스트
+re:Damage  (\d+)	피해  $1
+re:Range  (\d+)	사거리  $1
+re:(STR|AGI|VIT|WIS|PER)  \+(\d+)	$1  +$2
+re:Armor  ([\d.]+)	방어력  $1
+re:Accuracy  ([\d.]+)%	명중률  $1%
+re:Critical chance  ([\d.]+)%	치명타 확률  $1%
+re:Dodge  ([\d.]+)%	회피율  $1%
+re:Armor penetration  ([\d.]+)%	방어 관통  $1%
+re:Block chance  ([\d.]+)%	막기 확률  $1%
+re:Restore HP  (\d+)	HP 회복량  $1
+re:Restore MP  (\d+)	MP 회복량  $1
+re:Recovers (\d+) (HP|MP) total over (\d+) turns?	$3턴에 걸쳐 $2 $1 회복
+re:Damage  ([+-][\d.]+)	피해  $1
+re:Range  ([+-][\d.]+)	사거리  $1
+re:Armor  ([+-][\d.]+)	방어력  $1
+re:Accuracy  ([+-][\d.]+)%	명중률  $1%
+re:Critical chance  ([+-][\d.]+)%	치명타 확률  $1%
+re:Dodge  ([+-][\d.]+)%	회피율  $1%
+re:Armor penetration  ([+-][\d.]+)%	방어 관통  $1%
+re:Block chance  ([+-][\d.]+)%	막기 확률  $1%
+
+# 상위 등급 무기 (은~아케나이트)
+Silver Bow	은 활
+Silver Dagger	은 단검
+Silver Staff	은 지팡이
+Silver Sword	은 검
+Gold Bow	금 활
+Gold Dagger	금 단검
+Gold Staff	금 지팡이
+Gold Sword	금 검
+Emerald Bow	에메랄드 활
+Emerald Dagger	에메랄드 단검
+Emerald Staff	에메랄드 지팡이
+Emerald Sword	에메랄드 검
+Diamond Bow	다이아몬드 활
+Diamond Dagger	다이아몬드 단검
+Diamond Staff	다이아몬드 지팡이
+Diamond Sword	다이아몬드 검
+Adamantite Bow	아다만타이트 활
+Adamantite Dagger	아다만타이트 단검
+Adamantite Staff	아다만타이트 지팡이
+Adamantite Sword	아다만타이트 검
+Arcanite Bow	아케나이트 활
+Arcanite Dagger	아케나이트 단검
+Arcanite Staff	아케나이트 지팡이
+Arcanite Sword	아케나이트 검
+re:An? (silver|gold) (bow|dagger|staff|sword)\.	$1으로 만든 $2.
+re:An? (emerald|diamond|adamantite|arcanite) (bow|dagger|staff|sword)\.	$1로 만든 $2.
+bow	활
+dagger	단검
+staff	지팡이
+sword	검
+# 책 (소비): 능력치·스킬 포인트·스킬 초기화
+Book of Strength	힘의 책
+Book of Agility	민첩의 책
+Book of Vitality	체력의 책
+Book of Wisdom	지혜의 책
+Book of Perception	통찰의 책
+Book of Insight	깨달음의 책
+Book of Oblivion	망각의 책
+Read to permanently gain +1 bonus STR, like equipment (does not count for equipment requirements).	읽으면 힘(STR) 추가 능력치가 영구히 +1 됩니다. 장비 보너스처럼 더해지고, 장비 착용 조건에는 세지 않아요.
+Read to permanently gain +1 bonus AGI, like equipment (does not count for equipment requirements).	읽으면 민첩(AGI) 추가 능력치가 영구히 +1 됩니다. 장비 보너스처럼 더해지고, 장비 착용 조건에는 세지 않아요.
+Read to permanently gain +1 bonus VIT, like equipment (does not count for equipment requirements).	읽으면 체력(VIT) 추가 능력치가 영구히 +1 됩니다. 장비 보너스처럼 더해지고, 장비 착용 조건에는 세지 않아요.
+Read to permanently gain +1 bonus WIS, like equipment (does not count for equipment requirements).	읽으면 지혜(WIS) 추가 능력치가 영구히 +1 됩니다. 장비 보너스처럼 더해지고, 장비 착용 조건에는 세지 않아요.
+Read to permanently gain +1 bonus PER, like equipment (does not count for equipment requirements).	읽으면 통찰(PER) 추가 능력치가 영구히 +1 됩니다. 장비 보너스처럼 더해지고, 장비 착용 조건에는 세지 않아요.
+Read to gain 1 Skill Point.	읽으면 스킬 포인트를 1 얻습니다.
+Read to forget all learned skills and get back every Skill Point spent on them.	읽으면 배운 스킬을 모두 잊고, 그 스킬에 쓴 스킬 포인트를 모두 돌려받습니다.
+re:(.+) read: (STR|AGI|VIT|WIS|PER) \+(\d+)	$1 읽음: $2 +$3
+re:(.+) read: Skill Point \+(\d+)	$1 읽음: 스킬 포인트 +$2
+re:(.+) read: skills reset, Skill Point \+(\d+)	$1 읽음: 스킬 초기화, 스킬 포인트 +$2
+No learned skills to reset.	초기화할 스킬이 없어요.

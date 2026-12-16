@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a10c31133578f7f4390770ec7fd478fa, type: 3}
+  m_Name: BowsAndArrows_R0C3
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentItemData
+  itemName: "\uC5D0\uBA54\uB784\uB4DC \uB2E8\uAD81"
+  slot: 0
+  bonusAttribute: 1
+  attributeBonus: 1
+  requiredAttribute: 4
+  requiredBaseAttribute: 13
+  requiredSecondaryAttribute: 1
+  requiredSecondaryBaseAttribute: 0
+  requiredLevel: 7
+  requiresEitherBaseAttribute: 0
+  requiresLevelOrBaseAttribute: 1
+  attackType: 1
+  weaponFamily: 3
+  baseDamage: 19
+  attackRange: 4
+  accuracyBonus: 2
+  critChanceBonus: 0
+  dodgeBonus: 2
+  armorPenetrationBonus: 0
+  magicPowerBonusPercent: 0
+  mageAttackManaCostModifier: 0
+  mageAttackCooldownModifier: 0
+  armor: 0
+  canBlock: 0
+  isShield: 0
+  blockChanceBonus: 0

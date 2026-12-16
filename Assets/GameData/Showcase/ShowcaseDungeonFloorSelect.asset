@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73d047c5e60d444cacc824a9a8ae6a87, type: 3}
+  m_Name: ShowcaseDungeonFloorSelect
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonFloorSelectSettings
+  floors:
+  - label: '[Forest]'
+    title: Slime Forest
+    scene: Showcase_SlimeForest
+    requiredQuest: {fileID: 0}
+    clearQuest: {fileID: 0}
+    art: {fileID: 2637800867936719918, guid: 0bedbe93499d465f85034458dc6ff838, type: 3}
+    artFace: 0.3
+    artSizeMultiplier: 1.45
+    artOffsetX: -34
+    recommendedLevel: 0
+    color: {r: 0.18, g: 0.32, b: 0.2, a: 1}
+  - label: '[B1]'
+    title: Goblin Den
+    scene: Showcase_Goblins
+    requiredQuest: {fileID: 0}
+    clearQuest: {fileID: 0}
+    art: {fileID: 7359952602223330568, guid: 552a9d49743ac8940bec8bc7c5e3ca2b, type: 3}
+    artFace: 0.38
+    recommendedLevel: 0
+    color: {r: 0.24, g: 0.3, b: 0.16, a: 1}
+  - label: '[B2]'
+    title: Skeleton Crypt
+    scene: Showcase_Skeletons
+    requiredQuest: {fileID: 0}
+    clearQuest: {fileID: 0}
+    art: {fileID: -6201857198974045655, guid: 71cff874233eb794d921722845346586, type: 3}
+    artFace: 0.28
+    recommendedLevel: 0
+    color: {r: 0.25, g: 0.17, b: 0.32, a: 1}
+  - label: '[B3]'
+    title: Golem Ruins
+    scene: Showcase_Golems
+    requiredQuest: {fileID: 0}
+    clearQuest: {fileID: 0}
+    art: {fileID: 393847590573416183, guid: 4a55009f112da8840a4fbc797210edc2, type: 3}
+    artFace: 0.15
+    recommendedLevel: 0
+    color: {r: 0.16, g: 0.25, b: 0.34, a: 1}
+  - label: '[B4]'
+    title: Scorched Desert
+    scene: Showcase_Desert
+    requiredQuest: {fileID: 0}
+    clearQuest: {fileID: 0}
+    art: {fileID: 5165697400855327992, guid: 697059bba61f2be4783b02d0dff57011, type: 3}
+    artFace: 0.13
+    recommendedLevel: 0
+    color: {r: 0.42, g: 0.26, b: 0.12, a: 1}
+  windowWidth: 552
+  bannerHeight: 120
+  bannerSpacing: 10
+  visibleBanners: 3
+  windowFrame: {fileID: -1922417273455563661, guid: 9273bcde4a1d901418fb5d52a2fb3212, type: 3}
+  bannerFrame: {fileID: -1578664672112529904, guid: 4f7b103d856284c44bea948f76e26f46, type: 3}
+  bannerHoverFrame: {fileID: 5045034226973317698, guid: 4f7b103d856284c44bea948f76e26f46, type: 3}
+  bannerPressedFrame: {fileID: -1479090974094445886, guid: 4f7b103d856284c44bea948f76e26f46, type: 3}
+  framePixelMultiplier: 0.5
+  frameColor: {r: 0.32, g: 0.36, b: 0.6, a: 1}
+  frameHoverColor: {r: 0.92, g: 0.81, b: 0.7, a: 1}
+  windowColor: {r: 0.086, g: 0.078, b: 0.176, a: 0.98}
+  labelColor: {r: 0.92, g: 0.81, b: 0.7, a: 1}
+  clearColor: {r: 1, g: 0.86, b: 0.5, a: 1}
+  enterColor: {r: 0.6, g: 1, b: 0.7, a: 1}
+  lockedColor: {r: 0.6, g: 0.6, b: 0.72, a: 1}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Helmets_R3C4
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uBFD4 \uD22C\uAD6C"
+  icon: {fileID: -7613409721106852336, guid: ee09b9e881b3ea947b2449d92bc65c9e, type: 3}
+  description: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uC7AC\uC9C8\uC758 \uBFD4 \uD22C\uAD6C. \uBA38\uB9AC\uC5D0 \uC4F0\uB294 \uBC29\uC5B4\uAD6C."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: df349f5559b5ce047a55cb48dcbdfefc, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Daggers_R6C2
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uAE08 \uC758\uC2DD\uC6A9 \uB2E8\uAC80"
+  icon: {fileID: 4095087263722766087, guid: 0fcb44a4c40ec65448288c7f976b83a0, type: 3}
+  description: "\uAE08 \uC7AC\uC9C8\uC758 \uC758\uC2DD\uC6A9 \uB2E8\uAC80. \uB3C4\uC801 \uC2A4\uD0AC\uC5D0 \uC4F8 \uC218 \uC788\uB294 \uB2E8\uAC80."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 574fdaeb887b35f4c8864bd0134b4e59, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: MageHelmet_Silver
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: Silver Mage Helmet
+  icon: {fileID: -5911520438162888742, guid: 6614e2e50077d73449fc3f76373b780c, type: 3}
+  description: A silver helmet crafted for a mage.
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: eb62f08361ba8ea42884d46e4eef7ada, type: 2}
+  healAmount: 0
+  manaAmount: 0

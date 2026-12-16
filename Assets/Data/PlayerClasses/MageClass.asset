@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af13dfb3a4bc490c8b701fe8110970df, type: 3}
+  m_Name: MageClass
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerClassDefinition
+  classId: 1
+  displayName: Mage
+  role: ARCANE CASTER
+  description: A scholar of forbidden arcana who bends fire, frost and raw magic at will.
+  playstyle: Stay behind the line and control the field with bolts, flames and ice.
+  portrait: {fileID: -2803977202815716872, guid: 59f7b9645b15d0c4e868ce16a6542ab5, type: 3}
+  previewFrames:
+  - {fileID: -1148549506395744826, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  - {fileID: -3893778685008364985, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  - {fileID: -2108223465486433706, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  - {fileID: -2083284838876610412, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  - {fileID: -7592382822298145679, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  - {fileID: 1996796668975570287, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  - {fileID: 9189356720682930416, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  - {fileID: -5630472505981369350, guid: 0fce8390dba068e458c63aa18ac1c2ee, type: 3}
+  appearance: {fileID: 11400000, guid: 7e5709a5d83f4ea19005b8e08c93343c, type: 2}
+  startingWeapon: {fileID: 11400000, guid: 83cabbdce816ef843b045db80f85026e, type: 2}
+  mainAttribute: 3
+  strength: 10
+  agility: 10
+  vitality: 10
+  wisdom: 11
+  perception: 11
+  signatureSkills:
+  - {fileID: 11400000, guid: 57e85fe3a9284a3993d4e87fcc207e68, type: 2}
+  - {fileID: 11400000, guid: 3c36f198ee3f4275a202d5b6cf1b98f3, type: 2}
+  - {fileID: 11400000, guid: 4249da8a3e7047a486ba4c8e21f92825, type: 2}

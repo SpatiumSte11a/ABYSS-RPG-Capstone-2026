@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Staves1_R0C0
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uCCAD\uB3D9 \uAC08\uACE0\uB9AC \uC9C0\uD321\uC774"
+  icon: {fileID: 8572819973138969062, guid: 01874e386e3cc874d97a1e945ebbbdc8, type: 3}
+  description: "\uCCAD\uB3D9 \uC7AC\uC9C8\uC758 \uAC08\uACE0\uB9AC \uC9C0\uD321\uC774. \uB9C8\uBC95\uC0AC \uC2A4\uD0AC\uC5D0 \uC4F8 \uC218 \uC788\uB294 \uC9C0\uD321\uC774."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: e7682ae52a7256447929b9b9c11e8256, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

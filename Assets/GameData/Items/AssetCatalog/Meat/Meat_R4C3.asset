@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Meat_R4C3
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uD5C8\uBE0C\uB97C \uACC1\uB4E4\uC778 \uC0AC\uD0DC\uC0B4"
+  icon: {fileID: 2958672863706660874, guid: 5e7d791ff78c42e4c99e3d7a50763101, type: 3}
+  description: Restores 51 HP gradually over 4 turns.
+  category: 0
+  maxStack: 99
+  equipment: {fileID: 0}
+  materialSalePrice: 0
+  healAmount: 0
+  manaAmount: 0
+  potionBuff: 0
+  potionBuffPercent: 0
+  potionBuffTurns: 10
+  recoveryTotalHp: 51
+  recoveryTotalMp: 0
+  recoveryTurns: 4
+  raisesAttribute: 0
+  bookAttribute: 0
+  bookAttributeAmount: 1
+  bookSkillPoints: 0
+  resetsSkills: 0

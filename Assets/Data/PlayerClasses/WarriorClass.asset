@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af13dfb3a4bc490c8b701fe8110970df, type: 3}
+  m_Name: WarriorClass
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerClassDefinition
+  classId: 0
+  displayName: Warrior
+  role: FRONTLINE FIGHTER
+  description: A knight of the old guard who meets the abyss blade first. Sturdy, simple and hard to put down.
+  playstyle: Close in, hold the line and break enemies with heavy sword strikes.
+  portrait: {fileID: 1378207954778984340, guid: 8a52fc486a998ed438ac913a7803d36c, type: 3}
+  previewFrames:
+  - {fileID: -624702091, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  - {fileID: -815889246, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  - {fileID: -1508091956, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  - {fileID: 2052285930, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  - {fileID: -1798982324, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  - {fileID: 1513119094, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  - {fileID: 1975920003, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  - {fileID: 516704795, guid: fe7b0583d3b0c4e4d882bf6c6ac75b8c, type: 3}
+  appearance: {fileID: 11400000, guid: 3be2f8eebc3c4e638423ffc12b77ecf8, type: 2}
+  startingWeapon: {fileID: 11400000, guid: 5b56b3cfe2a54fa3bcae963f0d040f3d, type: 2}
+  mainAttribute: 0
+  strength: 11
+  agility: 10
+  vitality: 11
+  wisdom: 10
+  perception: 10
+  signatureSkills:
+  - {fileID: 11400000, guid: 8d9a1d691b9040429ff64a6811bc3460, type: 2}
+  - {fileID: 11400000, guid: 0e813a8298334dc48f88927bba2e7d07, type: 2}
+  - {fileID: 11400000, guid: 601d8f7ff7144873bbbd07068dc2d53d, type: 2}

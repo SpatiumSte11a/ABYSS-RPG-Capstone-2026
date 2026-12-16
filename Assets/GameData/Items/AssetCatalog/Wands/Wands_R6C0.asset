@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Wands_R6C0
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uCCAD\uB3D9 \uC2ED\uC790 \uC644\uB4DC"
+  icon: {fileID: 29689950090389833, guid: 6a7ba914c86c04b43bd84e4142756ff6, type: 3}
+  description: "\uCCAD\uB3D9 \uC7AC\uC9C8\uC758 \uC2ED\uC790 \uC644\uB4DC. \uB9C8\uBC95 \uAE30\uBCF8 \uACF5\uACA9\uC6A9 \uC644\uB4DC. \uB9C8\uBC95\uC0AC \uC2A4\uD0AC\uC5D0\uB294 \uC9C0\uD321\uC774\uAC00 \uD544\uC694\uD558\uB2E4."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 4a8111d227b8fcd44ba60ca52088f0bc, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

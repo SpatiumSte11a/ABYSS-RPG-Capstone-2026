@@ -1,0 +1,6 @@
+{
+    "name": "Dungeon.Editor",
+    "references": ["Dungeon"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

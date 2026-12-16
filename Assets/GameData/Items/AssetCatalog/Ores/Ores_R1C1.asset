@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Ores_R1C1
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uC740 \uAD11\uC11D"
+  icon: {fileID: 5050492222661095950, guid: b7536127cb494f142a983cc3b1afaec7, type: 3}
+  description: "\uC740 \uAD11\uC11D. \uC0C1\uC810\uC5D0 \uB418\uD314 \uC218 \uC788\uB294 \uAC70\uB798\uC6A9 \uC7AC\uB8CC\uC774\uBA70 \uC0AC\uC6A9\uD560 \uC218 \uC5C6\uB2E4."
+  category: 3
+  maxStack: 99
+  equipment: {fileID: 0}
+  materialSalePrice: 28
+  healAmount: 0
+  manaAmount: 0
+  potionBuff: 0
+  potionBuffPercent: 0
+  potionBuffTurns: 10
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0
+  raisesAttribute: 0
+  bookAttribute: 0
+  bookAttributeAmount: 1
+  bookSkillPoints: 0
+  resetsSkills: 0

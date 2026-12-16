@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_Archer_Unarmed
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: 1126568213397496360, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: -3107416318104158109, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: -5977481624584127904, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: -5105033806541724208, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: -5395599288372985334, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 6942183521458198790, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 4122972443996376586, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 2254825379102624158, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  framesPerSecond: 10

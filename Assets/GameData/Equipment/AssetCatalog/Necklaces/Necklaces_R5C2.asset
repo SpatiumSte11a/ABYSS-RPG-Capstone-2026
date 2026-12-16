@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a10c31133578f7f4390770ec7fd478fa, type: 3}
+  m_Name: Necklaces_R5C2
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentItemData
+  itemName: "\uAE08 \uB208\uBB3C \uBAA9\uAC78\uC774"
+  slot: 8
+  bonusAttribute: 2
+  attributeBonus: 1
+  requiredAttribute: 2
+  requiredBaseAttribute: 12
+  requiredSecondaryAttribute: 0
+  requiredSecondaryBaseAttribute: 0
+  requiredLevel: 5
+  requiresEitherBaseAttribute: 0
+  requiresLevelOrBaseAttribute: 1
+  attackType: 0
+  weaponFamily: 0
+  baseDamage: 0
+  attackRange: 1
+  accuracyBonus: 0
+  critChanceBonus: 2
+  dodgeBonus: 0
+  armorPenetrationBonus: 0
+  magicPowerBonusPercent: 0
+  mageAttackManaCostModifier: 0
+  mageAttackCooldownModifier: 0
+  armor: 0
+  canBlock: 0
+  isShield: 0
+  blockChanceBonus: 0

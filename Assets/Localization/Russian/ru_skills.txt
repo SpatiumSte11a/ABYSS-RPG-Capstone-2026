@@ -1,0 +1,452 @@
+# Названия навыков
+Aimed Shot	Прицельный выстрел
+Ambush	Засада
+Arcane Bolt	Магическая стрела
+Arcane Mind	Тайный разум
+Arcane Pulse	Магический импульс
+Armor Break	Пробой брони
+Arrow Rain	Дождь стрел
+Battle Training	Боевая выучка
+Cleave	Рассечение
+Crushing Blow	Сокрушающий удар
+Dash	Рывок
+Deep Cut	Глубокий порез
+Defensive Stance	Защитная стойка
+Disrupting Strike	Сбивающий удар
+Earthsplitter	Раскол земли
+Emergency Evasion	Экстренный уворот
+Fire Burst	Огненный взрыв
+Fireball	Огненный шар
+Focus	Сосредоточение
+Focused Bolt	Сфокусированная стрела
+Focused Shot	Сосредоточенный выстрел
+Frost Field	Поле стужи
+Frost Lance	Ледяное копьё
+Frost Storm	Снежная буря
+Guard	Защита
+Guarding Slash	Защитный взмах
+Heal	Исцеление
+Heavy Slash	Тяжёлый взмах
+Heavy Strike	Мощный удар
+Ice Lance	Ледяная пика
+Iron Skin	Железная кожа
+Keen Eye	Зоркий глаз
+Light Foot	Лёгкий шаг
+Lightning Strike	Удар молнии
+Long Draw	Тугая тетива
+Mana Drain	Похищение маны
+Mark Target	Метка цели
+Meteor Fall	Падение метеора
+Multishot	Мультивыстрел
+Piercing Shot	Пронзающий выстрел
+Piercing Thrust	Пронзающий выпад
+Pinning Shot	Пригвождающий выстрел
+Poison Coating	Ядовитое покрытие
+Push Strike	Отталкивающий удар
+Quick Cut	Быстрый порез
+Quick Slash	Быстрый взмах
+Rally	Сбор сил
+Rapid Shot	Быстрая стрельба
+Repelling Shot	Отбрасывающий выстрел
+Retreating Shot	Выстрел с отходом
+Retreating Slash	Удар с отходом
+Ricochet Shot	Рикошет
+Rush Slash	Натиск
+Shadow Execution	Теневая казнь
+Slash	Взмах
+Spell Mastery	Мастер магии
+Steel Whirlwind	Стальной вихрь
+Stun	Оглушение
+Throwing Knife	Метательный нож
+Twin Bolt	Двойная стрела
+Twin Fang	Двойной клык
+Venom Strike	Ядовитый удар
+Vital Sense	Чутьё слабин
+Weak Point Slash	Удар по уязвимости
+Whirl	Вихрь
+Strike	Удар
+Shoot	Выстрел
+Burn	Горение
+Freeze	Заморозка
+Bring your sword down on the enemy.	Обрушивает меч на врага.
+
+# Описания навыков
+A fast, light sweep in front of you.	Быстрый лёгкий взмах перед собой.
+A slow, crushing sweep in front of you.	Медленный сокрушительный взмах перед собой.
+Bounce an arrow between enemies.	Стрела отскакивает от врага к врагу.
+Brace to slip the next hit.	Готовится увернуться от следующего удара.
+Brace yourself for the next enemy blow.	Готовится принять следующий удар врага.
+Cast attack spells more efficiently.	Атакующие заклинания тратят меньше маны.
+Coat your dagger with poison.	Покрывает кинжал ядом.
+Cut deep into the enemy's weak spot.	Глубоко рассекает уязвимое место врага.
+Cut quickly at the enemy's weak spot.	Быстро бьёт в уязвимое место врага.
+Dash to the enemy and strike.	Бросается к врагу и наносит удар.
+Deliver a single killing blow.	Наносит один смертельный удар.
+Draw your bow further.	Натягивает тетиву сильнее.
+Find the enemy's vital spots.	Находит уязвимые места врага.
+Fire a fully drawn arrow at the enemy.	Пускает во врага стрелу с полностью натянутой тетивы.
+Fire a magic missile at the enemy.	Выпускает во врага магическую стрелу.
+Fire an aimed arrow at the enemy.	Пускает во врага прицельную стрелу.
+Fire an arrow through enemies.	Пускает стрелу, пронзающую врагов.
+Fire one long, focused magic missile.	Выпускает одну мощную сфокусированную магическую стрелу.
+Fire three arrows in a fan.	Пускает веером три стрелы.
+Fire two arrows at the enemy.	Пускает во врага две стрелы подряд.
+Fire two smaller magic missiles.	Выпускает две малые магические стрелы.
+Freeze the ground in a wide storm.	Сильная буря замораживает землю на большой площади.
+Hit an enemy with magic and recover 12 MP when damage is dealt.	Бьёт врага магией и восстанавливает 12 ОМ при нанесении урона.
+Hurl a piercing lance of ice.	Метает пронзающее ледяное копьё.
+Knock the enemy back with an arrow.	Отбрасывает врага стрелой.
+Mark an area. A meteor strikes at the start of your next turn.	Отмечает область. В начале следующего хода туда падает метеор.
+Mark an enemy for your arrows.	Помечает врага для своих стрел.
+Move with light steps.	Двигается лёгкой поступью.
+Pin the enemy in place with an arrow.	Пригвождает врага стрелой к месту.
+Rain arrows over an area.	Обрушивает на область дождь стрел.
+Raise ice spikes that freeze enemies.	Поднимает ледяные шипы, замораживающие врагов.
+Release a magic wave, pushing nearby enemies back.	Выпускает магическую волну, отбрасывающую ближних врагов.
+Restore your health.	Восстанавливает здоровье.
+Reward varied attacks on one foe.	Урон растёт, если чередовать разные атаки по одному врагу.
+Reward varied spells on one foe.	Урон растёт, если чередовать разные заклинания по одному врагу.
+Rush up to 2 tiles toward an enemy and slash.	Бросается к врагу на расстояние до 2 клеток и рубит.
+Sharpen your aim.	Оттачивает меткость.
+Shoot the enemy, then step back.	Стреляет во врага и отступает на шаг.
+Slash enemies in front of you.	Рубит врагов перед собой.
+Slash the enemy's weak spot.	Рубит по уязвимому месту врага.
+Slash the enemy, then step back.	Рубит врага и отступает на шаг.
+Smash an enemy and interrupt its prepared attack.	Бьёт врага и сбивает подготовленную им атаку.
+Spin twice, then brace behind your blade.	Дважды крутится с мечом, затем встаёт в защиту.
+Split an enemy's armor, lowering defense for 2 turns.	Раскалывает броню врага, снижая защиту на 2 хода.
+Split the ground in a straight line.	Раскалывает землю по прямой линии.
+Steady your breath for the next shot.	Выравнивает дыхание перед следующим выстрелом.
+Steel yourself against enemy blows.	Закаляет тело против вражеских ударов.
+Strike an enemy and push it back.	Бьёт врага и отталкивает его.
+Strike one enemy with lightning and interrupt its prepared attack.	Поражает врага молнией и сбивает подготовленную им атаку.
+Strike the enemy twice.	Бьёт врага дважды.
+Strike to break the enemy's attack.	Удар, сбивающий атаку врага.
+Strike to burst the enemy's poison.	Удар, разом высвобождающий яд в теле врага.
+Sweep ahead, then brace for the next blow.	Взмах вперёд, затем готовится к следующему удару.
+Throw a dagger at the enemy.	Бросает во врага кинжал.
+Throw five fireballs that burn enemies.	Бросает пять огненных шаров, поджигающих врагов.
+Thrust your sword at the enemy.	Колет врага мечом.
+UI example only. Connect a real gameplay skill before use.	Только пример интерфейса. Подключите настоящий навык перед использованием.
+
+# Строки подсказки навыка (SkillTooltipText)
+re:1 turn	1 ход
+re:([234]) turns	$1 хода
+re:(\d+) turns?	$1 ходов
+re:1 tile	1 клетка
+re:([234]) tiles	$1 клетки
+re:(\d+) tiles?	$1 клеток
+re:1 action	1 действие
+re:([234]) actions	$1 действия
+re:(\d+) actions?	$1 действий
+re:Cooldown  (.+) \((\d+) left\)	Перезарядка  $1 (осталось: $2)
+re:Cooldown  (.+)	Перезарядка  $1
+re:MP  (\d+)	ОМ  $1
+re:Range  Weapon	Дальность  как у оружия
+re:Range  (.+)	Дальность  $1
+re:Guard  next enemy hit -(\d+)% \(until the enemy turn ends\)	Защита  следующий удар врага -$1% (до конца хода врага)
+re:Armor  -(\d+) on hit, for your next (.+)	Пробой брони  при попадании -$1 брони (на $2)
+Push  1 tile on hit (blocked by walls, units and bosses)	Отталкивание  на 1 клетку при попадании (не действует у стен, существ и боссов)
+Interrupt  cancels an enemy's prepared attack on hit	Прерывание  при попадании отменяет подготовленную атаку врага
+re:Ricochet  up to (\d+) enemies, next within (\d+) tiles, each hit once \(walls block\)	Рикошет  до $1 врагов, следующий в пределах $2 клеток, каждый по разу (стены мешают)
+re:Freeze  PER x ([\d.]+)% chance, skips 1 turn	Заморозка  шанс ВОС x $1%, цель пропускает 1 ход
+re:Ground  frozen (\d+) rounds: anyone on it moves only every other turn	Лёд  раундов: $1, стоящие на нём ходят через ход
+re:Poison  next (\d+) dagger hits: (.+)/turn for (\d+) enemy turns \(refreshes, no stack\)	Яд  следующие удары кинжалом ($1): $2 за ход врага, ходов: $3 (обновляется, не суммируется)
+re:Mark  your bow attacks on it \+(\d+) accuracy, next (.+)	Метка  ваши выстрелы по цели +$1 к меткости (на $2)
+re:Root  on hit, cannot move for (.+) \(can still attack\)	Сковывание  при попадании не может двигаться $1 (атаковать может)
+re:Exposed  on hit, next (.+): dagger attacks ignore (\d+) armor	Уязвимость  при попадании на $1 удары кинжалом игнорируют $2 брони
+re:Bonus  \+(\d+)% vs Exposed \(used on hit\), \+(\d+)% if target HP (\d+)% or less	Бонус  +$1% по уязвимой цели (расходуется при попадании), +$2%, если ОЗ цели не выше $3%
+Move  then step 1 tile away (needs a free tile)	Движение  затем отход на 1 клетку (нужна свободная клетка)
+re:Move  up to (\d+) steps to the target, then strike	Движение  до $1 шагов к цели, затем удар
+re:Venom  vs poisoned: \+(\d+)% of remaining poison now, ends poison	Яд  по отравленной цели: сразу $1% оставшегося урона от яда, яд снимается
+re:Bonus  Accuracy \+(\d+) while your main hand is (.+) \(basic attacks and skills\)	Бонус  меткость +$1, если в основной руке $2 (обычные атаки и навыки)
+re:Bonus  Range \+(\d+) tiles? while your main hand is (.+) \(basic attacks and targeted skills\)	Бонус  дальность +$1, если в основной руке $2 (обычные атаки и навыки с целью)
+re:Defense  Dodge \+(\d+) vs enemy attacks while your main hand is (.+)	Защита  уклонение +$1, если в основной руке $2
+re:Bonus  Critical chance \+(\d+) while your main hand is (.+) \(basic attacks and skills\)	Бонус  шанс крита +$1, если в основной руке $2 (обычные атаки и навыки)
+re:Defense  enemy direct hits -(\d+)% with (.+)	Защита  прямые удары врагов -$1%, если в основной руке $2
+re:Bonus  \+(\d+)% if your next action is a different (Warrior|Archer|Mage|Rogue) attack skill on the same enemy	Бонус  +$1%, если следующим действием по тому же врагу будет другой атакующий навык класса «$2»
+re:Bonus  Warrior attack skills \+(\d+)% vs armor-broken enemies	Бонус  атакующие навыки воина +$1% по врагам с пробитой бронёй
+re:Bonus  after a guard reduces a hit, your next Warrior attack skill \+(\d+)%	Бонус  после ослабленного защитой удара следующий атакующий навык воина +$1%
+re:Bonus  Mage attack skills cost (\d+)% less MP \(min 1\)	Бонус  атакующие навыки мага тратят на $1% меньше ОМ (минимум 1)
+re:Bonus  (\w+) attack skills \+(\d+)% direct damage vs burning enemies	Бонус  атакующие навыки класса «$1» +$2% прямого урона по горящим врагам
+re:Bonus  (\w+) attack skills \+(\d+)% direct damage	Бонус  атакующие навыки класса «$1» +$2% прямого урона
+re:Level (\d+)  /  (\d+) SP  /  (Warrior|Archer|Mage|Rogue) tree (\d+)\+ SP	Уровень $1+  /  ОН: $2  /  в ветке «$3» потрачено ОН: $4+
+re:Level (\d+)  /  (\d+) SP	Уровень $1+  /  ОН: $2
+re:After any: (.+)	После любого из: $1
+re:After (.+)	После: $1
+re:Replaces (.+) \(choose one\)	Вместо: $1 (можно выбрать только один)
+re:([A-Z][A-Za-z' ]+) or ([A-Z][A-Za-z' ]+)	$1 или $2
+Damage  None	Урон  нет
+re:Damage  Weapon x (\d+)%(.*)	Урон  урон оружия x $1%$2
+re:Damage  Weapon (\d+) x (.+)	Урон  оружие $1 x $2
+re:Damage  Weapon x (.+)	Урон  урон оружия x $1
+re:Damage  (.+) / target	Урон  $1 по каждой цели
+re:Damage  (.+) x (\d+) missiles	Урон  $1 x $2 снарядов
+re:Damage  (.+)	Урон  $1
+re:x \(1 \+ (STR|AGI|VIT|WIS|PER) x ([\d.]+)%\)	x (1 + $1 x $2%)
+Impact  next turn, no lingering fire	Падение  в следующий ход, огонь не остаётся
+re:Fire  (\d+)/turn \((\d+) rounds\), burn (\d+)/turn \((\d+) turns\)	Огонь  $1 за ход (раундов: $2), горение $3 за ход (ходов: $4)
+re:Heal  (\d+) HP \(planned\)	Исцеление  $1 ОЗ (в разработке)
+re:Heal  (\d+) HP	Исцеление  $1 ОЗ
+re:Focus  next bow attack \+(\d+) accuracy \(all its arrows\)	Сосредоточение  следующая атака луком +$1 к меткости (для всех стрел)
+re: \(planned\)	 (в разработке)
+a bow	лук
+a dagger	кинжал
+a staff	посох
+a sword or spear	меч или копьё
+a class weapon	оружие класса
+Any weapon	Любое оружие
+Melee weapon	Оружие ближнего боя
+Ranged weapon (bow)	Дальнобойное оружие (лук)
+Single target	Одна цель
+All 8 adjacent tiles	Все 8 соседних клеток
+Front 3 tiles (chosen direction + both sides)	3 клетки впереди (выбранное направление и по бокам)
+3 arrows in a fan	3 стрелы веером
+re:Straight line, (\d+) tiles, walls stop it	Прямая линия, клеток: $1, стены останавливают
+re:Ricochets up to (\d+) enemies, each within (\d+) tiles of the last, walls stop it	Отскакивает до $1 врагов, каждый в пределах $2 клеток от предыдущего, стены останавливают
+re:(\d+)x(\d+) area around the chosen tile	Область $1x$2 вокруг выбранной клетки
+Fire	Огонь
+Frost	Холод
+Arcane	Магия
+Lightning	Молния
+
+# Выбор цели навыка (SkillPreview, WeaponSkillArea)
+Choose a target.	Выберите цель.
+Choose a visible enemy in range.	Выберите видимого врага в пределах дальности.
+Choose a visible enemy in preview range.	Выберите видимого врага в пределах области просмотра.
+Choose a visible floor tile in range.	Выберите видимую клетку пола в пределах дальности.
+Choose a visible floor tile. Right-click / ESC to cancel.	Выберите видимую клетку пола. Правый щелчок / ESC — отмена.
+Choose a floor tile in range with no wall blocking the shot.	Выберите клетку пола в пределах дальности, не закрытую стеной.
+Choose a tile in a straight or diagonal line.	Выберите клетку по прямой или по диагонали.
+Choose an adjacent direction.	Выберите направление атаки.
+Click yourself or an adjacent tile.	Щёлкните по своему персонажу или соседней клетке.
+PREVIEW: choose an enemy. Right-click / ESC to cancel.	ПРОСМОТР: выберите врага. Правый щелчок / ESC — отмена.
+re:PREVIEW: (.+) — no damage, healing, MP or turn cost\.	ПРОСМОТР: $1 — без урона и лечения, ОМ и ход не тратятся.
+re:(.+): (.+) Right-click / ESC to cancel\.	$1: $2 Правый щелчок / ESC — отмена.
+re:No free tile next to the target within (\d+) steps\.	В пределах $1 шагов нет свободной клетки рядом с целью.
+No free tile to step back to.	Некуда отступить.
+re:(.+) could not reach the target\.	«$1»: цель недосягаема.
+Blocked fireball target.	Путь огненного шара перекрыт.
+Fire spell is not configured.	Огненное заклинание не настроено.
+Frost is not configured.	Заклинание холода не настроено.
+Meteor is not connected.	Метеор не подключён.
+re:(.+) cannot be used from the hotbar.	«$1» нельзя использовать с панели.
+re:Guard blocked (\d+) damage\.	Защита поглотила $1 урона.
+
+# Части формулы урона
+re:([\d.]+) x \(1 \+ (STR|AGI|VIT|WIS|PER) x ([\d.]+)%\) = (\d+)	$1 x (1 + $2 x $3%) = $4
+re:([\d.]+) x \(1 \+ (STR|AGI|VIT|WIS|PER) x ([\d.]+)%\)	$1 x (1 + $2 x $3%)
+re:x (\d+) hits?	x $1 удар.
+re:(\d+) x (\d+) area around the chosen tile	Область $1 x $2 вокруг выбранной клетки
+3 arrows in a fan, each stops at the first enemy, walls stop them	3 стрелы веером, каждая останавливается на первом враге, стены их останавливают
+
+# Ветки воина: атака и поддержка
+Whirling Strike	Вихревой удар
+Sky Cleave	Небесный разруб
+Execution Strike	Казнящий удар
+Shield Bash	Удар щитом
+Adrenaline	Адреналин
+Shield Charge	Натиск щитом
+Iron Wall	Железная стена
+Spin your sword to strike surrounding enemies.	Раскручивает меч и бьёт всех врагов вокруг.
+Strike an enemy and weaken its armor.	Бьёт врага и ослабляет его броню.
+Drop a greatsword onto the two tiles ahead.	Обрушивает огромный меч на две клетки впереди.
+Drop swords in a cross in front of you.	Обрушивает мечи крестом перед собой.
+Lunge with a shield, push an enemy 1 tile and stun for 1 turn.	Делает выпад щитом, отталкивает врага на 1 клетку и оглушает на 1 ход.
+Raise maximum HP by 30% and remove skill MP costs for 5 turns.	На 5 ходов повышает максимум ОЗ на 30% и убирает расход ОМ на навыки.
+Charge with a shield, push an enemy 1 tile and stun for 3 turns.	Бросается вперёд со щитом, отталкивает врага на 1 клетку и оглушает на 3 хода.
+Stand firm for 3 turns, unable to move and taking 50% less damage.	3 хода стоит насмерть: не может двигаться, но получает на 50% меньше урона.
+
+# Жажда крови воина
+Bloodthirst	Жажда крови
+Gain life steal from direct attacks for five turns.	На пять ходов прямые атаки восстанавливают здоровье.
+re:Life steal  (\d+)% of direct damage / (\d+) turns	Вампиризм  $1% прямого урона / ходов: $2
+re:BLOODTHIRST  (\d+)T   LIFE STEAL (\d+)%	ЖАЖДА КРОВИ  $1 х.   ВАМПИРИЗМ $2%
+
+# Классовые и общие пассивные навыки
+Sword Mastery	Мастерство меча
+Precise Aim	Точный прицел
+Relentless Pursuit	Неотступное преследование
+Master the sword to strike harder.	Мастерство владения мечом усиливает удары.
+See farther into the dark.	Видит дальше в темноте.
+Keep pressing the same foe.	Неотступно теснит одного и того же врага.
+re:Bonus  basic attacks and attack skills \+(\d+)% damage while your main hand is a sword	Бонус  обычные атаки и атакующие навыки +$1% урона, если в основной руке меч
+re:Defense  enemy direct hits -(\d+)% \(any weapon, even unarmed\)	Защита  прямые удары врагов -$1% (любое оружие, даже без оружия)
+re:Bonus  Vision \+(\d+) tiles? \(any weapon; attack and skill range unchanged\)	Бонус  обзор +$1 (любое оружие; дальность атак и навыков не меняется)
+re:Bonus  \+(\d+)% damage per consecutive attack on the same enemy, up to \+(\d+)% \(any weapon\)	Бонус  +$1% урона за каждую атаку подряд по одному врагу, до +$2% (любое оружие)
+
+# Мана-щит мага / общий «Разум мага»
+Mana Ward	Мана-щит
+Let mana bear part of each wound.	Часть каждого ранения принимает на себя мана.
+Use skills more efficiently.	Тратит меньше маны на навыки.
+re:Defense  (\d+)% damage to MP with a staff \(remaining damage to HP\)	Защита  с посохом $1% урона уходит в ОМ (остальное — в ОЗ)
+re:Bonus  all skills cost (\d+)% less MP \(min 1, any weapon\)	Бонус  все навыки тратят на $1% меньше ОМ (минимум 1, любое оружие)
+
+# Общие временные усиления
+Steal health with your attacks.	Атаки восстанавливают здоровье.
+Recover health over time.	Постепенно восстанавливает здоровье за 3 хода.
+Focus to improve accuracy.	Сосредоточенность повышает меткость на 3 хода.
+Heighten your evasion.	Повышает уклонение на 3 хода.
+re:Heal  (\d+) HP / (\d+) turns	Лечение  $1 ОЗ / ходов: $2
+re:Accuracy \+(\d+)% / (\d+) turns	Меткость +$1% / ходов: $2
+re:Dodge \+(\d+)% / (\d+) turns	Уклонение +$1% / ходов: $2
+re:Max HP \+(\d+)%, MP cost 0 / (\d+) turns	Макс. ОЗ +$1%, расход ОМ 0 / ходов: $2
+After ending: cannot recover HP or MP for 3 turns.	После окончания 3 хода нельзя восстанавливать ОЗ и ОМ.
+
+# Удар в уязвимое место
+Vital Stab	Удар в уязвимое место
+Stab the enemy's vital spot.	Бьёт врага в уязвимое место.
+Critical  guaranteed on hit	Крит  гарантирован при попадании
+
+# Базовые навыки
+BASIC SKILLS	БАЗОВЫЕ НАВЫКИ
+Basic Skills	Базовые навыки
+Trap Search	Поиск ловушек
+Switch Weapons	Смена оружия
+AVAILABLE BY DEFAULT	ДОСТУПНО С НАЧАЛА
+Press Q to search for nearby traps.	Нажмите Q, чтобы искать ловушки поблизости.
+Equip a reserve weapon in the secondary weapon slot, then press R to switch weapons.	Наденьте запасное оружие во второй слот оружия и нажмите R, чтобы сменить оружие.
+These abilities are available from the start. Select a skill to see its controls.	Эти навыки доступны с самого начала. Выберите навык, чтобы узнать управление.
+
+# Ветки лучника и разбойника (имена из данных навыков)
+Precision Shot	Точный выстрел
+Binding Arrow	Сковывающая стрела
+Snipe	Снайперский выстрел
+Smoke Leap	Дымовой прыжок
+Smoke	Дым
+Assassinate	Убийство
+Double Stab	Двойной укол
+Shadow Approach	Подход из тени
+Focused Flurry	Сосредоточенный шквал
+Evasive Step	Шаг уклонения
+Shadow Swap	Теневая подмена
+Bounce an arrow between up to four enemies.	Стрела рикошетит между четырьмя врагами.
+Charge up to 3 tiles, push an enemy 1 tile and stun for 3 turns.	Бросается вперёд на 3 клетки, отталкивает врага на 1 клетку и оглушает на 3 хода.
+Cover a 3x3 area in smoke.	Окутывает дымом область 3x3.
+Cut one enemy five times.	Пять раз рубит одного врага.
+Fire a highly accurate arrow at one enemy.	Выпускает очень точную стрелу в одного врага.
+Fire an arrow through enemies in a line.	Выпускает стрелу, пронзающую врагов на одной линии.
+Leap up to three tiles and leave a 3x3 smoke screen.	Прыгает на расстояние до трёх клеток и оставляет дымовую завесу 3x3.
+Move up to two tiles and increase dodge.	Перемещается на расстояние до двух клеток и повышает уклонение.
+Prepare without moving, then fire a powerful shot next turn.	Целится, не двигаясь, и на следующем ходу делает мощный выстрел.
+Rain arrows over the selected area.	Обрушивает дождь стрел на выбранную область.
+Rush beside the enemy and stab once.	Подбегает к врагу и наносит один укол.
+Stab one enemy twice.	Дважды колет одного врага.
+Step back and shoot the enemy.	Отступает на шаг и стреляет во врага.
+Strike 4 tiles in a cross around the selected adjacent tile, excluding yourself.	Бьёт крестом по 4 клеткам вокруг выбранной соседней клетки (кроме своей).
+Strike harder against a weakened or isolated enemy.	Бьёт сильнее ослабленного или оставшегося в одиночку врага.
+Swap places with an enemy within two tiles.	Меняется местами с врагом в пределах двух клеток.
+Swing a greatsword overhead and slam the two tiles ahead.	Заносит огромный меч над головой и обрушивает его на две клетки впереди.
+
+# Атлетика
+ATHLETICS	АТЛЕТИКА
+Athletics	Атлетика
+re:ATHLETICS  -  (\d+) SP SPENT	АТЛЕТИКА  -  ПОТРАЧЕНО ОН: $1
+Agile Recovery	Ловкое восстановление
+Agile Recovery: every successful Dodge (not Miss) restores 3 MP.	Ловкое восстановление: каждое удачное уклонение (не промах врага) восстанавливает 3 ОМ.
+Deep Breathing	Глубокое дыхание
+Deep Breathing: deliberately wait to restore up to 7 MP; capped at 60% outside combat.	Глубокое дыхание: если намеренно пропустить ход, восстанавливается до 7 ОМ; вне боя — не выше 60%.
+Endurance	Выносливость тела
+Endurance: reduces Athletics MP costs and cooldowns as Athletics SP investment increases. TEST BALANCE.	Выносливость тела: чем больше ОН вложено в атлетику, тем меньше расход ОМ и перезарядка её навыков. (Баланс тестируется.)
+Escape Artist	Мастер побега
+Evasion	Уклонение
+Evasion: 6 MP / CD 6, prepare 1 turn then +10%p Dodge for 3 enemy phases.	Уклонение: 6 ОМ / перезарядка 6. Ход подготовки, затем +10 п.п. к уклонению на 3 фазы врага.
+Fighting Through Pain	Сквозь боль
+Kick	Пинок
+Last Push	Последний рывок
+Last Push: at <=35% HP, interrupt enemy actions for a free up-to-5-tile dash, 16-turn CD.	Последний рывок: при ОЗ 35% и ниже прерывает действия врагов бесплатным рывком до 5 клеток, перезарядка 16 ходов.
+Leap	Прыжок
+Leap: target a free tile exactly 2 cells away; jump over an enemy/trap, not walls. 5 MP / CD 4.	Прыжок: на свободную клетку ровно в 2 клетках; можно перепрыгнуть врага или ловушку, но не стену. 5 ОМ / перезарядка 4.
+Dash: target 1-4 cells in a straight 8-way direction; every trap on the path triggers. 8 MP / CD 4.	Рывок: на 1–4 клетки по прямой в одном из 8 направлений; все ловушки на пути срабатывают. 8 ОМ / перезарядка 4.
+Momentum	Инерция
+Momentum: moving on the prior action grants +1 max range to next Dash (does not stack).	Инерция: если прошлым действием вы двигались, следующий рывок дальше на 1 клетку (не суммируется).
+Physical Conditioning	Физическая подготовка
+Second Wind	Второе дыхание
+Sprint	Спринт
+
+# Дополнительные строки подсказок (лучник, разбойник, атлетика)
+re:Approach  up to (\d+) tiles	Сближение  до $1 клеток
+re:Bonus  \+(\d+)% if HP <= (\d+)% or isolated	Бонус  +$1%, если у цели ОЗ не выше $2% или она одна
+re:Cannot move, damage -(\d+)% / (\d+) turns	Нельзя двигаться, урон -$1% / ходов: $2
+re:Dodge  \+(\d+)% for (\d+) turns	Уклонение  +$1% (ходов: $2)
+re:Leap  up to (\d+) tiles; 3x3 smoke (\d+) turns; accuracy -(\d+)% inside	Прыжок  до $1 клеток; дым 3x3 на ходов: $2; внутри меткость -$3%
+re:Mage attack MP cost  ([+-]\d+)	Расход ОМ магической атаки  $1
+re:Mage attack cooldown  ([+-]\d+) turn\(s\)	Перезарядка магической атаки  $1 х.
+re:Magic Power  ([+-]?[\d.]+)%	Сила магии  $1%
+Prepare  fire next turn; moving cancels	Подготовка  выстрел на следующем ходу; движение отменяет
+re:Smoke  3x3, (\d+) turns	Дым  3x3, ходов: $1
+re:Stun  (\d+) turns? on hit	Оглушение  при попадании, ходов: $1
+re:([\d.]+)% x (\d+) hits?	$1% x $2 удара
+re:\((\d+)% x (\d+) \+ (\d+)% final\)	($1% x $2 + финальный $3%)
+re:EVASIVE STEP  (\d+)T   DODGE \+(\d+)%	ШАГ УКЛОНЕНИЯ  $1 х.   УКЛОНЕНИЕ +$2%
+re:ADRENALINE  (\d+)T   HP \+(\d+)% / MP 0	АДРЕНАЛИН  $1 х.   ОЗ +$2% / ОМ 0
+
+# Подсказки и ошибки при использовании навыков
+Escape Artist: broke free!	Мастер побега: вы вырвались!
+Athletics skill is not connected.	Навык атлетики не подключён.
+Athletics skill is not connected yet.	Навык атлетики пока не подключён.
+Preview-only skill.	Этот навык только для предпросмотра.
+On cooldown.	Навык перезаряжается.
+Finish the current Athletics action first.	Сначала завершите текущее действие атлетики.
+Cannot move while held in place.	Нельзя двигаться, пока вы скованы.
+re:(.+): left-click destination / enemy\. Right-click or ESC to cancel\.	$1: щёлкните ЛЕВОЙ кнопкой по клетке или врагу. ПРАВАЯ кнопка или ESC — отмена.
+re:(.+) activated\.	«$1» активирован.
+Last Push: choose a clear straight path, up to 5 tiles.	Последний рывок: выберите свободный прямой путь длиной до 5 клеток.
+Kick: select an adjacent enemy.	Пинок: выберите соседнего врага.
+Leap: choose an empty tile exactly 2 cells away.	Прыжок: выберите свободную клетку ровно в 2 клетках.
+re:Dash: choose a clear straight path within (\d+) tiles\.	Рывок: выберите свободный прямой путь не длиннее $1 клеток.
+Last Push skipped.	Последний рывок пропущен.
+Athletics targeting cancelled.	Выбор цели для атлетики отменён.
+re:Last Push: escaped (\d+) tiles!	Последний рывок: вы отбежали на $1 клеток!
+re:(.+): moved (\d+) tiles\.	$1: перемещение на $2 клеток.
+Athletics movement failed after activation.	Перемещение атлетики не удалось после активации.
+Kick missed.	Пинок мимо.
+SECOND WIND! Saved from defeat.	ВТОРОЕ ДЫХАНИЕ! Вы избежали поражения.
+LAST PUSH: select a tile up to 5 steps away (right-click to skip).	ПОСЛЕДНИЙ РЫВОК: выберите клетку не дальше 5 шагов (ПРАВАЯ кнопка — пропустить).
+No clear charge path within 3 tiles.	В пределах 3 клеток нет свободного пути для натиска.
+Cannot charge while Iron Wall is active.	Нельзя бросаться вперёд, пока действует «Железная стена».
+Choose a free tile within 3 tiles.	Выберите свободную клетку в пределах 3 клеток.
+Cannot leap while Iron Wall is active.	Нельзя прыгать, пока действует «Железная стена».
+No valid shadow movement destination.	Некуда переместиться через тень.
+Cannot move while Iron Wall is active.	Нельзя двигаться, пока действует «Железная стена».
+Choose an enemy with a reachable adjacent tile.	Выберите врага, к которому можно подойти вплотную.
+Choose a free tile within two steps.	Выберите свободную клетку в пределах двух шагов.
+Choose a movable enemy within two tiles.	Выберите врага, которого можно сдвинуть, в пределах двух клеток.
+Choose an adjacent tile above, below, left or right.	Выберите соседнюю клетку сверху, снизу, слева или справа.
+3 arrows in a fan, pierce enemies, walls stop them	3 стрелы веером, пронзают врагов, стены их останавливают
+re:(.+) requires (a sword or spear|a dagger|a bow|a staff|a class weapon)\.	Для «$1» нужен $2.
+re:Requires (\d+) SP spent in the (.+) tree \(now (\d+)\)\.	Нужно потратить в ветке «$2» не меньше $1 ОН (сейчас $3).
+re:Deep Breathing: \+(\d+) MP\.	Глубокое дыхание: +$1 ОМ.
+re:Traps found: (\d+)	Найдено ловушек: $1
+No new traps found.	Новых ловушек не найдено.
+Stunned!	Оглушение!
+
+Weapon Mastery	Мастерство оружия
+Master Warrior weapons to strike harder.	Владение оружием воина усиливает удары.
+a sword, spear, axe or club	меч, копьё, топор или дубина
+re:Bonus  basic attacks and attack skills \+(\d+)% damage with a Warrior main-hand weapon	Бонус  +$1% урона обычных атак и навыков с основным оружием воина
+re:(.+) requires (a sword, spear, axe or club)\.	Для «$1» требуется $2.
+Maximum life steal: 35%	Максимальный вампиризм: 35%
+STR scaling: 1% per point above/below 10	Множитель STR: 1% за очко относительно 10
+re:Warrior damage: weapon (.+) x (.+)%	Урон воина: оружие $1 x $2%
+re:STR scaling: (.+)%	Множитель STR: $1%
+re:Equipment damage: (.+)%	Бонус экипировки: $1%
+re:Passive damage: (.+)%	Бонус пассивок: $1%
+re:Potion damage: (.+)%	Бонус зелья: $1%
+re:Estimated damage before defense and critical: (.+)	Расчётный урон до защиты и критов: $1
+
+a staff or wand	посох или жезл
+Maximum mana recovery: 23 MP	Максимальное восстановление маны: 23 MP
+re:(.+) requires (a staff or wand)\.	Для «$1» требуется $2.
+re:Poison  (.+)/turn for (.+) turns after leaving smoke	Яд  $1/ход, $2 хода после выхода из дыма
+re:Bonus  \+(.+)% if HP <= (.+)% or isolated \(not bosses\)	Бонус +$1% при HP ≤ $2% или изоляции (кроме боссов)
+Leap: jump to a free tile within 2 cells; jump over enemies and traps, not walls or crates.	Прыжок: на свободную клетку в пределах 2 клеток, через врагов и ловушки, но не через стены и ящики.
+Dash: target 1-4 cells in a straight 8-way direction; every trap on the path triggers.	Рывок: на 1–4 клетки по прямой в одном из 8 направлений; ловушки на пути срабатывают.
+Evasion: prepare 1 turn, then +10 percentage points Dodge for 3 enemy phases.	Уклонение: ход подготовки, затем +10 п.п. к уклонению на 3 фазы врага.
+Kick: adjacent enemy, 50% physical power and random stun, push or off-balance.	Пинок: соседний враг, 50% физической силы и случайное оглушение, отбрасывание или потеря равновесия.
+Sprint: the next 2 turns can cover 2 cells with ordinary movement.	Спринт: следующие 2 хода обычное перемещение может охватывать 2 клетки.
+Fighting Through Pain: 3 turns of direct damage to MP and spent skill MP to HP, capped. Requires level 10.	Борьба сквозь боль: 3 хода прямой урон восстанавливает MP, а расход MP навыков — HP, с ограничениями. Требуется уровень 10.
+Second Wind: once per dungeon visit at 25% HP or less, including a lethal hit, restore to 75% HP and at least 50% MP. Requires level 10.	Второе дыхание: раз за посещение подземелья при HP не выше 25%, включая смертельный удар, восстановление до 75% HP и не менее 50% MP. Требуется уровень 10.
+Last Push: at 35% HP or less, interrupt enemy actions for a free up-to-5-tile dash, 16-turn cooldown. Requires level 10.	Последний рывок: при HP не выше 35% прервать действия врагов для бесплатного рывка до 5 клеток, КД 16 ходов. Требуется уровень 10.
+Endurance: every 2 Athletics SP reduce Athletics active skill MP by 5% (max 20%); every 4 SP reduce cooldown by 1 (max 2).	Выносливость: каждые 2 SP атлетики уменьшают MP активных навыков атлетики на 5% (до 20%); каждые 4 SP уменьшают КД на 1 (до 2).
+Physical Conditioning: every 4 non-wait combat turns recover 8% max HP (max 15) and 6% max MP (max 12), up to 60% of each resource.	Физическая подготовка: каждые 4 боевых хода без ожидания восстановить 8% макс. HP (до 15) и 6% макс. MP (до 12), не выше 60% каждого ресурса.

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_SlimeSword
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: 2853832602315119685, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: -1283226493013417645, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 7324834745486239139, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 82529974637917742, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 865584046648427509, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 4550719413254637232, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 6630343268270758869, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 6788706377540608514, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  framesPerSecond: 10

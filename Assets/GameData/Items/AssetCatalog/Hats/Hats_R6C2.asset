@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Hats_R6C2
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uAE08 \uD604\uC790\uC758 \uBAA8\uC790"
+  icon: {fileID: 7513846165521035275, guid: 99213506d5c3f9843b696c96f1d86333, type: 3}
+  description: "\uAE08 \uC7AC\uC9C8\uC758 \uD604\uC790\uC758 \uBAA8\uC790. \uBA38\uB9AC\uC5D0 \uC4F0\uB294 \uBC29\uC5B4\uAD6C."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 4378e56c543598f42b161fc5a8fef9db, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

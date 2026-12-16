@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7900139dbe04e08bae55814697ca68c, type: 3}
+  m_Name: AthleticsEffects
+  m_EditorClassIdentifier: Assembly-CSharp::AthleticsEffects
+  takeoff: {fileID: 5044865553839532314, guid: bae4560baabf4fe398af9b53006f6dfe, type: 3}
+  landing: {fileID: 5044865553839532314, guid: e2a06267d9634a32a168c8c85225e17e, type: 3}
+  dashStep: {fileID: 5044865553839532314, guid: d796ad080e3a44249d8bf6795ddfd2ae, type: 3}
+  lastPushBurst: {fileID: 5044865553839532314, guid: 3114f626ed554a3c9e62dff2b5d096da, type: 3}
+  lastPushTint: {r: 1, g: 0.42, b: 0.36, a: 1}
+  kickSwing: {fileID: 5044865553839532314, guid: 3588912f20bf416aad126358541f0286, type: 3}
+  kickImpact: {fileID: 5044865553839532314, guid: 917f8abdb2df4844848cb1cf44a768d5, type: 3}
+  kickStun: {fileID: 5044865553839532314, guid: e2c7b88cf16f4c6fad3d1890f6e50311, type: 3}
+  kickOffBalance: {fileID: 5044865553839532314, guid: 1ae24353cddf4e15ad3d1c62fc349129, type: 3}
+  kickPushDust: {fileID: 5044865553839532314, guid: bae4560baabf4fe398af9b53006f6dfe, type: 3}
+  buffActivate: {fileID: 5044865553839532314, guid: e149e782802244b4ac9095b6e4ed35a0, type: 3}
+  sprintTint: {r: 0.55, g: 1, b: 0.55, a: 1}
+  evasionTint: {r: 0.55, g: 0.8, b: 1, a: 1}
+  fightingThroughPainTint: {r: 1, g: 0.45, b: 0.35, a: 1}
+  manaSparkle: {fileID: 5044865553839532314, guid: a7138c12e9a7412b901b1bb371241655, type: 3}
+  agileRecoveryTint: {r: 0.5, g: 0.72, b: 1, a: 1}
+  deepBreathingTint: {r: 0.6, g: 0.92, b: 1, a: 1}
+  painManaTint: {r: 1, g: 0.62, b: 0.4, a: 1}
+  breakFree: {fileID: 5044865553839532314, guid: 0f21b38da3f2486ea0bce04d0b0d63d1, type: 3}
+  secondWind: {fileID: 5044865553839532314, guid: 9e6d146ac25c4ffba88dace0c7fde448, type: 3}
+  bodyHeight: 0.45
+  headHeight: 0.95

@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3dacdeac4da10468ccf41f3d292f2c, type: 3}
+  m_Name: TwinFang
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.UISkillData
+  skillId: rogue.twinfang
+  displayName: Double Stab
+  icon: {fileID: 21300000, guid: 8679187f89103664d953e84b53274039, type: 3}
+  description: Stab one enemy twice.
+  skillClass: 3
+  kind: 0
+  requiredLevel: 1
+  skillPointCost: 1
+  prerequisites:
+  - {fileID: 11400000, guid: 53cad832281844c986246a77c5b522be, type: 2}
+  anyPrerequisites: []
+  treePointsRequired: 1
+  replaces: {fileID: 0}
+  anyWeapon: 0
+  effect: 1
+  power: 80
+  range: 1
+  manaCost: 16
+  cooldownTurns: 5
+  previewOnly: 0
+  previewEffect: {fileID: 0}
+  previewColor: {r: 0.82, g: 0.62, b: 1, a: 1}
+  areaRadius: 0
+  previewHits: 1
+  fireball: {fileID: 0}
+  frost: {fileID: 0}
+  weaponSkill:
+    warriorAction: 0
+    stunTurns: 0
+    buffTurns: 3
+    healthBonusPercent: 30
+    damageReductionPercent: 50
+    warriorSword: {fileID: 0}
+    warriorShield: {fileID: 0}
+    buffFrames: []
+    smokeFrames: []
+    smokeTurns: 2
+    smokeAccuracyPenalty: 30
+    warriorSequenceEffect: {fileID: 0}
+    warriorSequenceImpactTime: 0
+    shape: 1
+    hits: 2
+    requiredWeapon: 1
+    pushOnHit: 0
+    interruptWindUp: 0
+    manaRestoreOnHit: 0
+    primaryAttribute: 1
+    primaryPercentPerPoint: 1
+    swingEffect: {fileID: 0}
+    movementEffect: {fileID: 0}
+    swingAtTarget: 0
+    swingOffset: 0.6
+    projectileEffect: {fileID: 0}
+    projectileFromSky: 0
+    impactEffect: {fileID: 4859788230587339943, guid: 65930103c1415624d9d93f6e71b5916c, type: 3}
+    alternatingImpactEffects: []
+    orientImpactToAttack: 1
+    impactAtTargetNeck: 0
+    guaranteedHit: 0
+    guaranteedCritical: 0
+    targetWindupEffect: {fileID: 0}
+    impactHoldExtra: 0
+    impactShakeDistance: 0
+    impactShakeDuration: 0
+    swingOnceAround: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    impactDelay: 0.16
+    hitInterval: 0.18
+    recoveryDelay: 0.25
+    finisherMultiplier: 1
+    finisherSwingEffect: {fileID: 0}
+    finisherImpactEffect: {fileID: 23065538013467733, guid: 9f2fbe0a4581a1f4888d3077cb8fd18b, type: 3}
+    finisherImpactDelay: 0
+    combo:
+      enabled: 1
+      intervals:
+      - 0.08
+      slashColor: {r: 0.72, g: 0.55, b: 1, a: 1}
+      slashLength: 0.95
+      growToward: 1.25
+      slashTilt: 40
+      angleJitter: 12
+      slashHeight: 0.3
+      slashLife: 0.12
+      finisherLength: 1.5
+      finisherLife: 0.22
+      hitStop: 0
+      finisherHitStop: 0
+      finisherShake: 0.08
+      finisherShakeTime: 0.14
+      afterimageFromHit: 9
+      afterimageLife: 0.15
+      showTotal: 1
+      sparks: 0
+    flourish:
+      preStrikeGlint: 0
+      groundCrack: 0
+      afterimageTrail: 0
+      swapTrail: 0
+      color: {r: 1, g: 0.86, b: 0.45, a: 1}
+    extra: 0
+    fanPierces: 0
+    chainTargets: 4
+    chainJumpRange: 2
+    statusTurns: 0
+    accuracyBonus: 0
+    armorReductionPercent: 0
+    exposedBonusPercent: 0
+    lowHealthBonusPercent: 60
+    lowHealthThreshold: 30
+    venomBurstPercent: 0
+    moveSteps: 0
+    charges: 0
+    poisonDamage: 0
+    statusEffect: {fileID: 0}
+    armorIgnorePercent: 0
+    dodgeBonusPercent: 20
+    lifestealPercent: 20
+  element: 0
+  passive: 0
+  guardPercent: 0
+  armorBreakPercent: 0
+  armorBreakTurns: 0
+  isTestData: 1

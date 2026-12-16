@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Boots1_R2C4
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uC5EC\uD589\uC790 \uC7A5\uD654"
+  icon: {fileID: -6802222643371530818, guid: 8e19686856260f946bf8f1e40f66ac1e, type: 3}
+  description: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uC7AC\uC9C8\uC758 \uC5EC\uD589\uC790 \uC7A5\uD654. \uBC1C\uC5D0 \uC2E0\uB294 \uBC29\uC5B4\uAD6C."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 7b32637acbc75d74bb03a9e4594895b0, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

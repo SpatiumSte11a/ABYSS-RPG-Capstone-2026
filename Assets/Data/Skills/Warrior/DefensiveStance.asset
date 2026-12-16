@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3dacdeac4da10468ccf41f3d292f2c, type: 3}
+  m_Name: DefensiveStance
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.UISkillData
+  skillId: warrior.defensivestance
+  displayName: Defensive Stance
+  icon: {fileID: 21300000, guid: bdad329d50bdf53429d0024723fc3d8c, type: 3}
+  description: Brace yourself for the next enemy blow.
+  skillClass: 0
+  kind: 0
+  requiredLevel: 1
+  skillPointCost: 1
+  prerequisites: []
+  anyPrerequisites:
+  - {fileID: 11400000, guid: 0e813a8298334dc48f88927bba2e7d07, type: 2}
+  - {fileID: 11400000, guid: 071724c7ce38feb489935718a52e925f, type: 2}
+  treePointsRequired: 6
+  replaces: {fileID: 0}
+  anyWeapon: 0
+  effect: 4
+  power: 0
+  range: 0
+  manaCost: 6
+  cooldownTurns: 5
+  previewOnly: 0
+  previewEffect: {fileID: 1542567731299601577, guid: 2205705818bf41c0a79059ddf4b8f83c, type: 3}
+  previewColor: {r: 1, g: 0.92, b: 0.8, a: 1}
+  areaRadius: 0
+  previewHits: 1
+  fireball: {fileID: 0}
+  frost: {fileID: 0}
+  weaponSkill:
+    warriorAction: 0
+    stunTurns: 0
+    buffTurns: 3
+    healthBonusPercent: 30
+    damageReductionPercent: 50
+    warriorSword: {fileID: 0}
+    warriorShield: {fileID: 0}
+    buffFrames: []
+    smokeFrames: []
+    smokeTurns: 2
+    smokeAccuracyPenalty: 30
+    warriorSequenceEffect: {fileID: 0}
+    warriorSequenceImpactTime: 0
+    shape: 0
+    hits: 1
+    requiredWeapon: 0
+    pushOnHit: 0
+    interruptWindUp: 0
+    manaRestoreOnHit: 0
+    primaryAttribute: 0
+    primaryPercentPerPoint: 1
+    swingEffect: {fileID: 0}
+    movementEffect: {fileID: 0}
+    swingAtTarget: 0
+    swingOffset: 0.6
+    projectileEffect: {fileID: 0}
+    projectileFromSky: 0
+    impactEffect: {fileID: 0}
+    alternatingImpactEffects: []
+    orientImpactToAttack: 0
+    impactAtTargetNeck: 0
+    guaranteedHit: 0
+    guaranteedCritical: 0
+    targetWindupEffect: {fileID: 0}
+    impactHoldExtra: 0
+    impactShakeDistance: 0
+    impactShakeDuration: 0
+    swingOnceAround: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    impactDelay: 0.18
+    hitInterval: 0.2
+    recoveryDelay: 0.35
+    finisherMultiplier: 1
+    finisherSwingEffect: {fileID: 0}
+    finisherImpactEffect: {fileID: 0}
+    finisherImpactDelay: 0
+    extra: 0
+    fanPierces: 0
+    chainTargets: 4
+    chainJumpRange: 2
+    statusTurns: 0
+    accuracyBonus: 0
+    armorReduction: 0
+    exposedBonusPercent: 0
+    lowHealthBonusPercent: 0
+    lowHealthThreshold: 0
+    venomBurstPercent: 0
+    moveSteps: 0
+    charges: 0
+    poisonDamage: 0
+    statusEffect: {fileID: 0}
+    armorIgnorePercent: 0
+    dodgeBonusPercent: 20
+    lifestealPercent: 20
+  element: 0
+  passive: 0
+  guardPercent: 50
+  armorBreakAmount: 0
+  armorBreakTurns: 0
+  isTestData: 1

@@ -1,0 +1,440 @@
+fileFormatVersion: 2
+guid: da8913d299dd11c4aa270e49e7294e6b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7244923485453390653
+    second: DemonPsych(48x64)_0
+  - first:
+      213: 2065776638639114793
+    second: DemonPsych(48x64)_1
+  - first:
+      213: -4166492046444088814
+    second: DemonPsych(48x64)_2
+  - first:
+      213: 5924620125472635131
+    second: DemonPsych(48x64)_3
+  - first:
+      213: 5985010642339652936
+    second: DemonPsych(48x64)_4
+  - first:
+      213: -5155279290280403906
+    second: DemonPsych(48x64)_5
+  - first:
+      213: -8459399362916798566
+    second: DemonPsych(48x64)_6
+  - first:
+      213: -4228679031362066520
+    second: DemonPsych(48x64)_7
+  - first:
+      213: -9015912469948330901
+    second: DemonPsych(48x64)_8
+  - first:
+      213: 979166744984960477
+    second: DemonPsych(48x64)_9
+  - first:
+      213: -1655190106208434606
+    second: DemonPsych(48x64)_10
+  - first:
+      213: 5873943354233430499
+    second: DemonPsych(48x64)_11
+  - first:
+      213: -4454368751603550982
+    second: DemonPsych(48x64)_12
+  - first:
+      213: -6372101923068040199
+    second: DemonPsych(48x64)_13
+  - first:
+      213: -6399538809775487083
+    second: DemonPsych(48x64)_14
+  - first:
+      213: 7683214536055380864
+    second: DemonPsych(48x64)_15
+  - first:
+      213: -3228533506499242984
+    second: DemonPsych(48x64)_16
+  - first:
+      213: -3454674888694200740
+    second: DemonPsych(48x64)_17
+  - first:
+      213: -9131037053608578251
+    second: DemonPsych(48x64)_18
+  - first:
+      213: 8148535050086531807
+    second: DemonPsych(48x64)_19
+  - first:
+      213: 5985562722475925398
+    second: DemonPsych(48x64)_20
+  - first:
+      213: -1685659392128986659
+    second: DemonPsych(48x64)_21
+  - first:
+      213: 7560108999534698248
+    second: DemonPsych(48x64)_22
+  - first:
+      213: -6226615735214245590
+    second: DemonPsych(48x64)_23
+  - first:
+      213: -4557738817953154342
+    second: DemonPsych(48x64)_24
+  - first:
+      213: -8530184365307618808
+    second: DemonPsych(48x64)_25
+  - first:
+      213: -550267245481804512
+    second: DemonPsych(48x64)_26
+  - first:
+      213: -6267754688764607313
+    second: DemonPsych(48x64)_27
+  - first:
+      213: -5369820727319276895
+    second: DemonPsych(48x64)_28
+  - first:
+      213: -2310607740425946415
+    second: DemonPsych(48x64)_29
+  - first:
+      213: 7994407471587019318
+    second: DemonPsych(48x64)_30
+  - first:
+      213: 687532062259932768
+    second: DemonPsych(48x64)_31
+  - first:
+      213: 8402924074408682491
+    second: DemonPsych(48x64)_32
+  - first:
+      213: 8027747810418114920
+    second: DemonPsych(48x64)_33
+  - first:
+      213: 8425780572986898563
+    second: DemonPsych(48x64)_34
+  - first:
+      213: 19615543993661355
+    second: DemonPsych(48x64)_35
+  - first:
+      213: 2722225433870438616
+    second: DemonPsych(48x64)_36
+  - first:
+      213: -7917334555211111028
+    second: DemonPsych(48x64)_37
+  - first:
+      213: 2687866601922481652
+    second: DemonPsych(48x64)_38
+  - first:
+      213: -5109571648340772568
+    second: DemonPsych(48x64)_39
+  - first:
+      213: 180274429000485799
+    second: DemonPsych(48x64)_40
+  - first:
+      213: -2117791315512852689
+    second: DemonPsych(48x64)_41
+  - first:
+      213: -5115495466852040081
+    second: DemonPsych(48x64)_42
+  - first:
+      213: 4402367267246902503
+    second: DemonPsych(48x64)_43
+  - first:
+      213: 6654933390962308225
+    second: DemonPsych(48x64)_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33955756832b8460800000000000000
+      internalID: 7244923485453390653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a826b68ec1bac10800000000000000
+      internalID: 2065776638639114793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212b53c0f85ad26c0800000000000000
+      internalID: -4166492046444088814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf83de73d9a783250800000000000000
+      internalID: 5924620125472635131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845669128770f0350800000000000000
+      internalID: 5985010642339652936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c98e0acc4c478b0800000000000000
+      internalID: -5155279290280403906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_6
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fad28691d2a9a80800000000000000
+      internalID: -8459399362916798566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DemonPsych(48x64)_7
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7658253d6b055c0800000000000000
+      internalID: -4228679031362066520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ed85640379d2d3146bbfe05dcc82e501
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":48.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.03125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      DemonPsych(48x64)_0: 7244923485453390653
+      DemonPsych(48x64)_1: 2065776638639114793
+      DemonPsych(48x64)_2: -4166492046444088814
+      DemonPsych(48x64)_3: 5924620125472635131
+      DemonPsych(48x64)_4: 5985010642339652936
+      DemonPsych(48x64)_5: -5155279290280403906
+      DemonPsych(48x64)_6: -8459399362916798566
+      DemonPsych(48x64)_7: -4228679031362066520
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

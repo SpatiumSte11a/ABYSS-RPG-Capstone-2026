@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbd87e57ff2bcc42aeed1ebdb805928, type: 3}
+  m_Name: Showcase_Skeletons_Generator
+  m_EditorClassIdentifier: Dungeon::GridPathGenerator
+  postProcess:
+    widenNarrowPassages: 0
+    removeDeadEnds: 1
+    pillarRoomChance: 0.4
+    pillarDensity: 0.03
+    singlePillarChance: 0.3
+    maxPillarHeight: 3
+  population:
+    minEnemiesPerRoom: 2
+    maxEnemiesPerRoom: 3
+    safeRadius: 6
+  presets:
+  - difficulty: 0
+    mainRooms: 3
+    gridSize: 4
+    minBranches: 2
+    maxBranches: 2
+    minBranchLength: 1
+    maxBranchLength: 2
+    minLoops: 0
+    maxLoops: 1
+  - difficulty: 1
+    mainRooms: 6
+    gridSize: 5
+    minBranches: 2
+    maxBranches: 3
+    minBranchLength: 2
+    maxBranchLength: 2
+    minLoops: 0
+    maxLoops: 2
+  - difficulty: 2
+    mainRooms: 9
+    gridSize: 6
+    minBranches: 4
+    maxBranches: 4
+    minBranchLength: 2
+    maxBranchLength: 3
+    minLoops: 0
+    maxLoops: 2
+  cellSize: 12
+  corridorWidth: 1
+  useRoomPresets: 1
+  roomLibrary: {fileID: 11400000, guid: 3f7f13e6430e55a4dbc769fda3cf687a, type: 2}
+  requireRoomPresets: 0

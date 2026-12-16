@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a10c31133578f7f4390770ec7fd478fa, type: 3}
+  m_Name: Daggers_R1C0
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentItemData
+  itemName: "\uCCAD\uB3D9 \uC2A4\uD2F8\uB808\uD1A0"
+  slot: 0
+  bonusAttribute: 1
+  attributeBonus: 0
+  requiredAttribute: 1
+  requiredBaseAttribute: 0
+  requiredSecondaryAttribute: 0
+  requiredSecondaryBaseAttribute: 0
+  requiredLevel: 0
+  requiresEitherBaseAttribute: 0
+  requiresLevelOrBaseAttribute: 0
+  attackType: 0
+  weaponFamily: 2
+  baseDamage: 12
+  attackRange: 1
+  accuracyBonus: 0
+  critChanceBonus: 0
+  dodgeBonus: 0
+  armorPenetrationBonus: 0
+  magicPowerBonusPercent: 0
+  mageAttackManaCostModifier: 0
+  mageAttackCooldownModifier: 0
+  armor: 0
+  canBlock: 0
+  isShield: 0
+  blockChanceBonus: 0

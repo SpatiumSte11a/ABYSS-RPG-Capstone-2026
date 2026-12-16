@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: RogueArmor_Silver
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: Silver Rogue Armor
+  icon: {fileID: 8252578729712915813, guid: 6614e2e50077d73449fc3f76373b780c, type: 3}
+  description: A silver armor crafted for a rogue.
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 2beb44e7a7bc9d646888b209e948f302, type: 2}
+  healAmount: 0
+  manaAmount: 0

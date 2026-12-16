@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_SlimeBoss
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: -4743469157695962815, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 1442408889614063269, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: -121116561974548542, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 6984496276654330928, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: -5499653478294199053, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 4065257959532988767, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 2997292980382043277, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  - {fileID: 3443930164273719882, guid: 8931d210fff955519f6eed18ab8e200a, type: 3}
+  framesPerSecond: 10

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_Archer_Bow
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: -8690053493284179536, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 753610590823975741, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: -5071177153106082049, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 4032550796264207661, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 4585408604745023954, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 5447122075602196258, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: 7716287103369470199, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  - {fileID: -3464110988061123985, guid: e45d92f258d959f4a705f961c6861c59, type: 3}
+  framesPerSecond: 10

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: ArcherHelmet_Emerald
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: Emerald Archer Helmet
+  icon: {fileID: 4566058719711944735, guid: e996585184d35d046a7e830b6e80c73a, type: 3}
+  description: A emerald helmet crafted for a archer.
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: b700feae40f4e2549a562719af694fd9, type: 2}
+  healAmount: 0
+  manaAmount: 0

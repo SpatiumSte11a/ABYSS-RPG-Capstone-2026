@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_Knight_Unarmed
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: 7093435585831896107, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  - {fileID: 5983870618968684494, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  - {fileID: -6834708153182057012, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  - {fileID: 6014130432081063878, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  - {fileID: 175029950615303629, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  - {fileID: 7383577758396456026, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  - {fileID: -5731615704571021074, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  - {fileID: 3304559686219084875, guid: 791e8b7034825248a011d56a6dc3a80d, type: 3}
+  framesPerSecond: 10

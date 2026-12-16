@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42e6403420234ddab7af5066151b20ce, type: 3}
+  m_Name: DesertBossHunt
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questId: desert_boss_hunt
+  displayName: Dragon Boss Hunt
+  description: Defeat the great dragon ruling the Lizard & Dragon Desert on the fourth dungeon floor and report to Village Chief DEV Hyeongwoo.
+  objectives:
+  - type: 0
+    targetId: dragon_boss
+    item: {fileID: 0}
+    requiredAmount: 1
+    description: Defeat the dragon boss
+  prerequisite: {fileID: 11400000, guid: 62db1dcaded6fb94cb745b257f61a9a5, type: 2}
+  nextQuest: {fileID: 0}
+  showEndingOnReward: 1
+  experience: 1500
+  items: []
+  gold: 1350
+  returnToNpc: 1
+  offerText: 'The guards heard a dragon calling from below. It must be connected to the broken seal you found. Now we know why the monsters were moving upward.
+
+
+    A dragon has awakened beneath the seal. If we retreat now, we leave it a path to the surface. Defeat it on the fourth floor. I know what I am asking of you.'
+  inProgressText: Defeat the great dragon on the fourth dungeon floor, then return to me.
+  readyText: You're back. The dragon has fallen? Then our village is safe from that threat. The guards at the entrance say the terrible noises have stopped. Take the reward I promised.
+  completedText: The roads are opening again, and the village is getting back to work. The Abyss remains, but our village can breathe a little easier. Whether you stay or leave, you will have a place here.

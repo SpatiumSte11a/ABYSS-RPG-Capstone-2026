@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: d3d42034bc18a184fa3d1274b1070f3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5878471577679451755
+    second: Equipment_Items(32x32)_0
+  - first:
+      213: -5989851668463984037
+    second: Equipment_Items(32x32)_1
+  - first:
+      213: 2224355246132600242
+    second: Equipment_Items(32x32)_2
+  - first:
+      213: -6363619387288761709
+    second: Equipment_Items(32x32)_3
+  - first:
+      213: -3699893612927680822
+    second: Equipment_Items(32x32)_4
+  - first:
+      213: 7105829769546865051
+    second: Equipment_Items(32x32)_5
+  - first:
+      213: -1514852882070102773
+    second: Equipment_Items(32x32)_6
+  - first:
+      213: 3053914772017418748
+    second: Equipment_Items(32x32)_7
+  - first:
+      213: -901140855090415548
+    second: Equipment_Items(32x32)_8
+  - first:
+      213: 5101807840921917224
+    second: Equipment_Items(32x32)_9
+  - first:
+      213: -5284329179687564804
+    second: Equipment_Items(32x32)_10
+  - first:
+      213: 5282580402951455589
+    second: Equipment_Items(32x32)_11
+  - first:
+      213: -5806283096190895745
+    second: Equipment_Items(32x32)_12
+  - first:
+      213: 7706966435239505702
+    second: Equipment_Items(32x32)_13
+  - first:
+      213: -8515772918844543093
+    second: Equipment_Items(32x32)_14
+  - first:
+      213: 5027093326447603376
+    second: Equipment_Items(32x32)_15
+  - first:
+      213: 3910456361793935138
+    second: Equipment_Items(32x32)_16
+  - first:
+      213: 7289704140649946996
+    second: Equipment_Items(32x32)_17
+  - first:
+      213: 5277397934822113661
+    second: Equipment_Items(32x32)_18
+  - first:
+      213: -4196755432139986395
+    second: Equipment0
+  - first:
+      213: -8075658157524943534
+    second: Equipment1
+  - first:
+      213: 2057244013802401460
+    second: Equipment2
+  - first:
+      213: 4698902159180139585
+    second: Equipment3
+  - first:
+      213: 2940693405565042771
+    second: Equipment4
+  - first:
+      213: 6182465186288303740
+    second: Equipment5
+  - first:
+      213: 9107700566100565654
+    second: Equipment6
+  - first:
+      213: -2909039348259822148
+    second: Equipment7
+  - first:
+      213: -7726916045839131826
+    second: Equipment8
+  - first:
+      213: 4786895142119363464
+    second: Equipment9
+  - first:
+      213: 813761228674620114
+    second: Equipment10
+  - first:
+      213: 6761752916152702445
+    second: Equipment11
+  - first:
+      213: 7614868278363505950
+    second: Equipment12
+  - first:
+      213: 3740727373506374803
+    second: Equipment13
+  - first:
+      213: 1029187402540255806
+    second: Equipment14
+  - first:
+      213: 3609132943885754610
+    second: Equipment15
+  - first:
+      213: 1347557887777622300
+    second: Equipment16
+  - first:
+      213: 2736219272760953381
+    second: Equipment17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Equipment0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52aea1a7b2122c5c0800000000000000
+      internalID: -4196755432139986395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d7d3141bf7def80800000000000000
+      internalID: -8075658157524943534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beadf2e78ccc8c10800000000000000
+      internalID: 2057244013802401460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c8f303e9ad53140800000000000000
+      internalID: 4698902159180139585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350c90862117fc820800000000000000
+      internalID: 2940693405565042771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7efee0b4578cc550800000000000000
+      internalID: 6182465186288303740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e5c03096d056e70800000000000000
+      internalID: 9107700566100565654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5e651202401a7d0800000000000000
+      internalID: -2909039348259822148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b1e769bca74c490800000000000000
+      internalID: -7726916045839131826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883511b05c77e6240800000000000000
+      internalID: 4786895142119363464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dad227a68f0b4b00800000000000000
+      internalID: 813761228674620114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de55e32b37296dd50800000000000000
+      internalID: 6761752916152702445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e154f379a527da960800000000000000
+      internalID: 7614868278363505950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c6d6b1abbb9e330800000000000000
+      internalID: 3740727373506374803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a08bf5d78684e00800000000000000
+      internalID: 1029187402540255806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0687b5a47361230800000000000000
+      internalID: 3609132943885754610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19c24f52cc73b210800000000000000
+      internalID: 1347557887777622300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Equipment17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a8e747ee009f520800000000000000
+      internalID: 2736219272760953381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Equipment0: -4196755432139986395
+      Equipment1: -8075658157524943534
+      Equipment10: 813761228674620114
+      Equipment11: 6761752916152702445
+      Equipment12: 7614868278363505950
+      Equipment13: 3740727373506374803
+      Equipment14: 1029187402540255806
+      Equipment15: 3609132943885754610
+      Equipment16: 1347557887777622300
+      Equipment17: 2736219272760953381
+      Equipment2: 2057244013802401460
+      Equipment3: 4698902159180139585
+      Equipment4: 2940693405565042771
+      Equipment5: 6182465186288303740
+      Equipment6: 9107700566100565654
+      Equipment7: -2909039348259822148
+      Equipment8: -7726916045839131826
+      Equipment9: 4786895142119363464
+      Equipment_Items(32x32)_0: 5878471577679451755
+      Equipment_Items(32x32)_1: -5989851668463984037
+      Equipment_Items(32x32)_10: -5284329179687564804
+      Equipment_Items(32x32)_11: 5282580402951455589
+      Equipment_Items(32x32)_12: -5806283096190895745
+      Equipment_Items(32x32)_13: 7706966435239505702
+      Equipment_Items(32x32)_14: -8515772918844543093
+      Equipment_Items(32x32)_15: 5027093326447603376
+      Equipment_Items(32x32)_16: 3910456361793935138
+      Equipment_Items(32x32)_17: 7289704140649946996
+      Equipment_Items(32x32)_18: 5277397934822113661
+      Equipment_Items(32x32)_2: 2224355246132600242
+      Equipment_Items(32x32)_3: -6363619387288761709
+      Equipment_Items(32x32)_4: -3699893612927680822
+      Equipment_Items(32x32)_5: 7105829769546865051
+      Equipment_Items(32x32)_6: -1514852882070102773
+      Equipment_Items(32x32)_7: 3053914772017418748
+      Equipment_Items(32x32)_8: -901140855090415548
+      Equipment_Items(32x32)_9: 5101807840921917224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

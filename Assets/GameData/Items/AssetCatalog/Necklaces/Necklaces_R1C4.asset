@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Necklaces_R1C4
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uD39C\uB358\uD2B8"
+  icon: {fileID: 1218082279979955178, guid: c4a73bc819615f444a6b26c5c2a987af, type: 3}
+  description: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uC7AC\uC9C8\uC758 \uD39C\uB358\uD2B8. \uBAA9\uAC78\uC774 \uCE78\uC5D0 \uAC70\uB294 \uC7A5\uC2E0\uAD6C."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: d37efc778d978fd46ae1d5334e305572, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

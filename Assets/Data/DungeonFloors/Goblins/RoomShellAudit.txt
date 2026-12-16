@@ -1,0 +1,53 @@
+ABYSS room/preset audit
+Generator: Assets/Data/DungeonFloors/Goblins/GoblinFloorGenerator.asset
+Library: Assets/Data/DungeonFloors/Goblins/GoblinRoomLibrary.asset
+Cell Size: 20
+Seed range: 0..99 for Easy, Medium and Hard
+This checks logical generation; inspect rendering in Play Mode separately.
+Validated prefabs: 42
+Easy: passed=100, failed=0, levelsWithFourWay=10
+Medium: passed=100, failed=0, levelsWithFourWay=15
+Hard: passed=100, failed=0, levelsWithFourWay=13
+
+RESULT: PASS; completed=300/300; failures=0; levelsWithFourWay=38
+Four-way frequency is measured, not guaranteed by this tool.
+
+Selections in successful generations:
+G1_Arena_18x18_D: 82
+G1_Arena_18x18_L: 77
+G1_Arena_18x18_R: 81
+G1_Arena_18x18_U: 60
+G1_Arrival_17x17_DL: 77
+G1_Arrival_17x17_DR: 62
+G1_Arrival_17x17_UL: 81
+G1_Arrival_17x17_UR: 80
+G1_Court_18x18_D: 77
+G1_Court_18x18_DL: 152
+G1_Court_18x18_DLR: 107
+G1_Court_18x18_DR: 152
+G1_Court_18x18_L: 79
+G1_Court_18x18_LR: 244
+G1_Court_18x18_R: 94
+G1_Court_18x18_U: 84
+G1_Court_18x18_UD: 226
+G1_Court_18x18_UDL: 81
+G1_Court_18x18_UDLR: 23
+G1_Court_18x18_UDR: 89
+G1_Court_18x18_UL: 161
+G1_Court_18x18_ULR: 94
+G1_Court_18x18_UR: 155
+G1_Gallery_17x18_D: 91
+G1_Gallery_17x18_DL: 143
+G1_Gallery_17x18_DLR: 89
+G1_Gallery_17x18_DR: 148
+G1_Gallery_17x18_L: 62
+G1_Gallery_17x18_LR: 251
+G1_Gallery_17x18_R: 81
+G1_Gallery_18x17_U: 80
+G1_Gallery_18x17_UD: 230
+G1_Gallery_18x17_UDL: 97
+G1_Gallery_18x17_UDLR: 15
+G1_Gallery_18x17_UDR: 96
+G1_Gallery_18x17_UL: 158
+G1_Gallery_18x17_ULR: 97
+G1_Gallery_18x17_UR: 130

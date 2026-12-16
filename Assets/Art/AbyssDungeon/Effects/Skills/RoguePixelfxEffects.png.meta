@@ -1,0 +1,5945 @@
+fileFormatVersion: 2
+guid: 8062b3bd5381492f9fafb4b97fb0b33f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3000000000010000
+    second: RogueQuickCut_swing_0
+  - first:
+      213: 3000000000010001
+    second: RogueQuickCut_swing_1
+  - first:
+      213: 3000000000010002
+    second: RogueQuickCut_swing_2
+  - first:
+      213: 3000000000010003
+    second: RogueQuickCut_swing_3
+  - first:
+      213: 3000000000010004
+    second: RogueQuickCut_swing_4
+  - first:
+      213: 3000000000010005
+    second: RogueQuickCut_swing_5
+  - first:
+      213: 3000000000010006
+    second: RogueQuickCut_swing_6
+  - first:
+      213: 3000000000010007
+    second: RogueQuickCut_swing_7
+  - first:
+      213: 3000000000010008
+    second: RogueQuickCut_swing_8
+  - first:
+      213: 3000000000010009
+    second: RogueQuickCut_swing_9
+  - first:
+      213: 3000000000010010
+    second: RogueQuickCut_swing_10
+  - first:
+      213: 3000000000010011
+    second: RogueQuickCut_swing_11
+  - first:
+      213: 3000000000010100
+    second: RogueQuickCut_impact_0
+  - first:
+      213: 3000000000010101
+    second: RogueQuickCut_impact_1
+  - first:
+      213: 3000000000010102
+    second: RogueQuickCut_impact_2
+  - first:
+      213: 3000000000010103
+    second: RogueQuickCut_impact_3
+  - first:
+      213: 3000000000010104
+    second: RogueQuickCut_impact_4
+  - first:
+      213: 3000000000010105
+    second: RogueQuickCut_impact_5
+  - first:
+      213: 3000000000010106
+    second: RogueQuickCut_impact_6
+  - first:
+      213: 3000000000010107
+    second: RogueQuickCut_impact_7
+  - first:
+      213: 3000000000010200
+    second: RoguePoisonBlade_swing_0
+  - first:
+      213: 3000000000010201
+    second: RoguePoisonBlade_swing_1
+  - first:
+      213: 3000000000010202
+    second: RoguePoisonBlade_swing_2
+  - first:
+      213: 3000000000010203
+    second: RoguePoisonBlade_swing_3
+  - first:
+      213: 3000000000010204
+    second: RoguePoisonBlade_swing_4
+  - first:
+      213: 3000000000010205
+    second: RoguePoisonBlade_swing_5
+  - first:
+      213: 3000000000010206
+    second: RoguePoisonBlade_swing_6
+  - first:
+      213: 3000000000010207
+    second: RoguePoisonBlade_swing_7
+  - first:
+      213: 3000000000010208
+    second: RoguePoisonBlade_swing_8
+  - first:
+      213: 3000000000010209
+    second: RoguePoisonBlade_swing_9
+  - first:
+      213: 3000000000010210
+    second: RoguePoisonBlade_swing_10
+  - first:
+      213: 3000000000010211
+    second: RoguePoisonBlade_swing_11
+  - first:
+      213: 3000000000010300
+    second: RoguePoisonBlade_impact_0
+  - first:
+      213: 3000000000010301
+    second: RoguePoisonBlade_impact_1
+  - first:
+      213: 3000000000010302
+    second: RoguePoisonBlade_impact_2
+  - first:
+      213: 3000000000010303
+    second: RoguePoisonBlade_impact_3
+  - first:
+      213: 3000000000010304
+    second: RoguePoisonBlade_impact_4
+  - first:
+      213: 3000000000010305
+    second: RoguePoisonBlade_impact_5
+  - first:
+      213: 3000000000010306
+    second: RoguePoisonBlade_impact_6
+  - first:
+      213: 3000000000010307
+    second: RoguePoisonBlade_impact_7
+  - first:
+      213: 3000000000010400
+    second: RogueTwinFang_swing_0
+  - first:
+      213: 3000000000010401
+    second: RogueTwinFang_swing_1
+  - first:
+      213: 3000000000010402
+    second: RogueTwinFang_swing_2
+  - first:
+      213: 3000000000010403
+    second: RogueTwinFang_swing_3
+  - first:
+      213: 3000000000010404
+    second: RogueTwinFang_swing_4
+  - first:
+      213: 3000000000010405
+    second: RogueTwinFang_swing_5
+  - first:
+      213: 3000000000010406
+    second: RogueTwinFang_swing_6
+  - first:
+      213: 3000000000010407
+    second: RogueTwinFang_swing_7
+  - first:
+      213: 3000000000010408
+    second: RogueTwinFang_swing_8
+  - first:
+      213: 3000000000010409
+    second: RogueTwinFang_swing_9
+  - first:
+      213: 3000000000010410
+    second: RogueTwinFang_swing_10
+  - first:
+      213: 3000000000010411
+    second: RogueTwinFang_swing_11
+  - first:
+      213: 3000000000010500
+    second: RogueTwinFang_impact_0
+  - first:
+      213: 3000000000010501
+    second: RogueTwinFang_impact_1
+  - first:
+      213: 3000000000010502
+    second: RogueTwinFang_impact_2
+  - first:
+      213: 3000000000010503
+    second: RogueTwinFang_impact_3
+  - first:
+      213: 3000000000010504
+    second: RogueTwinFang_impact_4
+  - first:
+      213: 3000000000010505
+    second: RogueTwinFang_impact_5
+  - first:
+      213: 3000000000010506
+    second: RogueTwinFang_impact_6
+  - first:
+      213: 3000000000010507
+    second: RogueTwinFang_impact_7
+  - first:
+      213: 3000000000010600
+    second: RogueDeepCut_swing_0
+  - first:
+      213: 3000000000010601
+    second: RogueDeepCut_swing_1
+  - first:
+      213: 3000000000010602
+    second: RogueDeepCut_swing_2
+  - first:
+      213: 3000000000010603
+    second: RogueDeepCut_swing_3
+  - first:
+      213: 3000000000010604
+    second: RogueDeepCut_swing_4
+  - first:
+      213: 3000000000010605
+    second: RogueDeepCut_swing_5
+  - first:
+      213: 3000000000010606
+    second: RogueDeepCut_swing_6
+  - first:
+      213: 3000000000010607
+    second: RogueDeepCut_swing_7
+  - first:
+      213: 3000000000010608
+    second: RogueDeepCut_swing_8
+  - first:
+      213: 3000000000010609
+    second: RogueDeepCut_swing_9
+  - first:
+      213: 3000000000010610
+    second: RogueDeepCut_swing_10
+  - first:
+      213: 3000000000010611
+    second: RogueDeepCut_swing_11
+  - first:
+      213: 3000000000010700
+    second: RogueDeepCut_impact_0
+  - first:
+      213: 3000000000010701
+    second: RogueDeepCut_impact_1
+  - first:
+      213: 3000000000010702
+    second: RogueDeepCut_impact_2
+  - first:
+      213: 3000000000010703
+    second: RogueDeepCut_impact_3
+  - first:
+      213: 3000000000010704
+    second: RogueDeepCut_impact_4
+  - first:
+      213: 3000000000010705
+    second: RogueDeepCut_impact_5
+  - first:
+      213: 3000000000010706
+    second: RogueDeepCut_impact_6
+  - first:
+      213: 3000000000010707
+    second: RogueDeepCut_impact_7
+  - first:
+      213: 3000000000010800
+    second: RogueDisruptingStrike_swing_0
+  - first:
+      213: 3000000000010801
+    second: RogueDisruptingStrike_swing_1
+  - first:
+      213: 3000000000010802
+    second: RogueDisruptingStrike_swing_2
+  - first:
+      213: 3000000000010803
+    second: RogueDisruptingStrike_swing_3
+  - first:
+      213: 3000000000010804
+    second: RogueDisruptingStrike_swing_4
+  - first:
+      213: 3000000000010805
+    second: RogueDisruptingStrike_swing_5
+  - first:
+      213: 3000000000010806
+    second: RogueDisruptingStrike_swing_6
+  - first:
+      213: 3000000000010807
+    second: RogueDisruptingStrike_swing_7
+  - first:
+      213: 3000000000010808
+    second: RogueDisruptingStrike_swing_8
+  - first:
+      213: 3000000000010809
+    second: RogueDisruptingStrike_swing_9
+  - first:
+      213: 3000000000010810
+    second: RogueDisruptingStrike_swing_10
+  - first:
+      213: 3000000000010811
+    second: RogueDisruptingStrike_swing_11
+  - first:
+      213: 3000000000010900
+    second: RogueDisruptingStrike_impact_0
+  - first:
+      213: 3000000000010901
+    second: RogueDisruptingStrike_impact_1
+  - first:
+      213: 3000000000010902
+    second: RogueDisruptingStrike_impact_2
+  - first:
+      213: 3000000000010903
+    second: RogueDisruptingStrike_impact_3
+  - first:
+      213: 3000000000010904
+    second: RogueDisruptingStrike_impact_4
+  - first:
+      213: 3000000000010905
+    second: RogueDisruptingStrike_impact_5
+  - first:
+      213: 3000000000010906
+    second: RogueDisruptingStrike_impact_6
+  - first:
+      213: 3000000000010907
+    second: RogueDisruptingStrike_impact_7
+  - first:
+      213: 3000000000011000
+    second: RogueAmbush_swing_0
+  - first:
+      213: 3000000000011001
+    second: RogueAmbush_swing_1
+  - first:
+      213: 3000000000011002
+    second: RogueAmbush_swing_2
+  - first:
+      213: 3000000000011003
+    second: RogueAmbush_swing_3
+  - first:
+      213: 3000000000011004
+    second: RogueAmbush_swing_4
+  - first:
+      213: 3000000000011005
+    second: RogueAmbush_swing_5
+  - first:
+      213: 3000000000011006
+    second: RogueAmbush_swing_6
+  - first:
+      213: 3000000000011007
+    second: RogueAmbush_swing_7
+  - first:
+      213: 3000000000011008
+    second: RogueAmbush_swing_8
+  - first:
+      213: 3000000000011009
+    second: RogueAmbush_swing_9
+  - first:
+      213: 3000000000011010
+    second: RogueAmbush_swing_10
+  - first:
+      213: 3000000000011011
+    second: RogueAmbush_swing_11
+  - first:
+      213: 3000000000011100
+    second: RogueAmbush_impact_0
+  - first:
+      213: 3000000000011101
+    second: RogueAmbush_impact_1
+  - first:
+      213: 3000000000011102
+    second: RogueAmbush_impact_2
+  - first:
+      213: 3000000000011103
+    second: RogueAmbush_impact_3
+  - first:
+      213: 3000000000011104
+    second: RogueAmbush_impact_4
+  - first:
+      213: 3000000000011105
+    second: RogueAmbush_impact_5
+  - first:
+      213: 3000000000011106
+    second: RogueAmbush_impact_6
+  - first:
+      213: 3000000000011107
+    second: RogueAmbush_impact_7
+  - first:
+      213: 3000000000011200
+    second: RogueRetreatingSlash_swing_0
+  - first:
+      213: 3000000000011201
+    second: RogueRetreatingSlash_swing_1
+  - first:
+      213: 3000000000011202
+    second: RogueRetreatingSlash_swing_2
+  - first:
+      213: 3000000000011203
+    second: RogueRetreatingSlash_swing_3
+  - first:
+      213: 3000000000011204
+    second: RogueRetreatingSlash_swing_4
+  - first:
+      213: 3000000000011205
+    second: RogueRetreatingSlash_swing_5
+  - first:
+      213: 3000000000011206
+    second: RogueRetreatingSlash_swing_6
+  - first:
+      213: 3000000000011207
+    second: RogueRetreatingSlash_swing_7
+  - first:
+      213: 3000000000011208
+    second: RogueRetreatingSlash_swing_8
+  - first:
+      213: 3000000000011209
+    second: RogueRetreatingSlash_swing_9
+  - first:
+      213: 3000000000011210
+    second: RogueRetreatingSlash_swing_10
+  - first:
+      213: 3000000000011211
+    second: RogueRetreatingSlash_swing_11
+  - first:
+      213: 3000000000011300
+    second: RogueRetreatingSlash_impact_0
+  - first:
+      213: 3000000000011301
+    second: RogueRetreatingSlash_impact_1
+  - first:
+      213: 3000000000011302
+    second: RogueRetreatingSlash_impact_2
+  - first:
+      213: 3000000000011303
+    second: RogueRetreatingSlash_impact_3
+  - first:
+      213: 3000000000011304
+    second: RogueRetreatingSlash_impact_4
+  - first:
+      213: 3000000000011305
+    second: RogueRetreatingSlash_impact_5
+  - first:
+      213: 3000000000011306
+    second: RogueRetreatingSlash_impact_6
+  - first:
+      213: 3000000000011307
+    second: RogueRetreatingSlash_impact_7
+  - first:
+      213: 3000000000011400
+    second: RogueVenomStrike_swing_0
+  - first:
+      213: 3000000000011401
+    second: RogueVenomStrike_swing_1
+  - first:
+      213: 3000000000011402
+    second: RogueVenomStrike_swing_2
+  - first:
+      213: 3000000000011403
+    second: RogueVenomStrike_swing_3
+  - first:
+      213: 3000000000011404
+    second: RogueVenomStrike_swing_4
+  - first:
+      213: 3000000000011405
+    second: RogueVenomStrike_swing_5
+  - first:
+      213: 3000000000011406
+    second: RogueVenomStrike_swing_6
+  - first:
+      213: 3000000000011407
+    second: RogueVenomStrike_swing_7
+  - first:
+      213: 3000000000011408
+    second: RogueVenomStrike_swing_8
+  - first:
+      213: 3000000000011409
+    second: RogueVenomStrike_swing_9
+  - first:
+      213: 3000000000011410
+    second: RogueVenomStrike_swing_10
+  - first:
+      213: 3000000000011411
+    second: RogueVenomStrike_swing_11
+  - first:
+      213: 3000000000011500
+    second: RogueVenomStrike_impact_0
+  - first:
+      213: 3000000000011501
+    second: RogueVenomStrike_impact_1
+  - first:
+      213: 3000000000011502
+    second: RogueVenomStrike_impact_2
+  - first:
+      213: 3000000000011503
+    second: RogueVenomStrike_impact_3
+  - first:
+      213: 3000000000011504
+    second: RogueVenomStrike_impact_4
+  - first:
+      213: 3000000000011505
+    second: RogueVenomStrike_impact_5
+  - first:
+      213: 3000000000011506
+    second: RogueVenomStrike_impact_6
+  - first:
+      213: 3000000000011507
+    second: RogueVenomStrike_impact_7
+  - first:
+      213: 3000000000011600
+    second: RogueSilence_swing_0
+  - first:
+      213: 3000000000011601
+    second: RogueSilence_swing_1
+  - first:
+      213: 3000000000011602
+    second: RogueSilence_swing_2
+  - first:
+      213: 3000000000011603
+    second: RogueSilence_swing_3
+  - first:
+      213: 3000000000011604
+    second: RogueSilence_swing_4
+  - first:
+      213: 3000000000011605
+    second: RogueSilence_swing_5
+  - first:
+      213: 3000000000011606
+    second: RogueSilence_swing_6
+  - first:
+      213: 3000000000011607
+    second: RogueSilence_swing_7
+  - first:
+      213: 3000000000011608
+    second: RogueSilence_swing_8
+  - first:
+      213: 3000000000011609
+    second: RogueSilence_swing_9
+  - first:
+      213: 3000000000011610
+    second: RogueSilence_swing_10
+  - first:
+      213: 3000000000011611
+    second: RogueSilence_swing_11
+  - first:
+      213: 3000000000011700
+    second: RogueSilence_impact_0
+  - first:
+      213: 3000000000011701
+    second: RogueSilence_impact_1
+  - first:
+      213: 3000000000011702
+    second: RogueSilence_impact_2
+  - first:
+      213: 3000000000011703
+    second: RogueSilence_impact_3
+  - first:
+      213: 3000000000011704
+    second: RogueSilence_impact_4
+  - first:
+      213: 3000000000011705
+    second: RogueSilence_impact_5
+  - first:
+      213: 3000000000011706
+    second: RogueSilence_impact_6
+  - first:
+      213: 3000000000011707
+    second: RogueSilence_impact_7
+  - first:
+      213: 3000000000011800
+    second: RogueBlindingDust_flight_0
+  - first:
+      213: 3000000000011801
+    second: RogueBlindingDust_flight_1
+  - first:
+      213: 3000000000011802
+    second: RogueBlindingDust_flight_2
+  - first:
+      213: 3000000000011803
+    second: RogueBlindingDust_flight_3
+  - first:
+      213: 3000000000011804
+    second: RogueBlindingDust_flight_4
+  - first:
+      213: 3000000000011805
+    second: RogueBlindingDust_flight_5
+  - first:
+      213: 3000000000011806
+    second: RogueBlindingDust_flight_6
+  - first:
+      213: 3000000000011807
+    second: RogueBlindingDust_flight_7
+  - first:
+      213: 3000000000011808
+    second: RogueBlindingDust_flight_8
+  - first:
+      213: 3000000000011809
+    second: RogueBlindingDust_flight_9
+  - first:
+      213: 3000000000011810
+    second: RogueBlindingDust_flight_10
+  - first:
+      213: 3000000000011811
+    second: RogueBlindingDust_flight_11
+  - first:
+      213: 3000000000011900
+    second: RogueBlindingDust_impact_0
+  - first:
+      213: 3000000000011901
+    second: RogueBlindingDust_impact_1
+  - first:
+      213: 3000000000011902
+    second: RogueBlindingDust_impact_2
+  - first:
+      213: 3000000000011903
+    second: RogueBlindingDust_impact_3
+  - first:
+      213: 3000000000011904
+    second: RogueBlindingDust_impact_4
+  - first:
+      213: 3000000000011905
+    second: RogueBlindingDust_impact_5
+  - first:
+      213: 3000000000011906
+    second: RogueBlindingDust_impact_6
+  - first:
+      213: 3000000000011907
+    second: RogueBlindingDust_impact_7
+  - first:
+      213: 3000000000012000
+    second: RoguePoisonCoating_self_0
+  - first:
+      213: 3000000000012001
+    second: RoguePoisonCoating_self_1
+  - first:
+      213: 3000000000012002
+    second: RoguePoisonCoating_self_2
+  - first:
+      213: 3000000000012003
+    second: RoguePoisonCoating_self_3
+  - first:
+      213: 3000000000012004
+    second: RoguePoisonCoating_self_4
+  - first:
+      213: 3000000000012005
+    second: RoguePoisonCoating_self_5
+  - first:
+      213: 3000000000012006
+    second: RoguePoisonCoating_self_6
+  - first:
+      213: 3000000000012007
+    second: RoguePoisonCoating_self_7
+  - first:
+      213: 3000000000012008
+    second: RoguePoisonCoating_self_8
+  - first:
+      213: 3000000000012009
+    second: RoguePoisonCoating_self_9
+  - first:
+      213: 3000000000012010
+    second: RoguePoisonCoating_self_10
+  - first:
+      213: 3000000000012011
+    second: RoguePoisonCoating_self_11
+  - first:
+      213: 3000000000012100
+    second: RogueEmergencyEvasion_self_0
+  - first:
+      213: 3000000000012101
+    second: RogueEmergencyEvasion_self_1
+  - first:
+      213: 3000000000012102
+    second: RogueEmergencyEvasion_self_2
+  - first:
+      213: 3000000000012103
+    second: RogueEmergencyEvasion_self_3
+  - first:
+      213: 3000000000012104
+    second: RogueEmergencyEvasion_self_4
+  - first:
+      213: 3000000000012105
+    second: RogueEmergencyEvasion_self_5
+  - first:
+      213: 3000000000012106
+    second: RogueEmergencyEvasion_self_6
+  - first:
+      213: 3000000000012107
+    second: RogueEmergencyEvasion_self_7
+  - first:
+      213: 3000000000012108
+    second: RogueEmergencyEvasion_self_8
+  - first:
+      213: 3000000000012109
+    second: RogueEmergencyEvasion_self_9
+  - first:
+      213: 3000000000012110
+    second: RogueEmergencyEvasion_self_10
+  - first:
+      213: 3000000000012111
+    second: RogueEmergencyEvasion_self_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ab6ce467ab4a839755e774205d29cf
+      internalID: 3000000000010000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945695c050bb40188ef6dadc899a2242
+      internalID: 3000000000010001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f332fd1eeea141a9994cb476dcab5705
+      internalID: 3000000000010002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c5550c6d204977b37200ad5760e770
+      internalID: 3000000000010003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd16ee9b996b4002a7f8bf7d81c7300a
+      internalID: 3000000000010004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2044c47b4e6a4fd1bb4e8074ae9db968
+      internalID: 3000000000010005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d7eb5732ad49f0b41c07ace6e7f1d0
+      internalID: 3000000000010006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37af30ccfdef4229b942ddfe9aa14f15
+      internalID: 3000000000010007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408d59c3d45b4197ab6487eed82ec555
+      internalID: 3000000000010008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba18d05f6df44ad809c8b481d816a92
+      internalID: 3000000000010009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdbd3b9594e41068dfcb3d61ee8ff44
+      internalID: 3000000000010010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee603b0bb9be43ec92658135e798f789
+      internalID: 3000000000010011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadc7f21f34443f18db12bc164519927
+      internalID: 3000000000010100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c232fda3943f4a5b922403065041bec3
+      internalID: 3000000000010101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa0317faa1d446da6d036a98025dc70
+      internalID: 3000000000010102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a317229ccb384d039211132a920805d0
+      internalID: 3000000000010103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d896cf256e244a28855a78b37b352686
+      internalID: 3000000000010104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054446b0029942b2b453d9ded5ea41a0
+      internalID: 3000000000010105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d076cf6a7247a089a16acc85d2569a
+      internalID: 3000000000010106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueQuickCut_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b5abdc8c3244bc9301f02620b4a4b4
+      internalID: 3000000000010107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac728b9110843989d25d5db9512987e
+      internalID: 3000000000010200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c62ce35217c4cf5ad493dcf9ef7ee54
+      internalID: 3000000000010201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32c01249165420ba1246780dcb3141a
+      internalID: 3000000000010202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b498451ee02e47e0aca1030cbf57bfa5
+      internalID: 3000000000010203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5c44bcd6884c32a974c5a8a31b8d00
+      internalID: 3000000000010204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68be968b7804a18891f250501a0fee5
+      internalID: 3000000000010205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a59815bcc594c0f91ecb6c3e1e93441
+      internalID: 3000000000010206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e445b6d46b4940b6773e521d817f51
+      internalID: 3000000000010207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffcad1023fb4b1eb9d139ad16c487f8
+      internalID: 3000000000010208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f93158442164cfd97b758d710ad01fb
+      internalID: 3000000000010209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35af836fc2704c3ca6a2e008b8263911
+      internalID: 3000000000010210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943a06859fea40d69e808c693005d4e6
+      internalID: 3000000000010211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d815c71ce041349603854e507fe74f
+      internalID: 3000000000010300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1ecf6a77da4a87b5603ed9aaf122eb
+      internalID: 3000000000010301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d7e91592cb4819bd5b1ab061ee3d17
+      internalID: 3000000000010302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886bfa52480f468298a8bc0081936fbc
+      internalID: 3000000000010303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba2cb1bfb464082b877fd28e0875bcc
+      internalID: 3000000000010304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378f0ad23d3746a29868b97533c9db0e
+      internalID: 3000000000010305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e602b780e02643228b23e52705087569
+      internalID: 3000000000010306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonBlade_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e381c89e204995bb4f33cc9f83e773
+      internalID: 3000000000010307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfb7446293c44a2ad15c1c7d6ae2712
+      internalID: 3000000000010400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e921495787634218b8842a2cecfd38de
+      internalID: 3000000000010401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181abe7d2ba64b7fab4c230aafbbe213
+      internalID: 3000000000010402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db5b832950a4f6b928fe79eec8637c4
+      internalID: 3000000000010403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f347a294ace943349ed3ca921bb860a5
+      internalID: 3000000000010404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39bd7124fe34b70b9c7f4c1c3443eb8
+      internalID: 3000000000010405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a3b5cd912649e6853df1b730ef9c03
+      internalID: 3000000000010406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72b6899b86b4a19b34282148f0b4cf0
+      internalID: 3000000000010407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe8b45adc9648a29bdcac9257008a4d
+      internalID: 3000000000010408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba546e58aa04b0398fb72bd31a3dcab
+      internalID: 3000000000010409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aed5ed0a2149a6bf80ef51b04a852d
+      internalID: 3000000000010410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287b1251c2da4b65ab9c1d164d40821d
+      internalID: 3000000000010411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7858727356ce46338b9279117662cc8e
+      internalID: 3000000000010500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282dcfd7f5064f118d26fbdf6d6f0e13
+      internalID: 3000000000010501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88634f11bd254192afb2bda566a892e2
+      internalID: 3000000000010502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a4aa73dbeb4ef784ec4c3be0c0d8d8
+      internalID: 3000000000010503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f77a2ef1f9426490f57d8a49de9dd9
+      internalID: 3000000000010504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b6166ec66e4476936c534a8964dbce
+      internalID: 3000000000010505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4e753224a24681b056cdf5591ed933
+      internalID: 3000000000010506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueTwinFang_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f83303ed024a8dbc3406db29f6b7a3
+      internalID: 3000000000010507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93a1d62fe70457aa48a45ae1f94ca12
+      internalID: 3000000000010600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71ffc77c2ad4051bb18dd4d03cd2243
+      internalID: 3000000000010601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a90d4307fa4a2d95abba9ade01ac73
+      internalID: 3000000000010602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67683decfdcc4d16b92d5d914c8afd9e
+      internalID: 3000000000010603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2af9e0726af4ba79ac9a5719362c48f
+      internalID: 3000000000010604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c57562abfe44f87b0541ed95caa6625
+      internalID: 3000000000010605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057dfe3c9257445ba97c1a2f3d8b30b5
+      internalID: 3000000000010606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d448c46034e04bbaa8fcbef9f492e25e
+      internalID: 3000000000010607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397313f1a9a543d6b03c380587b291cc
+      internalID: 3000000000010608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae27add280d34f52a9e0ebf164e28634
+      internalID: 3000000000010609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c98edbd802e4f2ba23561a31269ec65
+      internalID: 3000000000010610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200e9817bba0448998f80bf13d87e410
+      internalID: 3000000000010611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e96d8e39514f6d9014fa4a58371fa9
+      internalID: 3000000000010700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4f730af8d7404e82a1d96922823a7f
+      internalID: 3000000000010701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d451e33f3e9495591f31a78ba56cce7
+      internalID: 3000000000010702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620a8d7388b94e45b391412591f0882c
+      internalID: 3000000000010703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae62c1ae8fb48dda1aa5e9ff1da8ff5
+      internalID: 3000000000010704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ea579404de41d0a8ef1b478d802515
+      internalID: 3000000000010705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c4b171a5f84b76a9e6c2d1aadd7f37
+      internalID: 3000000000010706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDeepCut_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c8299b81534f028170b8cd41d247d1
+      internalID: 3000000000010707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91cba13e77a417f9163ac740add6386
+      internalID: 3000000000010800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0060ec74c7414a038ebd9b33ca5d4d57
+      internalID: 3000000000010801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97365a0665b438aa1b6907c22e27283
+      internalID: 3000000000010802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4fdb75e22e48b185ef57a6ce09e06d
+      internalID: 3000000000010803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4b12150dbc422084f7d7fd40e56683
+      internalID: 3000000000010804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4699c1ccad60494688a3cc36ad914297
+      internalID: 3000000000010805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3345689affd342f69fa5663e6cab5281
+      internalID: 3000000000010806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3172b7df7b4a434991b9604b68d4999d
+      internalID: 3000000000010807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da69132e956c4c6e8c44c366b605b69b
+      internalID: 3000000000010808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d6124ecb4042abbd3e9e866445bec4
+      internalID: 3000000000010809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e8749d638a4438a1e1291d3fbb63e3
+      internalID: 3000000000010810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428249901dbd4afca28858382fc2067c
+      internalID: 3000000000010811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a684c4e3aa417c9051cd1d1c41b86f
+      internalID: 3000000000010900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4383500b1ea94c4d8f9bd705be4fc482
+      internalID: 3000000000010901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4198ea2028f44c238848876eac2bca0a
+      internalID: 3000000000010902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7ac626c17f4e2aa76f99e4ecbd80cb
+      internalID: 3000000000010903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38dd175f3e94f7890fd3d2761a69b93
+      internalID: 3000000000010904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92f3c8e2d7a43879bd3ca1aeaa3a9c6
+      internalID: 3000000000010905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc4a6225e1349f1a473699615ff3276
+      internalID: 3000000000010906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueDisruptingStrike_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99692b8e70724db7889b8d74fdf310b1
+      internalID: 3000000000010907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af3286251974f9ca017499d749d9078
+      internalID: 3000000000011000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d4d4410a5c40f489b76dfa7b15d21b
+      internalID: 3000000000011001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c43ef6c5ace45caac55a1c8c950b46f
+      internalID: 3000000000011002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d6f468b96d4052acd81238bbb67a58
+      internalID: 3000000000011003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb0a82b585d424a9cee29b035b0027e
+      internalID: 3000000000011004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e41b62b1644e9b8b0fd1875f95f400
+      internalID: 3000000000011005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accc0a564b064e83b6ed72fdec47ebe7
+      internalID: 3000000000011006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccd007f071542ae9a44e48079d75600
+      internalID: 3000000000011007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fbe30c7e2a405aa685d73aeeaefda3
+      internalID: 3000000000011008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed12f1c3afa7462c944d0e7fc1815c98
+      internalID: 3000000000011009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3ac89600ce4b4fafb51d659f193348
+      internalID: 3000000000011010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb1c5403bf84f7d84ecd241246e4716
+      internalID: 3000000000011011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeae759fc2a24caf9ae22b65975428a2
+      internalID: 3000000000011100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1f6c2934794195af946b26bdb5174b
+      internalID: 3000000000011101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acced5b38814eee92a2dcf642cde52b
+      internalID: 3000000000011102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4810a5851e149d9af11e16d8f37783c
+      internalID: 3000000000011103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a853acfb7aa3424caa1abbc1f59e3b77
+      internalID: 3000000000011104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2326b183f74a17b1510fc12f5650eb
+      internalID: 3000000000011105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57adc4fc5cc44fa78f61de73de9576d8
+      internalID: 3000000000011106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueAmbush_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040e339d7f2d467eb66915a754775c82
+      internalID: 3000000000011107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db11ead04eb4b87ba2cedcf6a537f27
+      internalID: 3000000000011200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc9951117fa4fb7a7dc453d87683d84
+      internalID: 3000000000011201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f22e0d270fb491b89f846b2610afa71
+      internalID: 3000000000011202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f558acda0e44ccb308bbe89acda68f
+      internalID: 3000000000011203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d62c9f7dc644a9bf00d8a4e515ac66
+      internalID: 3000000000011204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc29b99d961843fc8e8f92bd72065441
+      internalID: 3000000000011205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bc82774cf5460daa7cf353b6faa5bc
+      internalID: 3000000000011206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b42fa1048d34542b911f92a423d786d
+      internalID: 3000000000011207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad2167ce6934a63b087c8abbef2db5f
+      internalID: 3000000000011208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb420460309431d94d0450c6bb6fc49
+      internalID: 3000000000011209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4503aba2cd24cc6928f622461fb6d93
+      internalID: 3000000000011210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0901e356c44495690d47894c57e4c10
+      internalID: 3000000000011211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51430fa601a482f821dc8e70c758940
+      internalID: 3000000000011300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8a5a9360fd4d969fcf9f88d25c11fc
+      internalID: 3000000000011301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d6d299fdae4f7a9d878de86e4d3ab1
+      internalID: 3000000000011302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fe0ca530564fae95021f4a133502c1
+      internalID: 3000000000011303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d793afebb3774a5795ff22d1ebf8f8f0
+      internalID: 3000000000011304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa60cf4cc1043d498cb0b68ae05b182
+      internalID: 3000000000011305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72d70768ab3488cabedebe5ec6887ab
+      internalID: 3000000000011306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueRetreatingSlash_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa0bcfc8351493bb4bf9b718ee38505
+      internalID: 3000000000011307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4246902946364971902a10a07db9900b
+      internalID: 3000000000011400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb4210bd4c244af88b2ec0454a3ac98
+      internalID: 3000000000011401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f57bde04eb4a38837ae169cd0174c3
+      internalID: 3000000000011402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea573995bd34397af675866644a55fd
+      internalID: 3000000000011403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bb0f63044c4877b54672e8ceb852b8
+      internalID: 3000000000011404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bff0e52f5743ca95e4b944fcab8f25
+      internalID: 3000000000011405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccceba6aab6845559e333c0b874c1a08
+      internalID: 3000000000011406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011bad49ef1a4b918aa95ddd23a43249
+      internalID: 3000000000011407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fb97ae76d842cab0b8b7e446acce11
+      internalID: 3000000000011408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd017c6f3d94adcb3caec02e306c111
+      internalID: 3000000000011409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e50c58733d46d8ab19a120f43117ab
+      internalID: 3000000000011410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eaeaed6f57a478b8ed7c6fc28efea67
+      internalID: 3000000000011411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed591d40fd54605ae67b1155001837f
+      internalID: 3000000000011500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971abc16bd304e17a105867bfd8abedb
+      internalID: 3000000000011501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5006de380259435992968ad1d8ec9de3
+      internalID: 3000000000011502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b09114a0abe4934a9b2804c8e827448
+      internalID: 3000000000011503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21628bd642684f9b87c2dd46ee21154d
+      internalID: 3000000000011504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b021a01fab84a5184328e3d972993de
+      internalID: 3000000000011505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7234bf5abba4aecb1fc752a8e064c18
+      internalID: 3000000000011506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueVenomStrike_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa62275d6c54930a405b5e254c86eaf
+      internalID: 3000000000011507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286fb4d9d7e34e8f8e70c774a688a3a0
+      internalID: 3000000000011600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef35c6673ef4399bfdb21b98203ff42
+      internalID: 3000000000011601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af3433587674660badbf6fbb08cd55a
+      internalID: 3000000000011602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efe6792e940499fb3ae7b49a0ab3a33
+      internalID: 3000000000011603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5d380995ab4c00b845ce4782624b40
+      internalID: 3000000000011604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bb11bf4b944b4cbccc96b85d708933
+      internalID: 3000000000011605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3477b8031b54916b887f3d40edb27fc
+      internalID: 3000000000011606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a35502855f4a61991e5d0b46142982
+      internalID: 3000000000011607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4ae924b747455aa178c5e5bccf76d7
+      internalID: 3000000000011608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7696c04c1d25455897ec620d4ac9262f
+      internalID: 3000000000011609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf468ff85c24827a367e9b7b1ca9bae
+      internalID: 3000000000011610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_swing_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95606c6b1f7c40f99b24ea5e23770b60
+      internalID: 3000000000011611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75b523159f54fa2ba4068617eb618b0
+      internalID: 3000000000011700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4719587489124896801a046f49de2ddb
+      internalID: 3000000000011701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a82694033f4edd928b5e511d11cc43
+      internalID: 3000000000011702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3331d413cef44ac8fdeef7e236efd07
+      internalID: 3000000000011703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28788d0e79c54597b8158c83bb69eae3
+      internalID: 3000000000011704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64103a6683ec4f1ab6316a895afb664b
+      internalID: 3000000000011705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b44a74e13644c1ac64f336e74ff027
+      internalID: 3000000000011706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueSilence_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16795e50a7d40feb6561a5b504549ad
+      internalID: 3000000000011707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50eb217c0fb24e1faa37e967de394b18
+      internalID: 3000000000011800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16b72b75b8e494690a0e87726dab785
+      internalID: 3000000000011801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b077657459496f89357d229c083a66
+      internalID: 3000000000011802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871aeb8426f44ca9844925e17e667475
+      internalID: 3000000000011803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754dadf0de70486287eb739da769aaa8
+      internalID: 3000000000011804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7913c97b8801498c8d1d96da4ac140b5
+      internalID: 3000000000011805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189d1ffdbf164e0d9360ce5dcfe2aad7
+      internalID: 3000000000011806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910b2df604574ecea72aea758fb671a8
+      internalID: 3000000000011807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4754c8a5626343c9bd4c76a3e5fda54e
+      internalID: 3000000000011808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6db2ff3f2a041d8bd4d9306e80ce2d9
+      internalID: 3000000000011809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c7197fce984be4b0649dbe88dc0e44
+      internalID: 3000000000011810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6056f43de4124d4c95eb105b9ccd7264
+      internalID: 3000000000011811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d88b39f5bb40ea8ff390184aa50fe9
+      internalID: 3000000000011900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9ea852f753442bb46f89455b8eb31e
+      internalID: 3000000000011901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0c1b846b524fde8dc1f2ce4942cf79
+      internalID: 3000000000011902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8a79f30d624d18bebafc5dfef74a01
+      internalID: 3000000000011903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215d10616d4f499abb375fae4ae98e0c
+      internalID: 3000000000011904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593c64dfc6f34076bcc1269362941a36
+      internalID: 3000000000011905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5878601e03354b9bab2ec2ff6873ae77
+      internalID: 3000000000011906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBlindingDust_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf5303a71e2478783b789ed2446087e
+      internalID: 3000000000011907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa48756626204331ab7369d6c3c4c7fc
+      internalID: 3000000000012000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f2ac658ab74ad1928b22823af1aad5
+      internalID: 3000000000012001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f50e53f5c244b5a7bb3120127154a5
+      internalID: 3000000000012002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6c70d7548a47b8baf1090af1ce57cf
+      internalID: 3000000000012003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425501748cea42908a37b9391ca7254a
+      internalID: 3000000000012004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af203b8fb654798b2187ec9aaa30a96
+      internalID: 3000000000012005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9356af6760946999e9979c949dd674d
+      internalID: 3000000000012006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6605fda8b0b144cfa6b2ed31411cb429
+      internalID: 3000000000012007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f88c6592f8b4b4fa7b2a1e3f7342040
+      internalID: 3000000000012008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3055b9a4a0f547918207ad75742207fb
+      internalID: 3000000000012009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a324d0f6ff874b619c151e91cf574195
+      internalID: 3000000000012010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoguePoisonCoating_self_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bec9faf0ab440cb3d6c1b26d400c52
+      internalID: 3000000000012011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f0f90731fe43379af2630d49745b79
+      internalID: 3000000000012100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5038b4833c04c069f246bed954de764
+      internalID: 3000000000012101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11047712b904fb4a324c13e4b014b7b
+      internalID: 3000000000012102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b1a828469343159e456d1fc668d9d9
+      internalID: 3000000000012103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4c5edf4dbe450c907c056bbba8aae7
+      internalID: 3000000000012104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da9acdec0bb412ab8a484172bea6724
+      internalID: 3000000000012105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dd6758142d49c9a8d4e92068a267e6
+      internalID: 3000000000012106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eee2d421f9d472ca84cbf902c297aba
+      internalID: 3000000000012107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1425cf683be42f0bde92b1c266eb718
+      internalID: 3000000000012108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c83fca418c47d49aad7988b8fd5c79
+      internalID: 3000000000012109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4433cc5cf1d8497d9b67bc4e3461315b
+      internalID: 3000000000012110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueEmergencyEvasion_self_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1616c17f6164f54a03c2c44f973b625
+      internalID: 3000000000012111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f4b2e19d7f1a080461ee9b7189f1677e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      RogueQuickCut_swing_0: 3000000000010000
+      RogueQuickCut_swing_1: 3000000000010001
+      RogueQuickCut_swing_2: 3000000000010002
+      RogueQuickCut_swing_3: 3000000000010003
+      RogueQuickCut_swing_4: 3000000000010004
+      RogueQuickCut_swing_5: 3000000000010005
+      RogueQuickCut_swing_6: 3000000000010006
+      RogueQuickCut_swing_7: 3000000000010007
+      RogueQuickCut_swing_8: 3000000000010008
+      RogueQuickCut_swing_9: 3000000000010009
+      RogueQuickCut_swing_10: 3000000000010010
+      RogueQuickCut_swing_11: 3000000000010011
+      RogueQuickCut_impact_0: 3000000000010100
+      RogueQuickCut_impact_1: 3000000000010101
+      RogueQuickCut_impact_2: 3000000000010102
+      RogueQuickCut_impact_3: 3000000000010103
+      RogueQuickCut_impact_4: 3000000000010104
+      RogueQuickCut_impact_5: 3000000000010105
+      RogueQuickCut_impact_6: 3000000000010106
+      RogueQuickCut_impact_7: 3000000000010107
+      RoguePoisonBlade_swing_0: 3000000000010200
+      RoguePoisonBlade_swing_1: 3000000000010201
+      RoguePoisonBlade_swing_2: 3000000000010202
+      RoguePoisonBlade_swing_3: 3000000000010203
+      RoguePoisonBlade_swing_4: 3000000000010204
+      RoguePoisonBlade_swing_5: 3000000000010205
+      RoguePoisonBlade_swing_6: 3000000000010206
+      RoguePoisonBlade_swing_7: 3000000000010207
+      RoguePoisonBlade_swing_8: 3000000000010208
+      RoguePoisonBlade_swing_9: 3000000000010209
+      RoguePoisonBlade_swing_10: 3000000000010210
+      RoguePoisonBlade_swing_11: 3000000000010211
+      RoguePoisonBlade_impact_0: 3000000000010300
+      RoguePoisonBlade_impact_1: 3000000000010301
+      RoguePoisonBlade_impact_2: 3000000000010302
+      RoguePoisonBlade_impact_3: 3000000000010303
+      RoguePoisonBlade_impact_4: 3000000000010304
+      RoguePoisonBlade_impact_5: 3000000000010305
+      RoguePoisonBlade_impact_6: 3000000000010306
+      RoguePoisonBlade_impact_7: 3000000000010307
+      RogueTwinFang_swing_0: 3000000000010400
+      RogueTwinFang_swing_1: 3000000000010401
+      RogueTwinFang_swing_2: 3000000000010402
+      RogueTwinFang_swing_3: 3000000000010403
+      RogueTwinFang_swing_4: 3000000000010404
+      RogueTwinFang_swing_5: 3000000000010405
+      RogueTwinFang_swing_6: 3000000000010406
+      RogueTwinFang_swing_7: 3000000000010407
+      RogueTwinFang_swing_8: 3000000000010408
+      RogueTwinFang_swing_9: 3000000000010409
+      RogueTwinFang_swing_10: 3000000000010410
+      RogueTwinFang_swing_11: 3000000000010411
+      RogueTwinFang_impact_0: 3000000000010500
+      RogueTwinFang_impact_1: 3000000000010501
+      RogueTwinFang_impact_2: 3000000000010502
+      RogueTwinFang_impact_3: 3000000000010503
+      RogueTwinFang_impact_4: 3000000000010504
+      RogueTwinFang_impact_5: 3000000000010505
+      RogueTwinFang_impact_6: 3000000000010506
+      RogueTwinFang_impact_7: 3000000000010507
+      RogueDeepCut_swing_0: 3000000000010600
+      RogueDeepCut_swing_1: 3000000000010601
+      RogueDeepCut_swing_2: 3000000000010602
+      RogueDeepCut_swing_3: 3000000000010603
+      RogueDeepCut_swing_4: 3000000000010604
+      RogueDeepCut_swing_5: 3000000000010605
+      RogueDeepCut_swing_6: 3000000000010606
+      RogueDeepCut_swing_7: 3000000000010607
+      RogueDeepCut_swing_8: 3000000000010608
+      RogueDeepCut_swing_9: 3000000000010609
+      RogueDeepCut_swing_10: 3000000000010610
+      RogueDeepCut_swing_11: 3000000000010611
+      RogueDeepCut_impact_0: 3000000000010700
+      RogueDeepCut_impact_1: 3000000000010701
+      RogueDeepCut_impact_2: 3000000000010702
+      RogueDeepCut_impact_3: 3000000000010703
+      RogueDeepCut_impact_4: 3000000000010704
+      RogueDeepCut_impact_5: 3000000000010705
+      RogueDeepCut_impact_6: 3000000000010706
+      RogueDeepCut_impact_7: 3000000000010707
+      RogueDisruptingStrike_swing_0: 3000000000010800
+      RogueDisruptingStrike_swing_1: 3000000000010801
+      RogueDisruptingStrike_swing_2: 3000000000010802
+      RogueDisruptingStrike_swing_3: 3000000000010803
+      RogueDisruptingStrike_swing_4: 3000000000010804
+      RogueDisruptingStrike_swing_5: 3000000000010805
+      RogueDisruptingStrike_swing_6: 3000000000010806
+      RogueDisruptingStrike_swing_7: 3000000000010807
+      RogueDisruptingStrike_swing_8: 3000000000010808
+      RogueDisruptingStrike_swing_9: 3000000000010809
+      RogueDisruptingStrike_swing_10: 3000000000010810
+      RogueDisruptingStrike_swing_11: 3000000000010811
+      RogueDisruptingStrike_impact_0: 3000000000010900
+      RogueDisruptingStrike_impact_1: 3000000000010901
+      RogueDisruptingStrike_impact_2: 3000000000010902
+      RogueDisruptingStrike_impact_3: 3000000000010903
+      RogueDisruptingStrike_impact_4: 3000000000010904
+      RogueDisruptingStrike_impact_5: 3000000000010905
+      RogueDisruptingStrike_impact_6: 3000000000010906
+      RogueDisruptingStrike_impact_7: 3000000000010907
+      RogueAmbush_swing_0: 3000000000011000
+      RogueAmbush_swing_1: 3000000000011001
+      RogueAmbush_swing_2: 3000000000011002
+      RogueAmbush_swing_3: 3000000000011003
+      RogueAmbush_swing_4: 3000000000011004
+      RogueAmbush_swing_5: 3000000000011005
+      RogueAmbush_swing_6: 3000000000011006
+      RogueAmbush_swing_7: 3000000000011007
+      RogueAmbush_swing_8: 3000000000011008
+      RogueAmbush_swing_9: 3000000000011009
+      RogueAmbush_swing_10: 3000000000011010
+      RogueAmbush_swing_11: 3000000000011011
+      RogueAmbush_impact_0: 3000000000011100
+      RogueAmbush_impact_1: 3000000000011101
+      RogueAmbush_impact_2: 3000000000011102
+      RogueAmbush_impact_3: 3000000000011103
+      RogueAmbush_impact_4: 3000000000011104
+      RogueAmbush_impact_5: 3000000000011105
+      RogueAmbush_impact_6: 3000000000011106
+      RogueAmbush_impact_7: 3000000000011107
+      RogueRetreatingSlash_swing_0: 3000000000011200
+      RogueRetreatingSlash_swing_1: 3000000000011201
+      RogueRetreatingSlash_swing_2: 3000000000011202
+      RogueRetreatingSlash_swing_3: 3000000000011203
+      RogueRetreatingSlash_swing_4: 3000000000011204
+      RogueRetreatingSlash_swing_5: 3000000000011205
+      RogueRetreatingSlash_swing_6: 3000000000011206
+      RogueRetreatingSlash_swing_7: 3000000000011207
+      RogueRetreatingSlash_swing_8: 3000000000011208
+      RogueRetreatingSlash_swing_9: 3000000000011209
+      RogueRetreatingSlash_swing_10: 3000000000011210
+      RogueRetreatingSlash_swing_11: 3000000000011211
+      RogueRetreatingSlash_impact_0: 3000000000011300
+      RogueRetreatingSlash_impact_1: 3000000000011301
+      RogueRetreatingSlash_impact_2: 3000000000011302
+      RogueRetreatingSlash_impact_3: 3000000000011303
+      RogueRetreatingSlash_impact_4: 3000000000011304
+      RogueRetreatingSlash_impact_5: 3000000000011305
+      RogueRetreatingSlash_impact_6: 3000000000011306
+      RogueRetreatingSlash_impact_7: 3000000000011307
+      RogueVenomStrike_swing_0: 3000000000011400
+      RogueVenomStrike_swing_1: 3000000000011401
+      RogueVenomStrike_swing_2: 3000000000011402
+      RogueVenomStrike_swing_3: 3000000000011403
+      RogueVenomStrike_swing_4: 3000000000011404
+      RogueVenomStrike_swing_5: 3000000000011405
+      RogueVenomStrike_swing_6: 3000000000011406
+      RogueVenomStrike_swing_7: 3000000000011407
+      RogueVenomStrike_swing_8: 3000000000011408
+      RogueVenomStrike_swing_9: 3000000000011409
+      RogueVenomStrike_swing_10: 3000000000011410
+      RogueVenomStrike_swing_11: 3000000000011411
+      RogueVenomStrike_impact_0: 3000000000011500
+      RogueVenomStrike_impact_1: 3000000000011501
+      RogueVenomStrike_impact_2: 3000000000011502
+      RogueVenomStrike_impact_3: 3000000000011503
+      RogueVenomStrike_impact_4: 3000000000011504
+      RogueVenomStrike_impact_5: 3000000000011505
+      RogueVenomStrike_impact_6: 3000000000011506
+      RogueVenomStrike_impact_7: 3000000000011507
+      RogueSilence_swing_0: 3000000000011600
+      RogueSilence_swing_1: 3000000000011601
+      RogueSilence_swing_2: 3000000000011602
+      RogueSilence_swing_3: 3000000000011603
+      RogueSilence_swing_4: 3000000000011604
+      RogueSilence_swing_5: 3000000000011605
+      RogueSilence_swing_6: 3000000000011606
+      RogueSilence_swing_7: 3000000000011607
+      RogueSilence_swing_8: 3000000000011608
+      RogueSilence_swing_9: 3000000000011609
+      RogueSilence_swing_10: 3000000000011610
+      RogueSilence_swing_11: 3000000000011611
+      RogueSilence_impact_0: 3000000000011700
+      RogueSilence_impact_1: 3000000000011701
+      RogueSilence_impact_2: 3000000000011702
+      RogueSilence_impact_3: 3000000000011703
+      RogueSilence_impact_4: 3000000000011704
+      RogueSilence_impact_5: 3000000000011705
+      RogueSilence_impact_6: 3000000000011706
+      RogueSilence_impact_7: 3000000000011707
+      RogueBlindingDust_flight_0: 3000000000011800
+      RogueBlindingDust_flight_1: 3000000000011801
+      RogueBlindingDust_flight_2: 3000000000011802
+      RogueBlindingDust_flight_3: 3000000000011803
+      RogueBlindingDust_flight_4: 3000000000011804
+      RogueBlindingDust_flight_5: 3000000000011805
+      RogueBlindingDust_flight_6: 3000000000011806
+      RogueBlindingDust_flight_7: 3000000000011807
+      RogueBlindingDust_flight_8: 3000000000011808
+      RogueBlindingDust_flight_9: 3000000000011809
+      RogueBlindingDust_flight_10: 3000000000011810
+      RogueBlindingDust_flight_11: 3000000000011811
+      RogueBlindingDust_impact_0: 3000000000011900
+      RogueBlindingDust_impact_1: 3000000000011901
+      RogueBlindingDust_impact_2: 3000000000011902
+      RogueBlindingDust_impact_3: 3000000000011903
+      RogueBlindingDust_impact_4: 3000000000011904
+      RogueBlindingDust_impact_5: 3000000000011905
+      RogueBlindingDust_impact_6: 3000000000011906
+      RogueBlindingDust_impact_7: 3000000000011907
+      RoguePoisonCoating_self_0: 3000000000012000
+      RoguePoisonCoating_self_1: 3000000000012001
+      RoguePoisonCoating_self_2: 3000000000012002
+      RoguePoisonCoating_self_3: 3000000000012003
+      RoguePoisonCoating_self_4: 3000000000012004
+      RoguePoisonCoating_self_5: 3000000000012005
+      RoguePoisonCoating_self_6: 3000000000012006
+      RoguePoisonCoating_self_7: 3000000000012007
+      RoguePoisonCoating_self_8: 3000000000012008
+      RoguePoisonCoating_self_9: 3000000000012009
+      RoguePoisonCoating_self_10: 3000000000012010
+      RoguePoisonCoating_self_11: 3000000000012011
+      RogueEmergencyEvasion_self_0: 3000000000012100
+      RogueEmergencyEvasion_self_1: 3000000000012101
+      RogueEmergencyEvasion_self_2: 3000000000012102
+      RogueEmergencyEvasion_self_3: 3000000000012103
+      RogueEmergencyEvasion_self_4: 3000000000012104
+      RogueEmergencyEvasion_self_5: 3000000000012105
+      RogueEmergencyEvasion_self_6: 3000000000012106
+      RogueEmergencyEvasion_self_7: 3000000000012107
+      RogueEmergencyEvasion_self_8: 3000000000012108
+      RogueEmergencyEvasion_self_9: 3000000000012109
+      RogueEmergencyEvasion_self_10: 3000000000012110
+      RogueEmergencyEvasion_self_11: 3000000000012111
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

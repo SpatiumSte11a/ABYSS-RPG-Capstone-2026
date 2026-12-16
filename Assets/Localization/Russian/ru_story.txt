@@ -1,0 +1,498 @@
+# ABYSS reviewed narrative localization
+Slime Cleanup	Зачистка леса
+Defeat 5 slimes in the Slime Forest beyond the north gate.	Победи 5 слаймов в Лесу слаймов за северными воротами.
+Defeat slimes	Победи слаймов
+Slimes from the northern forest have been creeping into our fields. We used to see a few, but their numbers have grown lately. Could you clear out five? I'll have your reward ready.	Слаймы из северного леса забираются на наши поля. Раньше их было немного, но в последнее время стало гораздо больше. Не мог бы ты уничтожить пятерых? Награда будет ждать тебя.
+The Slime Forest lies beyond the north gate. Be careful out there.	Лес слаймов находится за северными воротами. Будь осторожен.
+You've given the farmers some breathing room. Here is what I promised.	Наши земледельцы теперь смогут немного передохнуть. Вот обещанная награда.
+More animals have been coming down from the forest, too. Something must be happening up there. I'll see what I can find out.	Из леса к нам стало спускаться и больше зверей. Видно, там что-то происходит. Постараюсь выяснить, в чём дело.
+Goblin Boss Hunt	Охота на гоблина-шамана
+Defeat the goblin boss in the first dungeon floor and report to Village Chief DEV Hyeongwoo.	Победи гоблина-шамана на первом этаже и вернись к старосте Хёну.
+Defeat the goblin boss	Победи гоблина-шамана
+While you rested, the guards brought news. Goblins are gathering at the dungeon entrance. A shaman is calling the scattered bands together.	Пока ты отдыхал, стражники принесли вести. У входа в подземелье собираются гоблины. Какой-то шаман созывает разрозненные отряды.
+They've begun stealing food. Defeat the shaman on the first floor before the warband grows any larger.	Они уже начали воровать припасы. Одолей шамана на первом этаже, пока его войско не стало ещё многочисленнее.
+Find the goblin shaman on the first dungeon floor, then return to me.	Найди шамана гоблинов на первом этаже подземелья, а затем возвращайся ко мне.
+You've scattered the warband. Well done. They were blocking the stairs below, you say?	Ты рассеял их войско. Хорошая работа. Говоришь, они перекрывали лестницу, ведущую вниз?
+Skeletons were coming up the stairs as well? Then the goblins may have been driven out of the lower floor.	И по лестнице поднимались скелеты? Тогда, возможно, гоблинов попросту вытеснили с нижнего этажа.
+Skeleton Boss Hunt	Некромант в глубинах
+Defeat the necromancer leading the skeletons on the second dungeon floor and report to Village Chief DEV Hyeongwoo.	Победи некроманта на втором этаже и вернись к старосте Хёну.
+Defeat the skeleton boss	Победи некроманта
+After your report, I searched the old expedition records. The lower floor was once a burial ground. Someone there is raising the dead.	После твоего доклада я изучил записи старых экспедиций. Когда-то нижний этаж служил местом погребения. Теперь кто-то поднимает там мертвецов.
+Find the necromancer on the second floor and stop the ritual. See what they are doing down there, if you can.	Найди некроманта на втором этаже и прерви ритуал. Если удастся, выясни, что там происходит.
+Defeat the necromancer on the second dungeon floor, then return to me.	Одолей некроманта на втором этаже подземелья и возвращайся ко мне.
+The necromancer was using the dead to break open a door in the ruins? I'm glad you stopped them.	Некромант заставлял мертвецов вскрыть дверь в руинах? Хорошо, что ты его остановил.
+But you heard stone moving beyond the door? Then something may already have awakened.	Но за дверью ты слышал, как двигались камни? Значит, что-то там уже могло пробудиться.
+Golem Boss Hunt	Пробуждение каменного стража
+Defeat the stone golem guarding the Golem Ruins on the third dungeon floor and report to Village Chief DEV Hyeongwoo.	Победи каменного голема на третьем этаже и вернись к старосте Хёну.
+Defeat the golem boss	Победи каменного голема
+I found that door in the old records. It leads into icy ruins guarded by stone sentinels. They began moving after the necromancer broke through.	Я нашёл упоминание об этой двери в старых записях. Она ведёт в ледяные руины, которые охраняют каменные стражи. После того как некромант пробился внутрь, они пришли в движение.
+The golems are bringing down the passages. Stop the great guardian on the third floor before the damage spreads upward. Look for the cause inside.	Големы обрушивают проходы. Останови великого стража на третьем этаже, пока разрушения не добрались выше. Попробуй выяснить причину в самих руинах.
+Defeat the golem boss on the third dungeon floor, then return to me.	Победи каменного стража на третьем этаже подземелья и возвращайся ко мне.
+The guardian is down. But a seal deeper in the ruins was already broken?	Страж повержен. Но печать в глубине руин уже была разрушена?
+And hot wind was coming through the crack... Whatever the guardians protected lay below them.	И из трещины тянуло горячим ветром... Что бы ни охраняли эти стражи, оно находилось ещё глубже.
+Dragon Boss Hunt	Дракон под печатью
+Defeat the great dragon ruling the Lizard & Dragon Desert on the fourth dungeon floor and report to Village Chief DEV Hyeongwoo.	Победи великого дракона на четвёртом этаже и вернись к старосте Хёну.
+Defeat the dragon boss	Победи великого дракона
+The guards heard a dragon calling from below. It must be connected to the broken seal you found. Now we know why the monsters were moving upward.	Стражники слышали драконий рёв из глубин. Наверняка это связано с разрушенной печатью, которую ты обнаружил. Теперь ясно, почему чудовища поднимались наверх.
+A dragon has awakened beneath the seal. If we retreat now, we leave it a path to the surface. Defeat it on the fourth floor. I know what I am asking of you.	Под печатью пробудился дракон. Если сейчас отступить, мы откроем ему путь на поверхность. Одолей его на четвёртом этаже. Я понимаю, о чём прошу тебя.
+Defeat the great dragon on the fourth dungeon floor, then return to me.	Одолей великого дракона на четвёртом этаже подземелья и возвращайся ко мне.
+You're back. The dragon has fallen? Then it really is over. The guards at the entrance say the terrible noises have stopped. Take the reward I promised.	Ты вернулся. Дракон повержен? Значит, всё действительно кончено. Стражники у входа говорят, что страшные звуки стихли. Возьми обещанную награду.
+The roads are opening again, and the village is getting back to work. Whether you stay or leave, you will have a place here.	Дороги вновь открываются, и жители возвращаются к привычной жизни. Останешься ты или отправишься дальше, здесь тебе всегда будут рады.
+Oh, a letter arrived for you while you were below. It came a long way over rough roads, so I kept it safe. Here, take it.	Пока ты был в подземелье, тебе пришло письмо. Оно проделало долгий путь по неспокойным дорогам, и я сохранил его для тебя. Вот, держи.
+Read the letter	Прочитать письмо
+A letter from home	Письмо из дома
+Aldric, the well is running again. Your old comrades filled their cups yesterday. They read the name on the ledger before I could tell them who paid for it.	Альдрик, в колодце снова есть вода. Вчера твои старые товарищи наполнили кружки. Они увидели имя в книге расходов раньше, чем я успел сказать, кто за всё заплатил.
+I put aside a cup for you. Come back when you can and tell us how a soldier from this dry old garrison brought down a dragon.	Я отложил кружку и для тебя. Возвращайся, когда сможешь, и расскажи, как солдат из нашего иссохшего гарнизона сумел одолеть дракона.
+You always said you were leaving to earn your pay. It seems you have earned a place at our table, too. — Gorrak	Ты всегда говорил, что уходишь за жалованьем. Похоже, ты заслужил и место за нашим столом. — Горрак
+Gareth, the food wagon reached the forest settlement safely. The children followed it all the way to the storehouse. No one went hungry that evening.	Гарет, повозка с продовольствием благополучно добралась до лесного поселения. Дети бежали за ней до самого амбара. В тот вечер никто не остался голодным.
+We have saved seed and supplies for the coming season. When you return, I would like to walk the old hunting trail with you again.	Мы отложили семена и припасы на будущий сезон. Когда вернёшься, я хотела бы снова пройтись с тобой по старой охотничьей тропе.
+You left with an empty pack. Look how much you have brought home. There will always be a place for you by our fire. — Sylwen	Ты ушёл с пустой сумой. Посмотри, сколько всего ты вернул домой. У нашего костра всегда найдётся место для тебя. — Сильвен
+Elias, the monastery library has reopened. Your gold paid for the lamps, the repairs and the first winter's fuel. The reading room is warm again.	Элиас, библиотека монастыря вновь открылась. Твоего золота хватило на светильники, ремонт и топливо на первую зиму. В читальном зале снова тепло.
+Your notes arrived with the donation. The librarians placed them beside the expedition journals. They asked me whether all those scorch marks were part of the research.	Вместе с пожертвованием пришли твои записи. Библиотекари положили их рядом с дневниками экспедиций. Они даже спросили, не были ли многочисленные подпалины частью исследования.
+I left a fresh notebook on your desk. Come back and fill it with what you saw in the depths. Your work has only just begun. — Hollis	Я оставил на твоём столе новую тетрадь. Возвращайся и запиши в неё всё, что увидел в глубинах. Твой труд только начинается. — Холлис
+Raven, every overdue wage is paid. I checked the ledger twice. The old crew came to collect their share, and most of them stayed to talk.	Рейвен, все долги по жалованью погашены. Я дважды проверил счета. Старые товарищи пришли за своей долей, и почти все остались поболтать.
+They wanted to know whether the guild would send out another expedition. So I opened a fresh page. By morning, it already held a dozen names.	Они хотели узнать, собирается ли гильдия снарядить новую экспедицию. Я открыл чистую страницу. К утру на ней было уже двенадцать имён.
+I saved the first line for you. If there is another seam worth finding, let us find it together this time. — Vesk	Первую строку я оставил для тебя. Если где-то есть ещё жила, которую стоит отыскать, на этот раз найдём её вместе. — Веск
+The forest can wait a little. There are people here who need a hunter.	Лес ещё немного подождёт. Здесь есть люди, которым нужен охотник.
+The wagon made it home. Good. I wonder how the old forest trail looks now.	Повозка добралась до дома. Хорошо. Интересно, как теперь выглядит старая лесная тропа.
+There is still more to learn here. I'll send another notebook when it is full.	Здесь мне ещё многому предстоит научиться. Пришлю следующую тетрадь, когда заполню её.
+A new notebook on my desk... I have rather a lot to put in it.	Новая тетрадь на моём столе... Мне есть что в неё записать.
+Keep that first line for me, Vesk. I'll find something worth another expedition.	Оставь первую строку за мной, Веск. Я найду то, ради чего стоит отправиться в новую экспедицию.
+The wages are paid, and they are planning again. That sounds like my old guild.	Долги выплачены, а они уже строят новые планы. Узнаю свою старую гильдию.
+Water in the well again... Good. They had better save me a cup.	В колодце снова вода... Хорошо. Надеюсь, и мне оставят кружку.
+E  -  Next paragraph	E — следующий абзац
+E  -  Finish paragraph	E — показать абзац целиком
+E  -  Continue	E — продолжить
+Quest complete	Задание выполнено
+WIN	ПОБЕДА
+Thank you for playing!	Спасибо, что сыграли!
+DEVELOPMENT	РАЗРАБОТКА
+ADVISOR	РУКОВОДИТЕЛЬ ПРОЕКТА
+SPECIAL THANKS TO OUR TESTERS	ОСОБАЯ БЛАГОДАРНОСТЬ ТЕСТИРОВЩИКАМ
+Thank you to everyone who helped make this game.	Благодарим всех, кто помог создать эту игру.
+Press any key	Нажмите любую клавишу
+Press any key to continue	Нажмите любую клавишу, чтобы продолжить
+Hold any key to speed up  ▲	Удерживайте любую клавишу для ускорения ▲
+PLAY LOG	ИТОГИ ПРИКЛЮЧЕНИЯ
+Play time	Время в игре
+Monsters defeated	Побеждено монстров
+Bosses defeated	Побеждено боссов
+Times fallen	Количество смертей
+Gold earned	Заработано золота
+Quests completed	Выполнено заданий
+Final level	Итоговый уровень
+Stay in the village	Остаться в деревне
+End the journey	Завершить путешествие
+Reward received	Получена награда
+Henrik	Хенрик
+DEV Hyeongwoo (Village Chief)	DEV Хёну (староста)
+DEV Taehoon (Merchant)	DEV Тхэхун (торговец)
+Drillmaster Gorrak	Инструктор Горрак
+Ranger Sylwen	Следопыт Сильвен
+Archmage Hollis	Архимаг Холлис
+Guildmaster Vesk	Глава гильдии Веск
+Slime Forest	Лес слаймов
+Welcome, traveler! Take a look at my goods.	Добро пожаловать, путник! Взгляни на мои товары.
+Need a sharper blade or sturdier armor? Have a look at my forge.	Нужен клинок поострее или броня покрепче? Загляни в мою кузницу.
+Welcome to ABYSS! I helped build this place. Please ignore the bugs.	Добро пожаловать в ABYSS! Я помогал создавать этот мир. Только не обращай внимания на баги.
+Go through the north gate to the Slime Forest and defeat 5 slimes.	Пройдите через северные ворота в Лес слаймов и победите 5 слаймов.
+The game has fled these woods, little hunter. Slimes crawl out of the ground faster than we can shoot them.	Дичь покинула эти леса, юный охотник. Слаймы выползают из-под земли быстрее, чем мы успеваем их подстреливать.
+Far beneath the frontier lies the Abyss: an endless dungeon that has swallowed kingdoms, armies and fortunes alike. Those who return bring back gold... and weapons no living smith could forge.	Глубоко под пограничными землями скрывается Бездна — бескрайнее подземелье, поглотившее королевства, армии и несметные сокровища. Те, кому удаётся вернуться, приносят золото... и оружие, неподвластное ни одному из ныне живущих кузнецов.
+re:In the sun-baked Sandstone Garrison, you trained for years as a (\w+)\. But the wells dried up, the soldiers' pay stopped, and your sword grew dull with nothing left to guard\.	В раскалённом солнцем Песчаном гарнизоне ты годами постигал воинское ремесло. Но колодцы пересохли, жалованье перестали платить, а меч затупился — охранять стало нечего.
+You need gold to live, and a blade worthy of your strength. The rumors all agree: both wait in the Abyss for anyone strong enough to take them.	Тебе нужно золото, чтобы выжить, и клинок, достойный твоей силы. Слухи гласят: и то и другое ждёт в Бездне того, кто сумеет добыть их.
+re:In the green depths of Hunter's Hollow, you grew up as an? (\w+), living by the bow\. But slimes crept out of the earth, and the game fled the woods\.	Ты вырос в зелёной чаще Охотничьей лощины и зарабатывал на жизнь охотой. Но из-под земли выползли слаймы, и дикие звери покинули лес.
+With an empty quiver and an empty purse, there is only one place left to hunt: the Abyss, where gold glitters and legendary bows await.	Колчан пуст, кошелёк тоже. Осталось лишь одно место для охоты — Бездна, где блестит золото и ждут легендарные луки.
+re:At the Frostspire Retreat, you studied the arcane as a young (\w+)\. But the Retreat ran out of coin, and its great library was sealed in ice\.	В обители Морозного Шпиля ты с юных лет постигал тайны магии. Но казна обители опустела, а её великая библиотека оказалась скована льдом.
+Lost spellbooks and staves of the old age are said to lie in the Abyss, along with gold enough to fund a lifetime of study.	Говорят, Бездна хранит утраченные гримуары и посохи древних времён, а также столько золота, что хватит на исследования всей жизни.
+re:In the crystal tunnels of the Shadowvein Mine, you learned the (\w+)'s trade: quiet steps and quick hands\. But the vein ran dry, and so did the Guild's purse\.	В кристальных штольнях Рудника Теневой Жилы ты освоил ремесло разбойника: бесшумную поступь и ловкость рук. Но рудная жила иссякла, а вместе с ней опустела и казна гильдии.
+Every thief knows the greatest prize is never in a pocket. It sleeps in the Abyss: heaps of gold, and blades sharp enough to cut a shadow.	Каждый вор знает: самая ценная добыча не лежит в чужом кармане. Она покоится в Бездне — горы золота и клинки, способные рассечь даже тень.
+re:So the (\w+) set out on the old road to the frontier town at the edge of the Abyss\. To earn gold\. To find a weapon worth the risk\. The adventure begins now\.	И вот ты отправился по старой дороге к пограничному городу на краю Бездны. Чтобы заработать золото. Чтобы найти оружие, ради которого стоит рискнуть. Твоё приключение начинается.
+re:So, you're finally leaving the garrison, (\w+)\. The pay stopped when the wells dried up\. I don't blame you\.	Значит, всё-таки покидаешь гарнизон. Когда колодцы пересохли, нам перестали платить. Не виню тебя.
+They say the Abyss beneath the frontier town is full of gold and the blades of dead kings. A warrior could make a name down there.	Говорят, Бездна под пограничным городом полна золота и клинков давно погибших королей. Там воин может прославить своё имя.
+re:You won't go empty-handed\. Here's your (.+) and some potions\. Now show me you still remember your drills!	С пустыми руками не отпущу. Вот твоё оружие — $1 — и несколько зелий. А теперь покажи, что не забыл нашу муштру!
+Equip that blade, then follow the road east. The town is waiting.	Возьми клинок в руки и следуй по дороге на восток. Город ждёт тебя.
+There's no living left to make in the Hollow. But down in the Abyss... gold, and bows strung with dragon sinew. Or so the stories go.	В лощине больше не прокормиться. Зато в Бездне... золото и луки с тетивой из драконьих жил. Во всяком случае, так гласят предания.
+re:Take your (.+) and these potions\. Show me your aim one last time before you leave\.	Возьми оружие — $1 — и эти зелья. Перед уходом покажи мне свою меткость напоследок.
+Keep your bow ready. The road east leads to town.	Держи лук наготове. Дорога на восток ведёт к городу.
+The Retreat's coffers are as frozen as the lake, my apprentice. We can no longer pay for reagents, let alone your studies.	Казна обители замёрзла, как это озеро, ученик мой. Нам уже не на что купить даже реагенты, не говоря о твоих занятиях.
+Yet the Abyss holds treasures of the old arcane age: staves that hum with power, and gold enough to fund a lifetime of research.	И всё же Бездна хранит сокровища древней эпохи магии: посохи, полные силы, и столько золота, что хватит на исследования всей жизни.
+re:Take your (.+) and these potions\. Before you go, prove the frost has not dulled your spells\.	Возьми оружие — $1 — и эти зелья. Прежде чем отправиться в путь, докажи, что мороз не ослабил твоих чар.
+Mind the frozen lake. The bridge to the east leads toward town.	Будь осторожен на замёрзшем озере. Мост на востоке ведёт к городу.
+The vein's run dry, and the Guild's purse with it. Nobody pays a thief when there's nothing left to steal.	Жила иссякла, а вместе с ней опустела и казна гильдии. Никто не платит вору, когда красть больше нечего.
+But the Abyss... that's where the real loot sleeps. Gold, gems, and blades sharp enough to cut a shadow.	Но Бездна... вот где покоится настоящая добыча. Золото, самоцветы и клинки, способные рассечь тень.
+re:Here\. Your (.+) and a few potions\. Don't make me regret it\. Show me you still move like a shadow\.	Держи оружие — $1 — и несколько зелий. Не заставь меня пожалеть. Покажи, что всё ещё двигаешься как тень.
+Follow the rails east. They lead out of the mine and on to town.	Следуй вдоль рельсов на восток. Они выведут тебя из шахты к городу.
+Go on. The road to town won't walk itself.	Ну, ступай. Дорога сама себя не пройдёт.
+Well now, a new face! You must be the one who came down the old road.	Ну надо же, новое лицо! Ты, должно быть, тот самый путник, что пришёл по старой дороге.
+Everyone who comes to this town is chasing the same thing: gold, and a weapon worth dying for. The Abyss has both.	Все, кто приходит сюда, ищут одного и того же: золота и оружия, ради которого не жалко рискнуть жизнью. В Бездне есть и то и другое.
+But the Abyss eats the unprepared. Before you go down there, let me see what you can do.	Но Бездна не щадит тех, кто к ней не готов. Прежде чем спускаться, покажи, на что ты способен.
+You earn it from quests and from monsters you defeat. You spend it on better weapons, armor and potions.	Золото получаешь за задания и победы над монстрами, а тратишь на оружие получше, доспехи и зелья.
+re:That's (\d+) gold in your purse now\. Gold is what keeps adventurers alive here\.	Теперь в твоём кошельке $1 золотых. Здесь от золота нередко зависит жизнь искателя приключений.
+re:(.+) runs the shop just over there\. Go and see what your coin can buy!	Вон там лавка, её держит $1. Сходи посмотри, что можно купить на свои деньги!
+Browse goods	Посмотреть товары
+Reforge equipment	Перековать
+Accept	Принять
+Not now	Не сейчас
+Claim reward	Получить награду
+Leave	Уйти
+Next	Далее
+Okay	Хорошо
+Take the gear	Забрать снаряжение
+Raven	Рейвен
+# Сюжет, обучение и реплики NPC (English<TAB>Русский)
+# Повествование — в прошедшем времени, подсказки — на «вы», у каждого NPC своя манера речи.
+
+# Сюжетный трейлер (класс подставляется в текст, поэтому шаблон написан под каждый класс)
+SPACE / CLICK  NEXT       ESC  SKIP	SPACE / ЩЕЛЧОК  ДАЛЕЕ       ESC  ПРОПУСТИТЬ
+
+# Обучение в прологе
+re:STEP (\d+) / (\d+)	ОБУЧЕНИЕ $1 / $2
+re:Talk to (.+)	Поговорите: $1
+re:Move with W A S D, or left-click a tile to walk there\.	Двигайтесь клавишами W A S D или щёлкните по клетке, чтобы пойти туда.
+re:Stand next to (.+) and press E \(or click them\) to talk\.	Подойдите к персонажу «$1» и нажмите E, чтобы поговорить.
+re:Equip your (.+)	Наденьте: $1
+re:Press I to open your Bag\. Right-click the (.+) and choose EQUIP\.	Нажмите I, чтобы открыть сумку. Щёлкните правой кнопкой по предмету «$1» и выберите «НАДЕТЬ».
+Press I again (or ESC) to close the Bag.	Закрыть сумку можно клавишей I или ESC.
+Learn a skill	Изучите навык
+You have skill points! Press K to open the Skill Tree and learn a skill.	У вас есть очки навыков! Нажмите K, чтобы открыть дерево навыков, и изучите навык.
+Then drag it onto the hotbar at the bottom of the screen.	Затем перетащите его на панель внизу экрана.
+Defeat the monster	Победите чудовище
+Combat is turn-based. Right-click an enemy within your weapon's range to attack.	Бой пошаговый. Щёлкните правой кнопкой по врагу в пределах дальности оружия, чтобы атаковать.
+Skills: press 1-9 (or click the hotbar slot), then LEFT-click a target in the highlighted range. Right-click or ESC cancels.	Навыки: нажмите 1–9 (или щёлкните ячейку панели), затем ЛЕВОЙ кнопкой выберите цель в подсвеченной области. Правая кнопка или ESC — отмена.
+SPACE skips a turn. Hold Left Alt to see enemy info.	SPACE — пропуск хода. Удерживайте левый Alt, чтобы увидеть сведения о врагах.
+Heal up	Подлечитесь
+Hurt? Press I, right-click a potion and choose USE.	Ранены? Нажмите I, щёлкните правой кнопкой по зелью и выберите «ИСПОЛЬЗОВАТЬ».
+Tip: drag a potion onto the hotbar to drink it with a number key. Then keep exploring!	Совет: перетащите зелье на панель, чтобы пить его цифровой клавишей. А теперь — вперёд!
+Clear the way	Расчистите путь
+More monsters block the road to town. Use your skills and potions wisely!	Дорогу в город преграждают новые чудовища. Используйте навыки и зелья с умом!
+Defeated monsters drop gold and give you experience.	Побеждённые чудовища дают золото и опыт.
+Head to town	Отправляйтесь в город
+The road is clear! Follow the arrow to the town at the edge of the Abyss.	Путь свободен! Следуйте за стрелкой в город на краю Бездны.
+Hidden paths may hold treasure. Press C to spend new stat points.	На скрытых тропах могут быть сокровища. Новые очки характеристик распределяются в окне C.
+
+# Реплики наставников (имя класса и оружия подставляются в текст)
+# Инструктор Горрак (суровый инструктор)
+# Следопыт Сильвен (добрая старшая охотница)
+# Архимаг Холлис (пожилой наставник)
+# Глава гильдии Веск (грубоватый главарь воров)
+
+# Городской гид (старейшина Марен: тёплая речь бабушки)
+TOWN GUIDE	ГОРОДСКОЙ ГИД
+Accept the quest	Возьмите задание
+re:Stand next to (.+) and press E \(or click them\) to talk, then choose Accept\.	Подойдите к персонажу «$1», нажмите E и выберите «Принять».
+re:Quest: (.+)	Задание: $1
+Your progress is shown at the top right. Press J for quest details.	Прогресс показан справа вверху. Подробности — по клавише J.
+Report back	Вернитесь с докладом
+re:Quest complete! Return to (.+) and press E to claim your reward\.	Задание выполнено! Вернитесь к персонажу «$1» и нажмите E, чтобы получить награду.
+Spend your gold	Потратьте золото
+re:You have (\d+) G\. Your gold is shown at the bottom of the Bag \(I\)\.	У вас $1 З. Золото показано внизу окна сумки (I).
+re:Walk to (.+) and press E, then choose Browse goods\.	Подойдите к персонажу «$1», нажмите E и выберите «Посмотреть товары».
+How to buy	Как покупать
+1. Pick a tab at the top (weapons, armor, potions...).	1. Выберите вкладку сверху (снаряжение, зелья, еда).
+2. Click an item to see its stats and PRICE.	2. Нажмите на предмет, чтобы увидеть его свойства и ЦЕНУ.
+3. Press BUY. Items you buy go into your Bag.	3. Нажмите «КУПИТЬ». Купленное попадает в сумку.
+Use what you bought	Используйте покупку
+Close the shop with ESC. Open the Bag (I) and right-click the item:	Закройте лавку клавишей ESC. Откройте сумку (I) и щёлкните правой кнопкой по предмету:
+EQUIP for weapons and armor, USE for potions. Tip: drag potions onto the hotbar.	«НАДЕТЬ» — для оружия и доспехов, «ИСПОЛЬЗОВАТЬ» — для зелий. Совет: зелья удобно держать на панели.
+Meet the Blacksmith	Познакомьтесь с кузнецом
+re:(.+) sells weapons and armor too\.	$1 тоже продаёт оружие и доспехи.
+re:Press E next to (.+): Browse goods to buy gear,	$1: подойдите и нажмите E. «Товары» — купить снаряжение,
+Reforge equipment to reroll your gear's bonus stats for gold.	«Перековка» — за золото заново выбросить бонусы снаряжения.
+Tutorial complete!	Обучение пройдено!
+You're ready for the Abyss. The dungeon entrance is marked on the map.	Вы готовы к Бездне. Вход в подземелье отмечен стрелкой.
+Earn gold, buy better gear, and dive deeper. Good luck!	Копите золото, покупайте снаряжение получше и спускайтесь всё глубже. Удачи!
+
+# Задания
+Slimes from the northern forest keep creeping into our fields. Could you thin their numbers for us?	Слизни из северного леса всё лезут на наши поля. Не проредишь ли их для нас?
+You did it! The village can breathe again. Please, take this.	Справился! Деревня наконец вздохнёт спокойно. Вот, возьми.
+Thanks to you, our fields are safe. Rest well, traveler.	Благодаря тебе наши поля в безопасности. Отдыхай, путник.
+# Прогресс цели («Defeat slimes 0/5») — раньше шаблона Defeat, иначе число попадёт внутрь $1
+re:(.+) (\d+)/(\d+)	$1 $2/$3
+re:Defeat (.+)	Победить: $1
+re:Collect (.+)	Собрать: $1
+re:Reach (.+)	Добраться: $1
+
+# Описания классов
+FRONTLINE FIGHTER	БОЕЦ ПЕРЕДОВОЙ
+RANGED HUNTER	СТРЕЛОК-ОХОТНИК
+ARCANE CASTER	ЗАКЛИНАТЕЛЬ
+SHADOW STRIKER	ТЕНЕВОЙ УБИЙЦА
+A knight of the old guard who meets the abyss blade first. Sturdy, simple and hard to put down.	Рыцарь старой гвардии, первым встречающий клинки Бездны. Крепкий, простой и очень живучий.
+A hooded ranger who reads the dark from afar and never lets a target close the distance.	Следопыт в капюшоне, что видит сквозь тьму издалека и не подпускает цель близко.
+A scholar of forbidden arcana who bends fire, frost and raw magic at will.	Знаток запретных тайн, подчиняющий себе огонь, лёд и чистую магию.
+A masked blade of the underways who strikes from the shadows and slips away unseen.	Клинок в маске из подземных путей: бьёт из тени и исчезает незамеченным.
+Close in, hold the line and break enemies with heavy sword strikes.	Сходитесь с врагом, держите строй и сокрушайте врагов тяжёлыми ударами меча.
+Keep your distance and pick enemies off with precise shots before they reach you.	Держите дистанцию и снимайте врагов точными выстрелами, пока они не подошли.
+Stay behind the line and control the field with bolts, flames and ice.	Держитесь позади и управляйте полем боя с помощью стрел магии, огня и льда.
+Find weak points fast, chain quick cuts and finish targets before they react.	Быстро находите слабые места, наносите серии быстрых ударов и добивайте цели, пока они не опомнились.
+
+# Шаг обучения после повышения уровня
+Level up! Raise a stat	Новый уровень! Повысьте характеристику
+re:Every level-up gives you 1 stat point \(and 1 skill point\)\. You have (\d+) now\.	С каждым уровнем вы получаете 1 очко характеристик (и 1 очко навыков). Сейчас очков характеристик: $1.
+Press C, click + next to a stat, then press APPLY.	Нажмите C, нажмите «+» рядом с характеристикой, затем «ПРИМЕНИТЬ».
+re:Training complete! \+(\d+) XP	Тренировка завершена! +$1 опыта
+
+# Задания: охота на боссов (старейшина Марен)
+The slimes are no longer a threat, but a goblin shaman is gathering a warband beneath the village. Defeat their leader.	Слизни нам больше не грозят, но под деревней гоблинский шаман собирает отряд. Одолей их вожака.
+Their leader has fallen. You have spared our village a terrible raid.	Их вожак повержен. Ты уберёг нашу деревню от страшного набега.
+The goblin warband has scattered. But a greater threat waits below.	Гоблинский отряд разбежался. Но внизу ждёт угроза пострашнее.
+A necromancer is raising skeletons in the deeper dungeon. Put an end to their dark ritual.	Глубже в подземелье некромант поднимает скелетов. Положи конец его тёмному ритуалу.
+The dead can finally rest. Your courage has brought peace to the village.	Мёртвые наконец обрели покой. Твоя храбрость принесла деревне мир.
+Both dungeon leaders have fallen. Thank you, traveler.	Оба владыки подземелья повержены. Спасибо тебе, путник.
+Beneath the crypt lies a scorching desert ruled by lizards and dragons. Slay the great dragon before its flames reach our village.	Под склепом лежит раскалённая пустыня, где правят ящеры и драконы. Убей огромного дракона, пока его пламя не дошло до деревни.
+The great dragon has fallen! Even the abyss will remember your name.	Огромный дракон повержен! Даже бездна запомнит твоё имя.
+All three dungeon rulers have fallen. The village owes you everything, hero.	Все три владыки подземелья повержены. Деревня в неоплатном долгу перед тобой, герой.
+The necromancer is gone. But something colder stirs on the floor below.	Некромант повержен. Но этажом ниже шевелится что-то холодное.
+Below the crypt lies an icy ruin where stone golems never sleep. Their massive guardian must be stopped before it wakes the whole dungeon.	Под склепом лежат ледяные руины, где никогда не спят каменные големы. Их огромного стража нужно остановить, пока он не разбудил всё подземелье.
+The guardian has crumbled! The ruins fall silent at last.	Страж рассыпался! Руины наконец затихли.
+The golem is gone. But a scorching heat rises from the floor below.	Голем повержен. Но этажом ниже поднимается палящий жар.
+All four dungeon rulers have fallen. The village owes you everything, hero.	Все четыре владыки подземелья повержены. Деревня в неоплатном долгу перед тобой, герой.
+The necromancer is gone. But something even hotter stirs on the floor below.	Некроманта больше нет. Но этажом ниже шевелится нечто ещё более жаркое.
+
+# Пролог: шаги обучения (2026-11-21) + подсказки TutorialCallout
+Open your Bag	Откройте сумку
+Press I (or click the glowing Bag button).	Нажмите I (или кнопку сумки, которая светится).
+re:Drag the (.+) onto the glowing weapon slot\.	Перетащите «$1» в светящуюся ячейку оружия.
+Right-click > EQUIP or double-click also works. Drag items to rearrange your Bag.	Можно и правой кнопкой > НАДЕТЬ или двойным щелчком. Предметы в сумке можно перетаскивать.
+Open the Skill Tree	Откройте древо навыков
+You have a skill point! Press K to open the Skill Tree.	У вас есть очко навыка! Нажмите K, чтобы открыть древо навыков.
+Click a skill you can learn, then press LEARN.	Щёлкните доступный навык и нажмите ИЗУЧИТЬ.
+Put it on the hotbar	Поставьте его на панель
+Drag your new skill from the Skill Tree onto the glowing hotbar slot.	Перетащите новый навык из древа в светящуюся ячейку панели.
+F1-F3 switch between 3 hotbar sets.	F1–F3 переключают 3 набора панели.
+Basic attack: RIGHT-CLICK	Обычная атака: ПРАВАЯ кнопка
+Get within your weapon's range, then RIGHT-CLICK the monster.	Подойдите на дальность оружия и щёлкните по чудовищу ПРАВОЙ кнопкой.
+Combat is turn-based: monsters act after you.	Бой пошаговый: чудовища ходят после вас.
+Skill attack: key + LEFT-CLICK	Навык: клавиша + ЛЕВАЯ кнопка
+re:Press (\d) to ready your skill, then LEFT-CLICK the monster\.	Нажмите $1, чтобы выбрать навык, затем щёлкните по чудовищу ЛЕВОЙ кнопкой.
+Right-click or ESC cancels.	Правая кнопка или ESC — отмена.
+Finish it off	Добейте его
+Keep attacking until the monster falls.	Атакуйте, пока чудовище не падёт.
+Hurt? Open the Bag (I), right-click a potion > USE.	Ранены? Откройте сумку (I), правой кнопкой по зелью > ИСПОЛЬЗОВАТЬ.
+Tip: drag potions onto the hotbar to drink them with a number key.	Совет: перетащите зелья на панель, чтобы пить их цифровой клавишей.
+Press I	Нажмите I
+Press K	Нажмите K
+Press C	Нажмите C
+re:Press (\d)	Нажмите $1
+Drag your weapon here	Перетащите оружие сюда
+Pick a skill, then LEARN	Выберите навык и ИЗУЧИТЬ
+Drag your skill here	Перетащите навык сюда
+RIGHT-CLICK to attack	ПРАВАЯ кнопка — атака
+LEFT-CLICK the monster	ЛЕВОЙ кнопкой по чудовищу
+# Деревня: новые строки
+SELL (70%)	ПРОДАТЬ (70%)
+Press M to open the big map.	Нажмите M, чтобы открыть большую карту.
+4. To sell, press SELL (70%) and pick items from your Bag.	4. Чтобы продать, нажмите ПРОДАТЬ (70%) и выберите предметы в сумке.
+Or drag gear onto its slot. R swaps in the weapon from the slot next to it.	Снаряжение можно перетащить в его ячейку. R меняет оружие на запасное из соседней ячейки.
+
+# Деревня, конец обучения: сохранение и загрузка
+Save your game	Сохраните игру
+Press ESC and choose SAVE GAME, then pick a slot.	Нажмите ESC, выберите СОХРАНИТЬ, затем ячейку.
+You can save anytime outside of combat.	Сохраняться можно в любой момент вне боя.
+To continue later, choose LOAD GAME in the main menu (or ESC > LOAD GAME).	Чтобы продолжить позже, выберите ЗАГРУЗИТЬ в главном меню (или ESC > ЗАГРУЗИТЬ).
+The dungeon entrance is marked on the map. Good luck in the Abyss!	Вход в подземелье отмечен на карте. Удачи в Бездне!
+Press ESC	Нажмите ESC
+You can reread every tutorial anytime in ESC > SETTINGS > TUTORIAL.	Все подсказки обучения можно перечитать в ESC > НАСТРОЙКИ > ОБУЧЕНИЕ.
+You learned the basics!	Вы освоили основы!
+Continue the story	Продолжите историю
+re:(.+) has a new quest for you\. Press E next to (.+) to accept it\.	У $1 есть для вас новое задание. Нажмите E рядом с $2, чтобы принять его.
+Each quest leads you one floor deeper into the Abyss.	Каждое задание ведёт вас на этаж глубже в Бездну.
+
+# Ending credits V2
+A game by	Игра от команды
+DEVELOPMENT TEAM	КОМАНДА РАЗРАБОТКИ
+ADVISORS	РУКОВОДИТЕЛИ ПРОЕКТА
+PLAYTESTERS	ТЕСТИРОВЩИКИ
+SPECIAL THANKS	ОСОБАЯ БЛАГОДАРНОСТЬ
+A heartfelt thank you to everyone who supported us throughout development.	Огромное спасибо всем, кто поддерживал нас на протяжении разработки.
+Pak Denis	Пак Денис
+Cho Hyeongwoo	Чо Хёну
+Heo Jongin	Хо Чонин
+Yoon Taehoon	Юн Тэхун
+Song Minseok — Professor	Сон Минсок — профессор
+Lee Sunwoo — Mentor	Ли Сону — ментор
+
+# ABYSS STORY TRAILER V2 BEGIN
+Several years ago, strange rifts appeared across the world. They drew in magical energy, growing slowly and without warning. No one understood their origin. People began to call them the Abysses.	Несколько лет назад по всему миру появились загадочные разломы. Они поглощали магическую энергию и постепенно росли. Никто не понимал их происхождения. Люди назвали их Безднами.
+As the Abysses grew, they swallowed forests, mines, ruins and even stretches of desert. Monsters began to emerge, first slimes, then far more dangerous creatures. Trade routes vanished, and the world struggled to adapt.	Разрастаясь, Бездны поглощали леса, шахты, руины и даже части пустынь. Наружу стали выбираться монстры: сперва слаймы, затем куда более опасные существа. Торговые пути исчезали, а мир пытался приспособиться.
+Aldric has served in the Sandstone Garrison for years, protecting desert settlements and the caravans that connect them. Experience has taught him to stand his ground even when surrounded by enemies.	Альдрик много лет служил в Песчаном гарнизоне, защищая поселения пустыни и торговые караваны. Боевой опыт научил его держать оборону, даже оказавшись в окружении.
+After the Abysses appeared, caravans stopped arriving and supplies dwindled. The army could not risk entire companies in unstable dungeons while the remaining settlements still needed protection.	После появления Бездн караваны стали прибывать всё реже, а запасы сокращались. Армия не могла рисковать целыми отрядами в нестабильных подземельях, пока оставшиеся поселения нуждались в защите.
+A call for volunteers reached the garrison. Aldric stepped forward, and Drillmaster Gorrak approved his mission: explore the Abyss near the frontier town, learn what lies within, and bring back resources to help his comrades.	В гарнизон поступил указ о наборе добровольцев. Альдрик вызвался сам, и инструктор Горрак одобрил его поручение: исследовать Бездну у пограничного города, выяснить, что скрывается внутри, и добыть ресурсы для товарищей.
+Gareth grew up in Hunter's Hollow, a woodland settlement sustained by hunting, farming and trade. Years of reading tracks and studying wildlife made him one of its most experienced trackers.	Гарет вырос в Охотничьей лощине — лесном поселении, живущем охотой, земледелием и торговлей. Годы изучения следов и повадок животных сделали его одним из лучших следопытов.
+When the Abysses appeared, familiar trails vanished and wild animals fled. Slimes spread from the forest into the fields, followed by unfamiliar dangers. Hunting grew perilous, and food supplies began to run low.	С появлением Бездн знакомые тропы исчезали, а дикие животные покидали лес. Слаймы добрались до полей, за ними пришли новые опасности. Охота становилась рискованной, а запасы пищи сокращались.
+News of explorers at the frontier reached Gareth. With Ranger Sylwen's guidance, he decided to learn how the new monsters behave, discover their weaknesses and gather supplies to protect his home.	До Гарета дошли вести об искателях приключений в пограничном городе. По совету следопыта Сильвен он решил изучить повадки и слабости новых чудовищ и добыть припасы, чтобы помочь родному поселению.
+Elias studied magic from his youth at Frostspire Retreat, an old center of learning in the north. Its library preserved the discoveries of generations, and he devoted himself to understanding magical phenomena.	Элиас с юных лет изучал магию в обители Морозного Шпиля, старинном центре знаний на севере. Её библиотека хранила труды многих поколений, а он посвятил себя исследованию магических явлений.
+The Abysses changed the behavior of magic itself. Spells became unstable in affected regions, artifacts lost power, and familiar theories failed. With trade disrupted, the Retreat also struggled to fund its research.	Бездны изменили поведение самой магии. В затронутых регионах заклинания стали нестабильными, артефакты теряли силу, а привычные теории не работали. Нарушение торговли затруднило и финансирование исследований.
+Archmage Hollis encouraged Elias to study an Abyss firsthand. He would collect samples, record the anomalies and seek a way to resist their spread, bringing knowledge and resources back to the Retreat.	Архимаг Холлис предложил Элиасу исследовать Бездну лично. Его цель — собрать образцы, описать аномалии, найти способ противостоять их распространению и помочь обители знаниями и ресурсами.
+Raven grew up near the Shadowvein Mine, home to an independent guild of treasure hunters. Under Guildmaster Vesk, he learned to navigate ruins, evade danger and recognize valuable minerals and artifacts.	Рейвен вырос возле рудника Теневой Жилы, где действовала независимая гильдия искателей сокровищ. Под руководством Веска он научился исследовать руины, обходить опасности и распознавать ценные минералы и артефакты.
+The Abysses swallowed familiar mines and ruins. Routes vanished, expeditions failed to return, and the guild could no longer afford another venture. Yet Raven saw opportunity in places others had learned to fear.	Бездны поглотили знакомые шахты и руины. Маршруты исчезали, экспедиции не возвращались, и гильдия больше не могла позволить себе новые походы. Но Рейвен увидел возможность там, где остальные видели опасность.
+Raven chose to explore the Abyss near the frontier town on his own. Unknown ruins and rare minerals promised new discoveries, a chance to restore the guild, and the kind of adventure he had always loved.	Рейвен решил самостоятельно исследовать Бездну возле пограничного города. Неизвестные руины и редкие минералы сулили новые открытия, возможность восстановить гильдию и приключения, которые он всегда любил.
+Near a frontier town, one of the Abysses has become a destination for explorers. Its passages shift, and no expedition can map it for long. With a purpose of your own, you prepare to take the old road there. Your adventure begins.	У Бездны возле пограничного города собираются искатели приключений. Её проходы меняются, и ни одна карта не остаётся верной надолго. Со своей собственной целью ты готовишься отправиться туда по старой дороге. Твоё приключение начинается.
+# ABYSS STORY TRAILER V2 END
+
+# ABYSS NARRATIVE FINAL V3 BEGIN
+Aldric, you can see for yourself what has happened to the garrison. Caravans have all but stopped arriving, and our supplies will not last forever.	Альдрик, ты и сам видишь, в каком положении оказался гарнизон. Караваны почти перестали приходить, а наши запасы не бесконечны.
+We have received word of an Abyss near the frontier town. Some explorers are said to return with bags full of gold and valuable ore.	Из пограничного города поступили сведения о Бездне. Говорят, некоторые искатели возвращаются оттуда с целыми сумками золота и ценной руды.
+I cannot send an entire squad there, but I know I can count on you.	Я не могу отправить туда целый отряд, но на тебя могу положиться.
+Find out what is happening in those dungeons. If you can recover anything valuable, it will be a great help to our people.	Выясни, что происходит в этих подземельях. Если удастся добыть что-нибудь ценное, это очень поможет нашим людям.
+Above all, come back alive. That is an order.	И главное — вернись живым. Это приказ.
+Take this equipment and these potions. Show me what you have learned before you leave.	Возьми это снаряжение и зелья. Прежде чем отправиться, покажи, чему ты научился.
+Aldric, your latest shipment reached the garrison. We have replenished our food supplies, restored our equipment and organized patrols along the trade routes again.	Альдрик, твоя последняя отправка добралась до гарнизона. Нам удалось пополнить запасы продовольствия, восстановить снаряжение и снова организовать охрану торговых путей.
+Word has reached us that you even managed to defeat a dragon. I admit, when I sent you on reconnaissance, I was expecting somewhat less impressive results.	До нас дошли слухи, что ты успел одолеть даже дракона. Признаться, когда я отправлял тебя на разведку, я рассчитывал на несколько менее впечатляющие результаты.
+Your comrades are waiting for your return. I have already set aside a cup for you. I think you will have plenty to tell us at our table.	Твои товарищи ждут твоего возвращения. Я уже отложил для тебя кружку. Думаю, за нашим столом тебе будет что рассказать.
+Good work, soldier. — Gorrak	Хорошая работа, солдат. — Горрак
+Rumors do travel faster than caravans. I hope nobody has taken my cup yet.	Всё-таки слухи разносятся быстрее караванов. Надеюсь, мою кружку ещё никто не занял.
+Keep my cup safe a little longer. There is still work for me here.	Поберегите мою кружку ещё немного. У меня здесь пока есть дела.
+Once, I could tell from tracks what animal had passed here, even days before. Now creatures leave marks in these woods that I have never seen before.	Когда-то я могла определить по следам, какое животное прошло здесь даже несколько дней назад. Теперь в лесу появляются существа, следов которых я никогда раньше не видела.
+We know how to hunt wild animals, Gareth. But these monsters are a different matter entirely.	Мы умеем охотиться на зверей, Гарет. Но эти чудовища — совсем другое дело.
+They say people willing to explore the Abyss are gathering in the frontier town. Perhaps there you will learn more about these creatures than we can here.	Говорят, в пограничном городе собираются люди, готовые исследовать Бездну. Возможно, там ты узнаешь о новых существах больше, чем мы здесь.
+If you can help our settlement with supplies, that would be a great help as well.	Если сможешь помочь нашему поселению припасами, это тоже будет большим подспорьем.
+Stay alert. Even an unfamiliar creature leaves tracks. You only need to learn to notice them.	Будь внимателен. Даже незнакомое существо оставляет следы. Нужно лишь научиться их замечать.
+Gareth, your latest supplies reached Hunter's Hollow safely. We have enough food for the coming season, and the hunters can prepare for the next expedition.	Гарет, твои последние припасы благополучно добрались до Охотничьей лощины. Теперь у нас достаточно продовольствия на будущий сезон, и охотники могут готовиться к новым вылазкам.
+Your accounts of the monsters and their weaknesses have proved invaluable. Our hunters are already learning to recognize their tracks and avoid the most dangerous places.	Твои рассказы о чудовищах и их слабостях оказались бесценными. Наши охотники уже учатся распознавать их следы и обходить самые опасные места.
+We heard that you even defeated a dragon. I never imagined our little hunter would go quite that far.	До нас дошли вести, что ты одолел даже дракона. Никогда не думала, что наш юный охотник зайдёт настолько далеко.
+When you return, let us walk the old hunting trail again. There will always be a place for you by our fire. — Sylwen	Когда вернёшься, снова пройдёмся по старой охотничьей тропе. У нашего костра всегда найдётся место для тебя. — Сильвен
+They are learning to read the new tracks. Good. I wonder how the old forest trail looks now.	Они учатся читать новые следы. Хорошо. Интересно, как теперь выглядит старая лесная тропа.
+The forest can wait a little. There are still creatures here I need to understand.	Лес ещё немного подождёт. Здесь остались существа, которых мне предстоит изучить.
+For centuries we have studied the laws of magic, Elias. And yet something has appeared that none of our predecessors could foresee.	Столетиями мы изучали законы магии, Элиас. И всё же появилось нечто, чего не смог предвидеть ни один из наших предшественников.
+The Abyss absorbs magical energy, distorts space and connects territories thousands of miles apart. Not a single book in our library explains it.	Бездна поглощает магическую энергию, искажает пространство и соединяет территории, которые разделяют тысячи миль. Ни в одной книге нашей библиотеки нет объяснения этому.
+They say an entrance to one of these Abysses has been discovered near the frontier town. Explorers have already begun investigating its depths.	Говорят, возле пограничного города обнаружили вход в одну из таких Бездн. Искатели приключений уже начали исследовать её глубины.
+Go there. Study everything you see, collect samples and record your observations. Even the smallest discovery may be worth more than a hundred old books.	Отправляйся туда. Изучай всё, что увидишь, собирай образцы и записывай свои наблюдения. Даже самое незначительное открытие может оказаться важнее сотни старых книг.
+Remember: curiosity is a researcher's virtue, but recklessness has never made anyone a great mage.	И помни: любознательность — достоинство исследователя, но безрассудство ещё никого не сделало великим магом.
+Elias, we have received your latest notes and samples. I must admit that some of your observations have provoked rather lively debates among our researchers.	Элиас, мы получили твои последние записи и образцы. Признаться, некоторые из твоих наблюдений вызвали среди наших исследователей весьма оживлённые споры.
+Thanks to the gold you sent, we have restored some of our laboratories, purchased the materials we need and resumed our research.	Благодаря присланному тобой золоту нам удалось восстановить часть лабораторий, приобрести необходимые материалы и возобновить исследования.
+Your notes have already found a place in our library. Several young students have even asked for permission to continue working on your theories.	Твои записи уже заняли своё место в нашей библиотеке. Несколько молодых учеников даже попросили разрешения продолжить работу над твоими теориями.
+We have also heard news of the defeated dragon. I hope the many scorch marks on the pages of your journal really do have a scientific explanation.	До нас дошли и вести о поверженном драконе. Надеюсь, многочисленные подпалины на страницах твоего дневника действительно имеют научное объяснение.
+I left a new research journal on your desk. Return when you are ready. I am afraid we now have far more questions than answers.	Я оставил на твоём столе новый дневник исследователя. Возвращайся, когда будешь готов. Боюсь, вопросов у нас теперь гораздо больше, чем ответов.
+Your research has only just begun. — Hollis	Твои исследования только начинаются. — Холлис
+More questions than answers... Then the journey was not in vain.	Больше вопросов, чем ответов... Значит, путешествие было не напрасным.
+As long as the Abyss exists, I have more to investigate. I will send another research journal when I fill it.	Пока Бездна существует, мне есть что исследовать. Пришлю следующий дневник исследователя, когда заполню его.
+You know, Raven, the greatest dangers to our expeditions used to be collapsed tunnels, old traps and rivals who reached the treasure before us.	Знаешь, Рейвен, раньше самой большой опасностью для наших экспедиций были обвалившиеся тоннели, старые ловушки и конкуренты, добравшиеся до сокровищ раньше нас.
+Now an entire mine can vanish along with everything inside. Who knows where it will turn up the next day?	А теперь целая шахта может исчезнуть вместе со всем, что находится внутри. И кто знает, где она окажется на следующий день.
+The guild cannot afford another expedition for now. But I know perfectly well that will not stop you.	Гильдия пока не может позволить себе новую экспедицию. Но я прекрасно понимаю, что тебя это не остановит.
+They say explorers return from the Abyss near the frontier town with minerals that no one has ever seen before.	Говорят, искатели возвращаются из Бездны возле пограничного города с минералами, которых прежде никто не видел.
+If you have decided to go, keep your eyes open. A true treasure hunter notices what everyone else walks past.	Если уж решил отправиться туда, держи глаза открытыми. Настоящий искатель сокровищ умеет замечать то, мимо чего остальные проходят.
+And try to come back. A living guild member is worth more than any treasure vault.	И постарайся вернуться. Живой член гильдии ценнее любой сокровищницы.
+Raven, thanks to your latest shipments we have finally paid off the guild's debts. Our old comrades are gathering in the hall again, and some are already asking for equipment for new expeditions.	Рейвен, благодаря твоим последним отправкам мы наконец рассчитались с долгами гильдии. Старые товарищи снова начали собираться в нашем зале, а некоторые уже требуют снаряжения для новых экспедиций.
+The minerals you sent have attracted considerable interest from local merchants. It seems the Abyss really does hold more riches than we could have imagined.	Присланные тобой минералы вызвали немалый интерес среди местных торговцев. Похоже, Бездна действительно скрывает больше богатств, чем мы могли себе представить.
+By the way, we have heard rumors about the dragon. I always said a good treasure hunter should know how to avoid trouble. I see you chose to interpret my words in your own way.	Кстати, до нас дошли слухи о драконе. Я всегда говорил, что хороший искатель сокровищ должен уметь избегать неприятностей. Вижу, ты решил понимать мои слова по-своему.
+Yesterday I opened a new expedition journal. By morning, it already held twelve names.	Вчера я открыл новый журнал экспедиций. К утру в нём уже было двенадцать имён.
+I saved the first line for you. Return when you are ready. I think there is still plenty of interest for us to discover. — Vesk	Первую строку я оставил для тебя. Возвращайся, когда будешь готов. Думаю, нам ещё предстоит найти немало интересного. — Веск
+Twelve names? I hope they at least left me the right to choose the route.	Двенадцать имён? Надеюсь, они хотя бы оставили мне право выбирать маршрут.
+Keep the first line for me, Vesk. I have not finished searching for treasures yet.	Оставь первую строку за мной, Веск. Я ещё не закончил искать сокровища.
+People come here for different reasons: to protect their homes, study the Abyss or seek valuable discoveries. We all face the dangers it brings.	Люди приходят сюда по разным причинам: защитить свой дом, изучить Бездну или найти ценные ресурсы. Но всем нам приходится противостоять опасностям, которые она несёт.
+You're back. The dragon has fallen? Then our village is safe from that threat. The guards at the entrance say the terrible noises have stopped. Take the reward I promised.	Ты вернулся. Дракон повержен? Значит, деревне больше ничего не угрожает с его стороны. Стражники говорят, что страшные звуки стихли. Возьми обещанную награду.
+The roads are opening again, and the village is getting back to work. The Abyss remains, but our village can breathe a little easier. Whether you stay or leave, you will have a place here.	Дороги снова открываются, и жители возвращаются к работе. Бездна остаётся, но деревня может вздохнуть свободнее. Останешься ты или уйдёшь, здесь тебе всегда будут рады.
+# ABYSS NARRATIVE FINAL V3 END
+
+# Shopkeeper Talk button and DEV Taehoon lines
+Talk	Поговорить
+End conversation	Уйти
+Hi, I'm Taehoon! I built most of the menus and windows you see in this game. If a button looks a little off, please pretend you didn't notice.	Привет, я Тхэхун! Почти все меню и окна в этой игре сделал я. Если какая-то кнопка выглядит странно, сделай вид, что не заметил.
+The main menu went through more versions than I can count. Every one of them was 'the final version'.	Главное меню я переделывал больше раз, чем могу сосчитать. И каждый раз это была «окончательная версия».
+Merchant by day, UI programmer by night. Honestly, both jobs are about getting people to click the right button.	Днём торговец, ночью программист интерфейса. Честно говоря, обе работы о том, чтобы люди нажимали нужную кнопку.
+Fun fact: this dialogue box was one of the very first windows I made. It has met a lot of NPCs since then.	Забавный факт: это окно диалога одно из первых, что я сделал. С тех пор через него прошло много NPC.
+Try changing the language in Settings. Every line in this game was translated, including the one you're reading now.	Попробуй сменить язык в настройках. Каждая строка в игре переведена, включая ту, что ты сейчас читаешь.
+My favorite part of the game? The pixel fonts. They make every menu look ten times cooler.	Моя любимая часть игры? Пиксельные шрифты. С ними любое меню выглядит в десять раз круче.
+I've moved every button on the character select screen by one pixel at least three times.	Каждую кнопку на экране выбора персонажа я двигал на один пиксель минимум три раза.
+Did you finish your class prologue? Each class got its own map and its own mentor.	Ты прошёл пролог своего класса? У каждого класса своя карта и свой наставник.
+Compare your gear before you buy. Shiny doesn't always mean stronger.	Сравни снаряжение перед покупкой. Блестящее не всегда значит сильнее.
+Gold comes and goes, but good gear stays. At least until you find better gear.	Золото приходит и уходит, а хорошее снаряжение остаётся. По крайней мере, пока не найдёшь получше.
+Bugs in my UI? No, no. Those are features with unfortunate timing.	Баги в моём интерфейсе? Нет-нет. Это просто функции с неудачным таймингом.
+If the game runs smoothly, thank the team. If something breaks, it was probably a merge conflict.	Если игра работает гладко, спасибо команде. Если что-то сломалось, наверное, виноват конфликт слияния.
+Pak Denis talks a lot, doesn't he? I tried to keep up, but he has a hundred lines and I have a shop to run.	Пак Денис много болтает, правда? Я пытался не отставать, но у него сотня реплик, а у меня лавка.
+Our team had about a thousand ideas. A few of them actually made it into the game.	У нашей команды была примерно тысяча идей. Несколько из них даже попали в игру.
+Lost? Press ESC to open the menu. Everything in there works. Probably.	Заблудился? Нажми ESC, чтобы открыть меню. Там всё работает. Наверное.
+Running a shop is easy. Making the shop window took me a whole week.	Держать лавку легко. А вот сделать окно магазина заняло у меня целую неделю.
+Before you head into a dungeon, check your potions. Trust me on this one.	Прежде чем идти в подземелье, проверь зелья. Поверь мне на слово.
+This is our capstone project. Thank you for playing it. Really, it means a lot to us.	Это наш выпускной проект. Спасибо, что играешь в него. Правда, для нас это очень много значит.
+Buy something or don't. Either way, you made my day by talking to me.	Покупай или нет, неважно. Ты уже скрасил мне день тем, что заговорил со мной.
+That's everything I've got for now. Talk to me again and I'll start from the top!	Пока это всё, что я хотел сказать. Заговори со мной снова, и я начну сначала!
+
+# DEV Hyeongwoo (Village Chief) talk lines
+Welcome to our village. I'm Hyeongwoo, and I serve as the village chief. Thank you for playing our capstone design project.	Добро пожаловать в деревню! Я Хёну, староста. Спасибо, что пробуешь наш выпускной проект.
+I built the dungeons. They're generated differently every time, so memorizing the way won't help.	Подземелья сделал я. Каждый раз они создаются заново, так что запоминать дорогу бесполезно.
+You can't see around wall corners. If you can't see the monsters, they can't see you either. Make good use of corners.	За углы стен не видно. Если вы не видите монстров, то и они не видят вас. Пользуйтесь углами с умом.
+Even when there are many monsters, the ones that only walk all move at once. We used to wait for them to walk one by one.	Даже если монстров много, те, кто просто идёт, двигаются одновременно. Раньше приходилось ждать каждого по очереди.
+Some goblins charge at you. Take a direct hit and you'll be stunned for a turn.	Некоторые гоблины бросаются на тебя с разбега. Прямое попадание оглушит тебя на один ход.
+The skeletons on Floor 2 are led by a necromancer. Some carry bows, so don't let your guard down just because you're keeping your distance.	Скелетами на втором этаже командует некромант. Среди них есть лучники, поэтому не расслабляйся даже на расстоянии.
+The Golem Ruins on Floor 3 are the floor I put the most work into. Hide behind pillars to avoid attacks from afar.	Руины големов на третьем этаже я делал с особым старанием. Прячься за колоннами от дальних атак.
+When a golem with spikes on its back shows a warning, get out of that spot right away. Spikes rain down on the 3×3 area around it.	Когда шипастый голем готовит атаку, уйди из отмеченной области. Шипы накроют зону 3×3.
+Some golems raise stone blades from the ground. The blades spread in three lines, so don't stand in front of them.	Некоторые големы поднимают из земли каменные клинки. Они расходятся по трём линиям. Не стой перед ними.
+I made the Floor 3 boss golem chase you relentlessly. Its charge is wide, so dodge far to the side.	Босса-голема на 3-м этаже я сделал так, чтобы он упорно преследовал вас. Его рывок широкий, так что уклоняйтесь далеко в сторону.
+If the boss golem crashes head-on into a wall, it staggers for a moment. That's your chance to strike back.	Если босс-голем врежется в стену лбом, он ненадолго пошатнётся. Это ваш шанс контратаковать.
+When the boss golem drops below half health, the statues in the room awaken. Be ready for it.	Когда здоровье босса-голема опустится ниже половины, статуи в комнате оживут. Будь готов.
+Floor 4's desert is the land of the lizards. Beyond it, a giant dragon is waiting.	Пустыня четвёртого этажа — земля ящеров. За ней тебя ждёт огромный дракон.
+I lost to my own monsters quite a lot while testing. Don't be too discouraged.	Я и сам частенько проигрывал собственным монстрам. Не расстраивайся, если не получается с первого раза.
+
+# DEV Hyeongwoo (Village Chief) town talk lines
+Welcome. I'm Hyeongwoo, the chief of this village. Stop by before heading down to a new floor or when the monsters give you trouble. Even the stories I've heard may help.	Добро пожаловать. Я Хёну, староста деревни. Заходи перед спуском на новый этаж или если монстры доставят хлопоты.
+The dungeon changes shape every time you enter. Trying to memorize the way is no use, so give it up.	Подземелье меняется при каждом входе. Запоминать путь бесполезно.
+When a monster marks red tiles on the floor, it means it will strike there next turn. Dodge or endure, the choice is yours.	Если монстр отмечает на полу красные клетки, значит, на следующем ходу он ударит туда. Уклониться или выдержать — решать тебе.
+Be careful when you see "!!" over a monster's head. It means it is preparing a big attack.	Будь осторожен, если над монстром появились «!!». Он готовит сильную атаку.
+Watch out for spike traps and poison gas. I hear monsters get caught in them too, so used well, they can be on your side.	Остерегайся шипастых ловушек и ядовитого газа. Монстры тоже попадаются в них — используй это.
+You can't see past the corner of a wall. If you can't see the monsters, they can't see you either, so make good use of corners.	За угол стены не видно. Если ты не видишь монстров, то и они не видят тебя, так что пользуйся углами с умом.
+They say you shouldn't underestimate the slimes in the Slime Forest just because they're small. A giant slime is said to live deep in that forest.	Не недооценивай маленьких слаймов. Говорят, в глубине Леса слаймов живёт огромный слайм.
+Some goblins charge at you. They say a direct hit leaves you frozen stiff for a while.	Некоторые гоблины бросаются в атаку с разбега. Говорят, от прямого удара тело ненадолго цепенеет.
+The skeletons on the second floor are led by a necromancer. Some of them shoot arrows, so don't feel safe just because you keep your distance.	Скелетами второго этажа командует некромант. Среди них есть лучники, так что не расслабляйся на расстоянии.
+They say the floor of the Golem Ruins on the third floor is frozen. Hide behind a pillar and you can avoid attacks from afar.	Говорят, пол Руин големов покрыт льдом. Спрячься за колонной, чтобы избежать дальних атак.
+If you meet a golem with spikes on its back, get out of the warned spot at once. Spikes rain down all around it.	Если встретишь голема с шипами на спине, сразу уходи с отмеченного места. Вокруг него обрушиваются шипы.
+I hear some golems raise stone blades from the ground. The blades spread out in three lines, so don't stand in front of them.	Говорят, некоторые големы поднимают каменные клинки из земли. Они расходятся по трём линиям. Не стой перед ними.
+I've also heard of a golem that shoots beams of light from its eyes. Best not to stand in a straight line with it.	Слышал я о големе, пускающем лучи света из глаз. Лучше не стой с ним на одной линии.
+The stone golem, master of the ruins, follows you relentlessly. Its charge is wide, so dodge far to the side.	Каменный голем, хозяин руин, упорно преследует. Его рывок широкий, так что уклоняйся далеко в сторону.
+If that golem crashes head-on into a wall, it staggers for a moment. That's your chance to strike back.	Если этот голем врежется в стену лбом, он ненадолго пошатнётся. Это твой шанс контратаковать.
+They say that when the stone golem falls below half its health, the statues in the boss room awaken.	Когда здоровье каменного голема падает ниже половины, статуи в комнате оживают.
+The desert on the fourth floor is the land of the lizards. They say they roam in packs, armed with spears, swords and tridents.	Пустыня четвёртого этажа — земля ящеров. Они бродят стаями с копьями, мечами и трезубцами.
+There's a rumor that a giant dragon lives beyond the desert. If you could defeat it, the village could finally breathe easy.	Говорят, за пустыней живёт огромный дракон. Если одолеешь его, деревня вздохнёт спокойно.
+The stories from returning adventurers always differ a little. Natural enough, since the dungeon changes every time.	Рассказы вернувшихся искателей приключений различаются. Неудивительно — подземелье каждый раз меняется.
+
+# Showcase blacksmith talk
+I opened a chest in the dungeon and it was empty. I closed it again. The next person deserves to get their hopes up too.	Открыл сундук в подземелье, а он оказался пустым. Закрыл обратно. Пусть следующий искатель приключений тоже сначала обрадуется.
+I asked Taehoon to knock just one gold off the price. He kicked me out of the shop.	Попросил Тхэхуна сделать скидку всего на одну золотую монету, а он выгнал меня из магазина.
+If the elder asks whether you have a minute, say no. One minute for him means one boss.	Если староста спросит, есть ли у тебя минутка, скажи, что нет. Одна его минутка — это целый босс.
+Slime Lord Hunt	Охота на Лорда слаймов
+Defeat the Slime Lord in the Slime Forest, then report to the village chief.	Победи Лорда слаймов в Лесу слаймов и вернись к старосте.
+Defeat the Slime Lord	Победи Лорда слаймов
+Monsters have different sight ranges and may see you first. Use walls and corners to hide.	Даже если ты не видишь монстра, он может заметить тебя первым. Используй стены и углы, чтобы скрываться.
+The Floor 3 boss golem pursues you relentlessly. Its charge is three tiles wide, so move well to the side.	Босс-голем упорно преследует тебя. Ширина его рывка — три клетки. Отходи подальше в сторону.
+If the boss golem crashes into a wall during its charge, it loses one turn. Use that chance to strike.	Если босс-голем во время рывка врежется в стену, он пропустит один ход. Воспользуйся этим, чтобы атаковать.
+Red tiles warn you of an upcoming attack. Move away from the marked area.	Красные клетки предупреждают о предстоящей атаке. Уйди из отмеченной области.
+Press J outside combat to check your quests and progress.	Нажми J вне боя, чтобы посмотреть задания и их прогресс.
+Goblins try to surround the player. I designed them that way on purpose.	Гоблины стараются окружить игрока. Я специально так сделал.
+Early on, our generator sometimes created rooms with no way out.	В ранних версиях генератор иногда создавал комнаты, из которых невозможно было выйти.
+Before engaging, find a route to retreat. Some enemies wait for the right moment to attack.	Перед боем найди путь для отступления. Некоторые противники ждут удобного момента для атаки.
+Be careful with reforging. We're making an RPG, not a casino. We don't need trouble with Korean law.	С перековкой осторожнее. Мы всё-таки делаем RPG, а не казино. Не хватало ещё проблем с корейскими законами.
+I built the reforging system and then spent all my gold on it.	Я создал систему перековки, а потом сам потратил на неё всё своё золото.
+Perfect quality has a 5% chance. Don't ask how much gold I spent to get it.	Шанс получить идеальную экипировку — 5%. Не спрашивай, сколько золота я потратил.
+Cursed Perfection also has a 5% chance. Maximum bonuses and maximum penalties: perfectly balanced suffering.	Проклятое совершенство тоже выпадает с шансом 5%. Максимальные бонусы с максимальным штрафом — идеальный баланс страданий.
+Fully Cursed quality has a 2% chance. Sometimes getting nothing is better.	Полностью проклятая экипировка выпадает с шансом 2%. Иногда лучше вообще ничего не получить.
+Bonus stats depend on the item type. Block chance and block reduction are only found on shields.	Дополнительные характеристики зависят от типа предмета. Шанс и эффективность блока встречаются только на щитах.
+Equipment material affects its bonus stats.	Материал экипировки влияет на её дополнительные характеристики.
+An expensive item is not necessarily better. Always compare its stats.	Дорогой предмет не обязательно лучше дешёвого. Всегда сравнивай характеристики.
+Reforging changes bonus stats, not the item's base properties.	Перековка изменяет дополнительные характеристики предмета, а не его базовые свойства.
+A good shield sometimes saves more health than a whole stock of potions.	Хороший щит иногда спасает больше здоровья, чем целый запас зелий.
+You can switch weapons during an adventure. You don't need to use one sword all the way to the dragon.	Оружие можно менять прямо во время приключения. Необязательно пользоваться одним мечом до самого дракона.
+Sometimes the hardest part is realizing you already have enough damage.	Иногда самое сложное — понять, что урона у тебя уже достаточно.
+Monsters sometimes drop ore. The chance is usually higher in more dangerous dungeons.	С монстров иногда выпадает руда. Чем опаснее подземелье, тем выше обычно шанс её добыть.
+Raven has a 25% higher chance of finding ore. He knows how to make money.	Рейвен добывает руду на 25% чаще остальных. Вот уж кто знает, как заработать.
+Bring me your ore. Just don't expect me to work for free.	Приноси мне руду. Только не рассчитывай, что я буду работать бесплатно.
+Red tiles warn of an upcoming attack. Get out of the marked area.	Красные клетки предупреждают о предстоящей атаке. Уйди из отмеченной области.
+Monsters have different sight ranges. They may spot you before you see them, so hide behind walls and corners.	У монстров разная дальность зрения. Они могут заметить тебя первыми, поэтому используй стены и углы.
+Some goblins charge at you. A direct hit stuns you for one turn.	Некоторые гоблины бросаются на тебя с разбега. Прямое попадание оглушит тебя на один ход.
+If you meet a spiked golem, leave the marked area. Its spikes cover a 3 by 3 area.	Если шипастый голем готовит атаку, уйди из отмеченной области. Шипы накроют зону 3×3.
+The stone golem follows you relentlessly. Its charge is three tiles wide, so move well to the side.	Каменный голем упорно преследует тебя. Его рывок шириной три клетки — отходи подальше в сторону.
+If that golem crashes into a wall during its charge, it loses one turn. That's your chance to strike.	Если голем во время рывка врежется в стену, он пропустит один ход. Воспользуйся этим, чтобы атаковать.
+Press J when you're out of combat to check your quests.	Нажми J вне боя, чтобы посмотреть свои задания.
+I have five quests for you. Complete them in any order. Accept them before you enter a dungeon.	У меня пять заданий. Выполняй их в любом порядке. Возьми их до похода в подземелье.
+All five quests are complete. Thank you for your help!	Все пять заданий выполнены. Спасибо за помощь!
+Well done! Here is your reward.	Отличная работа! Забирай награду.
+Accept quests	Получить задания
+Complete this quest and return to me.	Выполни задание и возвращайся ко мне.
+All done!	Всё выполнено!
+Unable to accept this quest.	Не удалось принять задание.
+Open map	Открыть карту
+Village	Деревня
+Village Chief	Староста
+Goblin Shaman	Гоблин-шаман
+Quest	Задание
+Quest Journal	Журнал заданий

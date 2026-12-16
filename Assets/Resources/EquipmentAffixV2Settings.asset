@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f14e1d26ebb8554e87a00002b0d97cc, type: 3}
+  m_Name: EquipmentAffixV2Settings
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentAffixV2Settings
+  counts: 01000000010000000200000002000000020000000200000002000000i
+  reforgePercent: 05000000080000000a0000000c0000000f0000001400000019000000i
+  reforgeRoundUp: 01000000010000000a0000000a0000000a0000003200000032000000i
+  minimumCost: 5
+  fallbackPrice: 100
+  bronzeWeights: 02000000050000000f0000001900000019000000120000000500000005000000i
+  silverWeights: 02000000050000000f0000001900000019000000120000000500000005000000i
+  upperWeights: 02000000050000000f0000001900000019000000120000000500000005000000i
+  commonMixedChance: 50
+  limits:
+  - kind: 0
+    positive: 01000000010000000100000002000000020000000200000003000000i
+    negative: 01000000020000000200000003000000040000000500000005000000i
+    armorPercent: 100
+    totalPositiveCap: 5
+  - kind: 1
+    positive: 02000000040000000500000006000000080000000a0000000f000000i
+    negative: 
+    armorPercent: 60
+    totalPositiveCap: 30
+  - kind: 2
+    positive: 0200000003000000040000000500000007000000090000000c000000i
+    negative: 
+    armorPercent: 50
+    totalPositiveCap: 25
+  - kind: 7
+    positive: 06000000090000000c0000000f00000014000000180000001e000000i
+    negative: 
+    armorPercent: 100
+    totalPositiveCap: 60
+  - kind: 3
+    positive: 0200000003000000040000000500000007000000090000000c000000i
+    negative: 
+    armorPercent: 60
+    totalPositiveCap: 25
+  - kind: 4
+    positive: 01000000020000000300000004000000050000000600000007000000i
+    negative: 
+    armorPercent: 100
+    totalPositiveCap: 0
+  - kind: 5
+    positive: 030000000400000006000000080000000a0000000c0000000f000000i
+    negative: 
+    armorPercent: 100
+    totalPositiveCap: 30
+  - kind: 8
+    positive: 0400000006000000080000000a0000000d0000001000000014000000i
+    negative: 
+    armorPercent: 100
+    totalPositiveCap: 40
+  - kind: 6
+    positive: 0400000006000000080000000a0000000d0000001000000014000000i
+    negative: 
+    armorPercent: 50
+    totalPositiveCap: 40
+  - kind: 9
+    positive: 0200000003000000040000000500000006000000080000000a000000i
+    negative: 0200000003000000040000000500000006000000080000000a000000i
+    armorPercent: 100
+    totalPositiveCap: 10
+  - kind: 10
+    positive: 0400000006000000080000000a0000000e0000001200000018000000i
+    negative: 
+    armorPercent: 100
+    totalPositiveCap: 30
+  - kind: 11
+    positive: 0400000006000000080000000a0000000e0000001200000018000000i
+    negative: 
+    armorPercent: 100
+    totalPositiveCap: 30
+  - kind: 12
+    positive: 03000000040000000500000006000000080000000a0000000f000000i
+    negative: 03000000040000000500000006000000080000000a0000000f000000i
+    armorPercent: 100
+    totalPositiveCap: 15
+  strengths:
+  - quality: 0
+    positiveMin: 0
+    positiveMax: 0
+    negativeMin: 100
+    negativeMax: 100
+  - quality: 1
+    positiveMin: 0
+    positiveMax: 0
+    negativeMin: 40
+    negativeMax: 80
+  - quality: 2
+    positiveMin: 10
+    positiveMax: 30
+    negativeMin: 50
+    negativeMax: 80
+  - quality: 3
+    positiveMin: 20
+    positiveMax: 50
+    negativeMin: 10
+    negativeMax: 30
+  - quality: 4
+    positiveMin: 50
+    positiveMax: 75
+    negativeMin: 0
+    negativeMax: 0
+  - quality: 5
+    positiveMin: 80
+    positiveMax: 95
+    negativeMin: 0
+    negativeMax: 0
+  - quality: 6
+    positiveMin: 100
+    positiveMax: 100
+    negativeMin: 100
+    negativeMax: 100
+  - quality: 7
+    positiveMin: 100
+    positiveMax: 100
+    negativeMin: 0
+    negativeMax: 0
+  profiles:
+  - profile: 0
+    positiveKinds: 0100000002000000070000000800000005000000i
+  - profile: 1
+    positiveKinds: 01000000020000000700000006000000i
+  - profile: 2
+    positiveKinds: 0400000003000000010000000200000006000000i
+  - profile: 3
+    positiveKinds: 04000000090000000c0000000000000003000000i
+  - profile: 4
+    positiveKinds: 060000000200000007000000i
+  - profile: 5
+    positiveKinds: 01000000080000000200000005000000i
+  - profile: 6
+    positiveKinds: 08000000020000000700000005000000i
+  - profile: 7
+    positiveKinds: 0000000002000000070000000800000006000000i
+  - profile: 8
+    positiveKinds: 000000000a0000000b0000000100000003000000i

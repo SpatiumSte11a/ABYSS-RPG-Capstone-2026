@@ -1,0 +1,930 @@
+# ABYSS character, shop and reforge UI
+re:Physical\ attack  ([+\-]?[\d.]+%?|—)	Физическая атака  $1
+re:Magic\ attack  ([+\-]?[\d.]+%?|—)	Магическая атака  $1
+re:Magic\ power  ([+\-]?[\d.]+%?|—)	Магическая сила  $1
+re:Accuracy  ([+\-]?[\d.]+%?|—)	Точность  $1
+re:Evasion  ([+\-]?[\d.]+%?|—)	Уклонение  $1
+re:Critical\ chance  ([+\-]?[\d.]+%?|—)	Шанс крита  $1
+re:Critical\ damage  ([+\-]?[\d.]+%?|—)	Критический урон  $1
+re:Armor  ([+\-]?[\d.]+%?|—)	Броня  $1
+re:Block\ chance  ([+\-]?[\d.]+%?|—)	Шанс блока  $1
+re:Block\ absorption  ([+\-]?[\d.]+%?|—)	Поглощение блока  $1
+re:Magic\ resistance  ([+\-]?[\d.]+%?|—)	Магическое сопротивление  $1
+re:Armor\ penetration  ([+\-]?[\d.]+%?|—)	Пробитие брони  $1
+re:Magic\ penetration  ([+\-]?[\d.]+%?|—)	Магическое пробитие  $1
+re:Attack\ range  ([+\-]?[\d.]+%?|—)	Дальность атаки  $1
+re:MP\ cost\ reduction  ([+\-]?[\d.]+%?|—)	Снижение затрат MP  $1
+re:Cooldown\ reduction  ([+\-]?[\d.]+%?|—)	Снижение перезарядки  $1
+Physical attack power, blocking and critical damage.	Физическая атака, блок и критический урон.
+Health, mana and magic resistance.	Здоровье, мана и магическое сопротивление.
+Magic power, magic penetration and skill costs.	Магическая сила, магическое пробитие, затраты и перезарядка навыков.
+re:\+([\d.]+)% block chance \(with an active weapon\)	+$1% к шансу блока (с активным оружием)
+re:\+([\d.]+)% critical damage	+$1% к критическому урону
+re:\+([\d.]+)% magic penetration	+$1% к магическому пробитию
+re:-([\d.]+)% skill MP cost	-$1% к затратам MP навыков
+re:-([\d.]+)% skill cooldown	-$1% к перезарядке навыков
+re:\+([\d.]+) max HP	+$1 к максимальному ОЗ
+re:\+([\d.]+) max MP	+$1 к максимальному ОМ
+re:\+([\d.]+)% magic resistance	+$1% к магическому сопротивлению
+re:\+([\d.]+)% basic attack damage \(non-magic weapons\)	+$1% к урону обычной атаки (кроме магического оружия)
+re:\+([\d.]+)% dodge	+$1% к уклонению
+re:\+([\d.]+)% critical chance	+$1% к шансу крита
+re:\+([\d.]+)% magic power \(magic weapon attacks\)	+$1% к магической силе (атаки магическим оружием)
+re:\+([\d.]+)% accuracy \(over 100% lowers enemy dodge\)	+$1% к точности (свыше 100% снижает уклонение врага)
+re:\+([\d.]+)% armor penetration \(non-magic attacks\)	+$1% к пробитию брони (немагические атаки)
+re:\+([\d.]+) vision range	+$1 к радиусу обзора
+re:\+([\d.]+) basic attack range \(ranged and magic weapons\)	+$1 к дальности обычной атаки (дальнобойное и магическое оружие)
+SCROLLS	СВИТКИ
+MATERIALS	МАТЕРИАЛЫ
+BUY	КУПИТЬ
+SELL	ПРОДАТЬ
+No priced items to sell in this category.	В этой категории нет предметов, доступных для продажи.
+No items in this category.	В этой категории нет предметов.
+Select an item.	Выберите предмет.
+Select an item and quantity, then SELL.	Выберите предмет и количество, затем нажмите «ПРОДАТЬ».
+Double-click an item or select it and press BUY.	Дважды щёлкните по предмету или выберите его и нажмите «КУПИТЬ».
+re:YOUR GOLD  (\d+)	ВАШЕ ЗОЛОТО  $1
+re:PRICE  (\d+) G	ЦЕНА  $1 зол.
+re:SELL  (\d+) G	ПРОДАТЬ  $1 зол.
+re:SELL \(70%\)  (\d+) G	ПРОДАТЬ (70%)  $1 зол.
+re:OWNED  (\d+)	В СУМКЕ  $1
+re:Bought (.+)\.	Куплено: $1.
+Not enough gold.	Недостаточно золота.
+Your bag is full.	Сумка заполнена.
+Reforge Equipment	Перековка
+Reforge equipment	Перековать
+Drag equipment here, or right-click it in your inventory.	Перетащите сюда снаряжение или нажмите на него правой кнопкой в сумке.
+This item cannot be reforged.	Этот предмет нельзя перековать.
+REFORGE	ПЕРЕКОВАТЬ
+Before	До перековки
+re:REFORGE  \((\d+) G\)	ПЕРЕКОВАТЬ ($1 зол.)
+re:Cost  (\d+) G	Цена  $1 зол.
+re:Gold  (\d+) G	Золото  $1
+re:(.+)  \(Equipped\)	$1  (Экипировано)
+re:(.+)  x(\d+)	$1  x$2
+# Меню, HUD и окна (English<TAB>Русский). Строки только из заглавных букв ищутся без учёта регистра.
+# Стиль: кнопки и заголовки — коротко, подсказки и уведомления — на «вы».
+
+# Главное меню
+START GAME	НОВАЯ ИГРА
+LOAD GAME	ЗАГРУЗИТЬ
+SETTINGS	НАСТРОЙКИ
+QUIT	ВЫХОД
+BACK	НАЗАД
+CONTINUE	ПРОДОЛЖИТЬ
+SAVE GAME	СОХРАНИТЬ
+EXIT	ВЫЙТИ
+MAIN MENU	ГЛАВНОЕ МЕНЮ
+RETRY	ЕЩЁ РАЗ
+YES	ДА
+NO	НЕТ
+OVERWRITE	ПЕРЕЗАПИСАТЬ
+CANCEL	ОТМЕНА
+APPLY	ПРИМЕНИТЬ
+LOG	ЖУРНАЛ
+D E S C E N D   I N T O   T H E   A B Y S S	С П У С Т И С Ь   В   Б Е З Д Н У
+ARROWS  MOVE     ENTER  SELECT     ESC  BACK	СТРЕЛКИ  ВЫБОР     ENTER  ОК     ESC  НАЗАД
+FAREWELL, ADVENTURER	ДО ВСТРЕЧИ, ИСКАТЕЛЬ ПРИКЛЮЧЕНИЙ
+YOUR STORY BEGINS...	ВАША ИСТОРИЯ НАЧИНАЕТСЯ...
+ENTERING TOWN...	ПУТЬ В ГОРОД...
+CLASS SELECTION IS NOT CONFIGURED.	ВЫБОР КЛАССА НЕ НАСТРОЕН.
+CHOOSE AN ADVENTURE TO CONTINUE	ВЫБЕРИТЕ ПРИКЛЮЧЕНИЕ
+NO SAVED ADVENTURES YET	СОХРАНЁННЫХ ПРИКЛЮЧЕНИЙ ПОКА НЕТ
+CHOOSE A SLOT TO SAVE	ВЫБЕРИТЕ ЯЧЕЙКУ ДЛЯ СОХРАНЕНИЯ
+EMPTY	ПУСТО
+DAMAGED SAVE	ФАЙЛ ПОВРЕЖДЁН
+UNSAVED PROGRESS WILL BE LOST.	НЕСОХРАНЁННЫЙ ПРОГРЕСС БУДЕТ ПОТЕРЯН.
+EXIT TO MAIN MENU?	ВЫЙТИ В ГЛАВНОЕ МЕНЮ?
+OVERWRITE SLOT?	ПЕРЕЗАПИСАТЬ ЯЧЕЙКУ?
+re:OVERWRITE SLOT (\d+)\?	ПЕРЕЗАПИСАТЬ ЯЧЕЙКУ $1?
+re:SAVED TO SLOT (\d+)	СОХРАНЕНО В ЯЧЕЙКУ $1
+re:SLOT (\d+)	ЯЧЕЙКА $1
+re:LOADING SLOT (\d+)\.\.\.	ЗАГРУЗКА ЯЧЕЙКИ $1...
+re:SAVE FAILED: (.+)	ОШИБКА СОХРАНЕНИЯ: $1
+re:'(.+)' is missing from the build scene list\.	Сцены «$1» нет в списке сборки.
+MAIN MENU SCENE NOT FOUND	СЦЕНА ГЛАВНОГО МЕНЮ НЕ НАЙДЕНА
+YOU DIED	ВЫ ПОГИБЛИ
+v1.0	v1.0
+RPG	RPG
+
+# Настройки
+MASTER VOLUME	ГРОМКОСТЬ
+MUSIC VOLUME	МУЗЫКА
+SOUND EFFECTS	ЗВУКИ
+FULLSCREEN	ПОЛНЫЙ ЭКРАН
+VSYNC	ВЕРТ. СИНХР.
+LANGUAGE	ЯЗЫК (LANGUAGE)
+CONTROLS	УПРАВЛЕНИЕ
+
+# Выбор класса
+CHOOSE YOUR CLASS	ВЫБЕРИТЕ КЛАСС
+BEGIN ADVENTURE	НАЧАТЬ ПРИКЛЮЧЕНИЕ
+Your origin sets your look, starting weapon and attributes.	Класс определяет внешность, стартовое оружие и характеристики.
+STARTING WEAPON	СТАРТОВОЕ ОРУЖИЕ
+STARTING ATTRIBUTES	СТАРТОВЫЕ ХАРАКТЕРИСТИКИ
+SIGNATURE SKILLS	ФИРМЕННЫЕ НАВЫКИ
+PLAYSTYLE	СТИЛЬ ИГРЫ
+NO CLASS DATA	НЕТ ДАННЫХ О КЛАССЕ
+CLASS DATA IS INCOMPLETE	ДАННЫЕ О КЛАССЕ НЕПОЛНЫЕ
+NO WEAPON	БЕЗ ОРУЖИЯ
+re:DMG (\d+)   RANGE (\d+)   \+(\d+) (STR|AGI|VIT|WIS|PER)	УРОН $1   ДАЛЬН. $2   $4 +$3
+re:DMG (\d+)   RANGE (\d+)	УРОН $1   ДАЛЬН. $2
+WARRIOR	ВОИН
+ARCHER	ЛУЧНИК
+MAGE	МАГ
+ROGUE	РАЗБОЙНИК
+
+# Характеристики
+STR	СИЛ
+AGI	ЛОВ
+VIT	ВЫН
+WIS	МДР
+PER	ВОС
+STRENGTH	СИЛА
+AGILITY	ЛОВКОСТЬ
+VITALITY	ВЫНОСЛИВОСТЬ
+WISDOM	МУДРОСТЬ
+PERCEPTION	ВОСПРИЯТИЕ
+ATTRIBUTES	ХАРАКТЕРИСТИКИ
+ABILITIES	НАВЫКИ
+
+# HUD
+I  Bag	I  Сумка
+J  Quest	J  Задания
+C  Stats	C  Персонаж
+O  Gear	O  Снаряж.
+Skills	Навыки
+Skip Turn	Пропуск хода
+Skip Turn [SPACE]	Пропуск хода [SPACE]
+Inventory [I]	Сумка [I]
+Quests [J]	Задания [J]
+Stats [C]	Персонаж [C]
+Skills [K]	Навыки [K]
+Game Menu [Esc]	Меню [Esc]
+Menu	Меню
+re:HP  (\d+) / (\d+)	ОЗ  $1 / $2
+re:HP (\d+) / (\d+)	ОЗ $1 / $2
+re:MP  (\d+) / (\d+)	ОМ  $1 / $2
+HP -- / --	ОЗ -- / --
+MP  -- / --	ОМ  -- / --
+re:LV\. (\d+)	Ур. $1
+LV. --	Ур. --
++ Assign	+ Назначить
+re:Level Up!  LV\. (\d+)	Новый уровень!  Ур. $1
+LEVEL UP!	НОВЫЙ УРОВЕНЬ!
+Stop	Стоп
+Turn skipped.	Ход пропущен.
+COMBAT  -  YOUR TURN	БОЙ  -  ВАШ ХОД
+COMBAT  -  ENEMY TURN	БОЙ  -  ХОД ВРАГА
+Combat started!	Бой начался!
+Combat ended.	Бой окончен.
+Unit Info	Сведения о враге
+Hold Left Alt	Удерживайте левый Alt
+re:Hotbar preset (\d+)	Набор панели $1
+re:ASSIGN SLOT (\d+)	НАЗНАЧИТЬ В ЯЧЕЙКУ $1
+ASSIGN SLOT	НАЗНАЧИТЬ В ЯЧЕЙКУ
+Choose a skill. Right-click any hotbar slot to change it.	Выберите навык. Щёлкните правой кнопкой по ячейке панели, чтобы заменить его.
+CLEAR SLOT	ОЧИСТИТЬ ЯЧЕЙКУ
+Right-click a slot to assign a skill	Щёлкните правой кнопкой по ячейке, чтобы назначить навык
+Choose hotbar slot 1-9. ESC to cancel.	Выберите ячейку панели 1–9. ESC — отмена.
+re:(.+) assigned to slot (\d+)\.	«$1» назначен в ячейку $2.
+re:(.+) is on cooldown\.	«$1» ещё перезаряжается.
+
+# Управление (слева в меню игры)
+Move	Движение
+Attack	Атака
+Move Camera	Камера
+Stop Moving	Остановиться
+Windows	Окна
+WASD / Left Click	WASD / левый щелчок
+Right Click (next to enemy)	Правый щелчок (рядом с врагом)
+Arrows / Middle Drag	Стрелки / зажатое колесо
+I   J   C   K	I   J   C   K
+1 - 9	1 - 9
+Space	Space
+Esc	Esc
+Skill	Навык
+Debug	Отладка
+F8 Fog   F9 New Map	F8 Туман   F9 Новая карта
+
+# Сумка
+INVENTORY	СУМКА
+EQUIPMENT	СНАРЯЖЕНИЕ
+WEAPON	ОРУЖИЕ
+OFF-HAND	ВТОРАЯ РУКА
+ARMOR	ДОСПЕХ
+HELMET	ШЛЕМ
+BOOTS	САПОГИ
+RING 1	КОЛЬЦО 1
+RING 2	КОЛЬЦО 2
+NECKLACE	ОЖЕРЕЛЬЕ
+Item	Предмет
+Item details	О предмете
+Select an item	Выберите предмет
+EQUIP	НАДЕТЬ
+USE	ИСПОЛЬЗОВАТЬ
+DISCARD	ВЫБРОСИТЬ
+re:GOLD  (\d+)	ЗОЛОТО  $1
+re:(\d+) / (\d+) slots used	Занято ячеек: $1 / $2
+re:(.+) used	Использовано: $1
+re:(.+) equipped	Надето: $1
+re:(.+) unequipped	Снято: $1
+re:(.+) x(\d+) discarded	Выброшено: $1 x$2
+re:(.+) x(\d+) acquired	Получено: $1 x$2
+re:Received (.+) x(\d+)	Получено: $1 x$2
+re:Received (.+)	Получено: $1
+re:Found (\d+) Gold!	Найдено золото: $1!
+re:Found (.+)	Найдено: $1!
+re:\+(\d+) Gold	+$1 золота
+re:\+(\d+) XP	+$1 опыта
+Item is unavailable.	Этот предмет сейчас недоступен.
+HP / MP is already full.	ОЗ и ОМ уже полны.
+HP is already full.	ОЗ уже полны.
+Cannot equip this item.	Этот предмет нельзя надеть.
+Equipment data is missing.	Нет данных о снаряжении.
+This item does not fit this equipment slot.	Этот предмет не подходит для этой ячейки.
+Already equipped.	Уже надето.
+Inventory is full.	Сумка заполнена.
+Your bag is full!	Сумка заполнена!
+Not enough inventory space.	В сумке не хватает места.
+No reserve weapon in the off-hand slot.	Во второй руке нет запасного оружия.
+Quest items cannot be discarded.	Предметы заданий нельзя выбросить.
+Wait until movement and the current turn finish.	Дождитесь окончания движения и текущего хода.
+Stop moving before opening this window.	Остановитесь, чтобы открыть это окно.
+Stop moving before saving.	Остановитесь, чтобы сохраниться.
+Wait for your turn.	Дождитесь своего хода.
+Cannot save during combat.	Во время боя сохраняться нельзя.
+Cannot save after death.	После гибели сохраняться нельзя.
+Player data is still loading.	Данные персонажа ещё загружаются.
+Finish the current skill first.	Сначала завершите текущий навык.
+No player to save.	Нет персонажа для сохранения.
+Replaces reserve weapon	Заменит запасное оружие
+Reserve: no bonuses until swapped with R	Запасное: бонусы действуют только после смены на R
+No stat change	Характеристики не изменятся
+re:Ring1 vs (.+)	Сравнение (кольцо 1): $1
+re:Ring2 vs (.+)	Сравнение (кольцо 2): $1
+re:vs (.+)	Сравнение: $1
+Empty slot	Пустая ячейка
+
+# Окно персонажа
+CHARACTER	ПЕРСОНАЖ
+re:Level  (\d+)	Уровень  $1
+Level  —	Уровень  —
+re:XP  (\d+) / (\d+)	Опыт  $1 / $2
+XP  MAX	Опыт  МАКС.
+XP  -- / --	Опыт  -- / --
+re:Skill Point: (.+)	Очки навыков: $1
+Stat Point:	Очки характеристик:
+Name  —	Имя  —
+Class  —	Класс  —
+re:Class  (.+)	Класс  $1
+re:ATTACK  (.+)	АТАКА  $1
+re:ACCURACY  (.+)	МЕТКОСТЬ  $1
+re:DODGE  (.+)	УКЛОНЕНИЕ  $1
+re:CRIT  (.+)	КРИТ  $1
+re:ARMOR  (.+)	БРОНЯ  $1
+re:BLOCK  (.+)	БЛОК  $1
+re:RANGE  (.+)	ДАЛЬНОСТЬ  $1
+re:WEAPON  (.+)	ОРУЖИЕ  $1
+re:OFF-HAND  (.+)	ВТОРАЯ РУКА  $1
+re:BODY  (.+)	ТЕЛО  $1
+re:MAX HP +(.+)	МАКС. ОЗ  $1
+re:ATTACK +(.+)	АТАКА  $1
+re:DEFENSE +(.+)	ЗАЩИТА  $1
+MAX HP          --	МАКС. ОЗ          --
+ATTACK          --	АТАКА          --
+DEFENSE         --	ЗАЩИТА         --
+ACCURACY	МЕТКОСТЬ
+
+# Задания
+QUESTS	ЗАДАНИЯ
+JOURNAL	ЖУРНАЛ ЗАДАНИЙ
+OBJECTIVES	ЦЕЛИ
+REWARDS	НАГРАДЫ
+COMPLETED	ВЫПОЛНЕНО
+CLAIMED	НАГРАДА ПОЛУЧЕНА
+REPORT	НУЖЕН ДОКЛАД
+CLAIM	ЗАБРАТЬ
+CLAIM REWARD	ЗАБРАТЬ НАГРАДУ
+REWARD CLAIMED	НАГРАДА ПОЛУЧЕНА
+Objective	Цель
+Quest name	Название задания
+Quest objectives will appear here.	Здесь появятся цели задания.
+No active quests.	Нет активных заданий.
+No completed quests.	Нет выполненных заданий.
+No quest selected	Задание не выбрано
+No quests tracked.	Нет отслеживаемых заданий.
+Report back	Вернитесь с докладом
+Claim reward [J]	Забрать награду [J]
+Complete all objectives to claim.	Выполните все цели, чтобы получить награду.
+Complete all objectives first.	Сначала выполните все цели.
+Report back to the quest giver.	Доложите тому, кто дал задание.
+Reward already claimed.	Награда уже получена.
+Select a quest.	Выберите задание.
+This quest is not in the quest log.	Этого задания нет в журнале.
+Player progression is missing.	Нет данных о развитии персонажа.
+re:Gold: (\d+)	Золото: $1
+re:XP: (\d+)	Опыт: $1
+re:(\d+) XP	$1 опыта
+re:(\d+) Gold	$1 золота
+re:Reward: (.+)	Награда: $1
+re:New quest: (.+)	Новое задание: $1
+re:Quest complete: (.+)	Задание выполнено: $1
+re:Reward claimed: (.+)	Награда получена: $1
+re:(.+) (\d+)/(\d+)	$1 $2/$3
+None	Нет
+
+# Навыки
+SKILLS	НАВЫКИ
+CATEGORIES	КАТЕГОРИИ
+ACTIVE	АКТИВНЫЕ
+PASSIVE	ПАССИВ
+<size=9>PASSIVE</size>	<size=9>ПАССИВ</size>
+LEARN	ИЗУЧИТЬ
+Select a skill	Выберите навык
+Select a skill.	Выберите навык.
+Click a skill to see how to learn it.	Нажмите на навык, чтобы узнать, как его изучить.
+Drag learned skills to the hotbar.	Перетащите изученные навыки на панель.
+re:(WARRIOR|ARCHER|MAGE|ROGUE)  -  (\d+) SP SPENT	$1  -  ПОТРАЧЕНО ОН: $2
+re:LEARNED  -  replaced by (.+)	ИЗУЧЕНО  -  улучшено до «$1»
+LEARNED  -  drag to the hotbar	ИЗУЧЕНО  -  перетащите на панель
+LEARNED  -  passive	ИЗУЧЕНО  -  пассивный (действует всегда)
+Learned - drag to the hotbar	Изучено - перетащите на панель
+Learned	Изучено
+Ready to learn	Можно изучить
+Click, then LEARN	Нажмите, затем «ИЗУЧИТЬ»
+Other choice taken	Выбран другой вариант
+Locked	Закрыто
+PREVIEW ONLY	ТОЛЬКО ПРОСМОТР
+Player not found	Персонаж не найден
+Already learned.	Навык уже изучен.
+Not enough skill points.	Не хватает очков навыков.
+Not enough MP.	Не хватает ОМ.
+Learn the linked skill first.	Сначала изучите связанный навык.
+Learn one of the listed skills first.	Сначала изучите один из указанных навыков.
+Learn this skill first.	Сначала изучите этот навык.
+Passive skills cannot be used.	Пассивные навыки нельзя использовать вручную.
+Passive skills cannot be assigned.	Пассивные навыки нельзя поместить на панель.
+Preview only: no gameplay effect is connected.	Только просмотр: игровой эффект не подключён.
+Weapon skills are not connected.	Навыки оружия не подключены.
+Skill is unavailable: check MP, cooldown and configuration.	Навык недоступен: проверьте ОМ и перезарядку.
+Skill is not configured.	Навык не настроен.
+re:Requires level (\d+)\.	Нужен уровень $1.
+re:Requires (\d+) SP spent in the (Warrior|Archer|Mage|Rogue) tree \(now (\d+)\)\.	Нужно потратить $1 ОН в ветке «$2» (сейчас $3).
+re:Only one (.+) upgrade: (.+) was chosen\.	Улучшение «$1» можно выбрать только одно: уже выбрано «$2».
+re:(.+) was replaced by (.+)\.	«$1» улучшен до «$2».
+re:(.+): effect is not connected yet\.	«$1»: эффект ещё не подключён.
+re:(.+) learned	Изучено: $1!
+re:Skill Point: (\d+)	Очки навыков: $1
+
+# Лавка
+GENERAL STORE	ЛАВКА
+POTIONS	ЗЕЛЬЯ
+FOOD	ЕДА
+re:(\d+) G	$1 зол.
+Select an item, then BUY to purchase one.	Выберите предмет и нажмите «КУПИТЬ», чтобы купить один.
+No goods available.	Товаров нет.
+X	X
+
+# Сундук
+CHEST INVENTORY	СУНДУК
+CHEST	СУНДУК
+YOUR INVENTORY	ВАША СУМКА
+TAKE ALL	ВЗЯТЬ ВСЁ
+CLOSE  [ESC]	ЗАКРЫТЬ  [ESC]
+ITEM	ПРЕДМЕТ
+Select an item in the chest to take it. Items go to your bag.	Нажмите на предмет в сундуке, чтобы положить его в сумку.
+Click an item to transfer its stack	Нажмите на предмет, чтобы забрать всю стопку
+Your items (view only)	Ваши предметы (только просмотр)
+re:(\d+) stacks  \|  (\d+) items	Стопок: $1  |  Предметов: $2
+Inventory full. Nothing was taken.	Сумка заполнена. Ничего не взято.
+Chest empty or inventory full.	Сундук пуст или сумка заполнена.
+re:Taken: (.+) x(\d+)	Взято: $1 x$2
+re:Stored: (.+) x(\d+)	Убрано: $1 x$2
+re:Taken (\d+) items\. Remaining items stay in the chest\.	Взято предметов: $1. Остальные остались в сундуке.
+re:Collected (\d+) item\(s\)\.	Собрано предметов: $1.
+Close the other window before opening a chest.	Закройте другое окно, чтобы открыть сундук.
+Cannot open chests during combat.	Во время боя сундуки открывать нельзя.
+Chest inventory opened.	Сундук открыт.
+Get next to the chest to open it.	Подойдите к сундуку, чтобы открыть его.
+Box / barrel destroyed.	Ящик разбит.
+re:(.+): (\d+) hit\(s\) remaining	Осталось ударов: $2
+
+# Числа в бою
+DODGE	УКЛОНЕНИЕ
+MISS	ПРОМАХ
+CRITICAL	КРИТ!
+BLOCK	БЛОК
+VICTORY! BOSS DEFEATED!	ПОБЕДА! БОСС ПОВЕРЖЕН!
+VICTORY! Boss defeated!	ПОБЕДА! Босс повержен!
+re:FLOOR CLEARED: \+(\d+) XP	ЭТАЖ ПРОЙДЕН! +$1 опыта
+The passage to Floor 2 is open.	Проход на 2-й этаж открыт.
+Floor 2 stairs and the Town return portal are now open.	Открыты лестница на 2-й этаж и портал в город.
+Floor 3 stairs and the Town return portal are now open.	Открыты лестница на 3-й этаж и портал в город.
+The sealed gate opens. Stairs to Floor 4 and a portal back to Town await.	Запечатанные врата открываются. Вас ждут лестница на 4-й этаж и портал в город.
+Stairs to Floor 4 have opened.	Открылась лестница на 4-й этаж.
+To Town	В город
+Floor 2 Stairs	На 2-й этаж
+Floor 3 Stairs	На 3-й этаж
+Floor 4 Stairs	На 4-й этаж
+ALARM TRAP! Nearby enemies heard the noise (disarmed)	ЛОВУШКА-СИГНАЛ! Враги рядом услышали шум (ловушка обезврежена)
+re:SPIKE TRAP! -(\d+) HP	ШИПЫ! -$1 ОЗ
+re:FIRE TRAP! -(\d+) HP	ОГНЕННАЯ ЛОВУШКА! -$1 ОЗ
+re:POISON GAS! -(\d+) HP	ЯДОВИТЫЙ ГАЗ! -$1 ОЗ
+re:Poison gas! -(\d+) HP	Ядовитый газ! -$1 ОЗ
+The frozen ground holds you in place this turn.	Замёрзшая земля не даёт сдвинуться в этот ход.
+re:Move next to (.+) to talk\.	Подойдите ближе, чтобы поговорить: $1.
+
+# Названия мест
+Town	Город
+Abyss Dungeon	Подземелье Бездны
+Test Dungeon	Тестовое подземелье
+Main Menu	Главное меню
+Prologue	Пролог
+Sandstone Garrison	Песчаный гарнизон
+Hunter's Hollow	Охотничья лощина
+Frostspire Retreat	Обитель Морозного Шпиля
+Shadowvein Mine	Рудник Теневой Жилы
+Floor 1 - Goblin Warrens	Этаж 1 - Гоблинские норы
+
+# Имена NPC и врагов
+Villager	Житель
+NPC NAME	ИМЯ NPC
+Dialogue text	Текст диалога
+Option	Вариант
+Skeleton Sword	Скелет-мечник
+Skeleton Archer	Скелет-лучник
+Skeleton Dual	Скелет-дуэлянт
+Skeleton General	Скелет-генерал
+Necromancer	Некромант
+Slime Small	Малый слизень
+Slime Medium	Слизень
+Slime Hat	Слизень в шляпе
+Slime Sword	Слизень с мечом
+Slime Boss	Король слизней
+Gob1	Гоблин
+Goblin Archer	Гоблин-лучник
+Gob3	Гоблин-щитоносец
+Gob4	Гоблин-налётчик
+Gob5	Гоблин-шаман
+Goblin	Гоблин
+Training Dummy	Тренировочное чучело
+
+# Сортировка сумки
+SORT	СОРТ.
+Bag sorted.	Сумка разобрана.
+
+# Обучение
+TUTORIAL	ОБУЧЕНИЕ
+VIEW  >	ОТКРЫТЬ  >
+<  PREV	<  ПРЕД.
+NEXT  >	ДАЛЕЕ  >
+No tutorials yet.	Подсказок пока нет.
+Tips you see while playing are collected here.	Здесь собираются подсказки, которые вы видели в игре.
+Closed tutorials can be reread in ESC > SETTINGS > TUTORIAL.	Закрытые подсказки можно перечитать в ESC > НАСТРОЙКИ > ОБУЧЕНИЕ.
+
+# Финальный экран и разрушаемые предметы
+VICTORY	ПОБЕДА
+The final threat has fallen.	Последняя угроза повержена.
+Your journey continues beyond this victory.	Но ваш путь на этом не заканчивается.
+re:Reward received: (.+)	Награда получена: $1
+re:(.+)  /  (.+)	$1  /  $2
+Unable to save right now. Please try again.	Сейчас сохранить не удалось. Попробуйте ещё раз.
+re:Barrel destroyed: \+(\d+) Gold\.	Бочка разбита: +$1 золота.
+Barrel destroyed. Nothing found.	Бочка разбита. Ничего не найдено.
+re:Box destroyed: \+1 (.+)\.	Ящик разбит: +1 $1.
+Box destroyed: inventory full; food not collected.	Ящик разбит, но сумка полна: еда не подобрана.
+Box destroyed. Nothing found.	Ящик разбит. Ничего не найдено.
+re:(.+): (\d+) hit\(s\) remaining	Осталось ударов ($1): $2
+# Награда задания: «Health Potion 20 x3»
+re:(.+) x(\d+)	$1 x$2
+# Floor 2 display name
+Floor 2 - Mines of the Dead	Этаж 2 - Копи мёртвых
+
+# Требования снаряжения (подсказка и сообщение при надевании)
+re:Requires BASE (STR|AGI|VIT|WIS|PER)  (\d+)  <color=#FF7A7A>\(Not met\)	Нужно базовое $1 $2  <color=#FF7A7A>(не хватает)
+re:Requires BASE (STR|AGI|VIT|WIS|PER)  (\d+)	Нужно базовое $1 $2
+re:AND BASE (STR|AGI|VIT|WIS|PER)  (\d+)  <color=#FF7A7A>\(Not met\)	и базовое $1 $2  <color=#FF7A7A>(не хватает)
+re:AND BASE (STR|AGI|VIT|WIS|PER)  (\d+)	и базовое $1 $2
+You can't equip this yet.	Пока нельзя надеть: не хватает характеристик.
+re:Requires base (STR|AGI|VIT|WIS|PER) (\d+) \(current (STR|AGI|VIT|WIS|PER) (\d+)\)\.	Чтобы надеть, нужно базовое $1 $2 (сейчас $4).
+re:Requires base (STR|AGI|VIT|WIS|PER) (\d+) and (STR|AGI|VIT|WIS|PER) (\d+) \(current (STR|AGI|VIT|WIS|PER) (\d+), (STR|AGI|VIT|WIS|PER) (\d+)\)\.	Чтобы надеть, нужно базовое $1 $2 и $3 $4 (сейчас $1 $6, $3 $8).
+
+# Подземелье, этаж 4 (пустыня: ящеры и драконы)
+Floor 4 - Lizard & Dragon Desert	Этаж 4 — Пустыня ящеров и драконов
+The stairs to Floor 3 are open.	Лестница на 3-й этаж открыта.
+The stairs to Floor 4 are open.	Лестница на 4-й этаж открыта.
+Floor 4 stairs and the Town return portal are now open.	Открыты лестница на этаж 4 и портал в деревню.
+The dragon has fallen! A portal back to Town is open.	Дракон повержен! Открыт портал в деревню.
+
+# Подземелье, этаж 3 (големы) · переход с этажа 2 на этаж 3
+Floor 3 - Golem Glacier	Этаж 3 — Ледник големов
+The stairs to Floor 3 are open.	Лестница на 3-й этаж открыта.
+re:The stairs to Floor (\d+) are open\.	Лестница на $1-й этаж открыта.
+The statues awaken!	Статуи пробуждаются!
+
+# Этаж 4: комната босса
+BOSS ROOM	КОМНАТА БОССА
+BOSS ROOM! The way back has collapsed. Defeat every monster here to escape.	Комната босса! Путь назад обрушился. Победите всех чудовищ, чтобы выбраться.
+The boss room is cleared! A portal back to Town is open.	Комната босса очищена! Открыт портал в деревню.
+The Lizard Chief's scales turn to stone! Back off!	Чешуя вожака ящеров окаменела! Отступите!
+The Lizard Chief's stone skin crumbles.	Каменная кожа вожака ящеров рассыпалась.
+The dragon breathes in... Get out of the red zone!	Дракон набирает воздух... Уйдите из красной зоны!
+DRAGONS!	ДРАКОНЫ!
+The walls crack open... Dragons burst into the boss room!	Стены трескаются... Драконы врываются в комнату босса!
+LIZARD CHIEF!	ВОЖАК ЯЩЕРОВ!
+The wall crumbles... The Lizard Chief bursts into the boss room!	Стена рушится... Вожак ящеров врывается в комнату босса!
+re:Venom spit! \(poisoned (\d+) turns\)	Ядовитый плевок! (отравление на $1 ход.)
+The Lizard Chief turns to stone and can't be hurt! It calls for help!	Вожак ящеров окаменел и неуязвим! Он зовёт подмогу!
+re:(\d+) lizards answer the Chief's call!	Ящеры откликнулись на зов вожака: $1!
+The dragon breathes in... Get out of the red zone! (It can't be hurt while raining fire)	Дракон набирает воздух... Уйдите из красной зоны! (Пока он льёт огонь, он неуязвим)
+The great dragon gathers an inferno! Run out of the red zone!	Огромный дракон собирает адское пламя! Бегите из красной зоны!
+Engulfed by the inferno!	Вас охватило адское пламя!
+
+# Выбор обучения в новой игре (TutorialChoiceDialog)
+Would you like to play the tutorial?	Пройти обучение?
+The tutorial will be skipped.	Обучение будет пропущено.
+You can read every tutorial anytime in ESC > SETTINGS > TUTORIAL.	Все подсказки можно в любой момент прочитать в ESC > НАСТРОЙКИ > ОБУЧЕНИЕ.
+OK	ОК
+
+# Предупреждение о требованиях снаряжения (EquipRequirementWarning)
+re:(STR|AGI|VIT|WIS|PER) (\d+) or higher is needed to equip!	Чтобы надеть, нужно $1 $2 или больше!
+
+# Подсказка о ловушках на 1-м этаже (DungeonTrapTutorial)
+Watch your step: traps!	Смотрите под ноги: ловушки!
+The dungeon hides 4 kinds of traps. Each one fires once, then it is disarmed.	В подземелье спрятаны ловушки 4 видов. Каждая срабатывает один раз и обезвреживается.
+SPIKE: spikes shoot up and hurt whoever steps on it.	ШИПЫ: из пола выскакивают шипы и ранят того, кто наступил.
+FIRE: a burst of flame deals heavy damage.	ОГОНЬ: вспышка пламени наносит большой урон.
+POISON GAS: a toxic cloud spreads and poisons you for a few turns.	ЯДОВИТЫЙ ГАЗ: облако расползается и отравляет на несколько ходов.
+ALARM: a loud noise calls nearby enemies to you.	СИГНАЛ: громкий шум созывает ближайших врагов.
+Press Q to search for hidden traps around you.	Нажмите Q, чтобы искать спрятанные ловушки вокруг.
+
+# Ящики и сундуки на 1-м этаже (DungeonLootTutorial)
+DUNGEON GUIDE	ГИД ПО ПОДЗЕМЕЛЬЮ
+Break boxes	Разбивайте ящики
+Boxes and barrels can be broken.	Ящики и бочки можно разбить.
+Walk next to the box and RIGHT-CLICK it to smash it.	Подойдите к ящику и щёлкните по нему ПРАВОЙ кнопкой, чтобы разбить.
+Open treasure chests	Открывайте сундуки
+Stand next to the chest and LEFT-CLICK it to open it.	Встаньте рядом с сундуком и щёлкните по нему ЛЕВОЙ кнопкой, чтобы открыть.
+Chests cannot be opened during combat.	Во время боя сундуки открывать нельзя.
+Loot is everywhere	Добыча повсюду
+Chest items stay inside until you take them, so you can come back later.	Предметы остаются в сундуке, пока вы их не заберёте, так что можно вернуться позже.
+Boxes, barrels and chests appear in random places on every floor.	Ящики, бочки и сундуки появляются в случайных местах на каждом этаже.
+Barrels can drop Gold or potions.	Из бочек может выпасть золото или зелья.
+Boxes can drop potions, food or gear.	Из ящиков могут выпасть зелья, еда или снаряжение.
+Chests hold food, potions and sometimes better gear.	В сундуках лежат еда, зелья, а иногда и снаряжение получше.
+Food and potions restore HP and MP, so check every room!	Еда и зелья восстанавливают ОЗ и ОМ, так что осматривайте каждую комнату!
+
+# Ящики, бочки и сундук
+re:Barrel destroyed: \+1 (.+)\.	Бочка разбита: +1 $1.
+Box destroyed: inventory full; loot not collected.	Ящик разбит, но сумка заполнена: добыча не подобрана.
+Barrel destroyed: inventory full; loot not collected.	Бочка разбита, но сумка заполнена: добыча не подобрана.
+Select an item in your bag to see its details.	Выберите предмет в сумке, чтобы увидеть подробности.
+Click chest items to take them; click bag items to store them.	Нажмите на предмет в сундуке, чтобы взять его, или на предмет в сумке, чтобы убрать.
+Click an item to store its stack	Нажмите на предмет, чтобы убрать всю стопку
+Select an item to move its stack between chest and bag.	Выберите предмет, чтобы переложить стопку между сундуком и сумкой.
+Item unavailable. Nothing was stored.	Предмет недоступен. Ничего не убрано.
+
+# Подсказки характеристик (AttributeTooltipText)
+Physical attack power and blocking.	Сила физических атак и блок.
+Evasion and critical hits.	Уклонение и критические удары.
+Health and magic resistance.	Здоровье и сопротивление магии.
+Mana, magic power and skill costs.	Мана, сила магии и стоимость навыков.
+Accuracy, armor penetration and awareness.	Меткость, пробивание брони и внимательность.
+re:Base (\d+)  \|  Gear ([+-]\d+)  \|  Pending \+(\d+)	База $1  |  Снаряжение $2  |  Ожидает +$3
+EVERY POINT ABOVE 10	ЗА КАЖДОЕ ОЧКО СВЫШЕ 10
+re:Counted now: (\d+) \(base \+ gear\)	Сейчас учитывается: $1 (база + снаряжение)
+re:After APPLY: (\d+)	После «ПРИМЕНИТЬ»: $1
+MILESTONES (BASE ONLY)	РУБЕЖИ (ТОЛЬКО БАЗА)
+Gear bonuses never unlock milestones.	Бонусы снаряжения не открывают рубежи.
+re:EARNED  (\d+)	ДОСТИГНУТО  $1
+re:PENDING  (\d+)  \(press APPLY\)	ОЖИДАЕТ  $1  (нажмите «ПРИМЕНИТЬ»)
+re:NEXT  (\d+)  \(base needs (\d+) more\)	СЛЕДУЮЩИЙ  $1  (базе не хватает $2)
+re:LOCKED  (\d+)	ЗАКРЫТО  $1
+re:\+([\d.]+)% block chance \(needs a shield or blocking weapon\)	+$1% к шансу блока (нужен щит или оружие с блоком)
+re:\+([\d.]+) critical multiplier	+$1 к множителю крита
+re:-([\d.]+)% skill MP cost \(rounded, min 1 MP\)	-$1% к расходу ОМ навыков (с округлением, минимум 1 ОМ)
+re:-([\d.]+)% skill cooldown \(whole turns, not targeted weapon skills\)	-$1% к перезарядке навыков (целые ходы, кроме прицельных навыков оружия)
+re:\+([\d.]+) trap detection	+$1 к обнаружению ловушек
+STRENGTH (STR)	СИЛА (СИЛ)
+AGILITY (AGI)	ЛОВКОСТЬ (ЛОВ)
+VITALITY (VIT)	ВЫНОСЛИВОСТЬ (ВЫН)
+WISDOM (WIS)	МУДРОСТЬ (МДР)
+PERCEPTION (PER)	ВОСПРИЯТИЕ (ВОС)
+
+# Магазин
+SELL ALL	ПРОДАТЬ ВСЁ
+
+# Уведомления ловушек (с хвостом о разминировании и облаке)
+re:SPIKE TRAP! -(\d+) HP \(disarmed\)	ЛОВУШКА С ШИПАМИ! -$1 ОЗ (обезврежена)
+re:FIRE TRAP! -(\d+) HP \(disarmed\)	ОГНЕННАЯ ЛОВУШКА! -$1 ОЗ (обезврежена)
+re:POISON GAS! -(\d+) HP \(cloud expanding\)	ЯДОВИТЫЙ ГАЗ! -$1 ОЗ (облако расползается)
+re:Poison: -(\d+) HP \((\d+) turns? left\)	Яд: -$1 ОЗ (осталось ходов: $2)
+re:Poison gas! \(poisoned (\d+) turns\)	Ядовитый газ! (отравление, ходов: $1)
+
+# Задания, сумка, сохранение
+Quest is missing.	Задание не найдено.
+Quest already accepted.	Задание уже принято.
+re:Complete and report (.+) first\.	Сначала выполните и сдайте задание «$1».
+Unable to accept this quest.	Это задание нельзя принять.
+Previous equipment needs an inventory item entry.	Надетого предмета нет в списке предметов, его нельзя заменить.
+Equipment needs an inventory item entry.	Этого снаряжения нет в списке предметов, его нельзя снять.
+Reserve weapon does not meet the equipment requirements, or is missing.	Запасного оружия нет, или для него не хватает характеристик.
+Prop destroyed (no loot profile).	Предмет разбит (добыча для него не задана).
+re:Save failed: (.+)	Не удалось сохранить: $1
+Attribute details	Подробности характеристики
+Compare	Сравнение
+
+# Названия карт
+Floor 4 - Scorched Sands	Этаж 4 - Выжженные пески
+Sound Test	Тест звука
+
+# Разработчики-NPC в городе (DevJesterNpc)
+DEV Pak Denis (Jester)	DEV Пак Денис (шут)
+DEV Jongin (Blacksmith)	DEV Чонин (кузнец)
+Dev Quest Giver	Заказчик-разработчик
+Dev Shopkeeper	Торговец-разработчик
+
+# Случайные бонусы снаряжения · перековка у кузнеца
+re:Random bonus stats x(\d+) when obtained	Случайных бонусов при получении: $1
+Pay the blacksmith to reroll an item's 2 bonus stats.	Заплатите кузнецу, чтобы заново выбрать 2 бонуса предмета.
+Bonus stats	Бонусы
+No equipment	Нет снаряжения
+You have no equipment to reforge.	Нечего перековывать.
+No bonus stats.	Бонусов нет.
+EQUIPPED	НАДЕТО
+re:^(.+)  \(Equipped\)$	$1  (надето)
+Only equipment can be reforged.	Перековать можно только снаряжение.
+
+# Character selection and innate passive presentation
+CHOOSE YOUR CHARACTER	ВЫБОР ПЕРСОНАЖА
+Choose a character. Shape your own path with any weapon or skill.	Выберите героя. Создайте свой путь с любым оружием и навыками.
+Aldric	Альдрик
+Gareth	Гарет
+Elias	Элиас
+Former garrison soldier	Бывший солдат гарнизона
+Woodland hunter	Лесной охотник
+Scholar of magic	Исследователь магии
+Treasure seeker	Искатель сокровищ
+BACKGROUND	ИСТОРИЯ
+CHARACTER PASSIVES	ВРОЖДЁННЫЕ ТАЛАНТЫ
+CHARACTER PASSIVE	ВРОЖДЁННЫЙ ТАЛАНТ
+NO CHARACTER DATA	Нет данных персонажа
+CHARACTER DATA IS INCOMPLETE	Данные персонажа неполны
+Fortitude	Жизненная сила
+One Against All	Один против всех
+Hunter's Instinct	Инстинкт охотника
+Know Your Enemy	Знание врага
+Mana Economy	Круговорот маны
+Alchemy Knowledge	Знание алхимии
+Treasure Instinct	Чутьё на руду
+Merchant's Eye	Торговая хватка
++15% maximum HP.	+15% к максимальному HP.
+Stronger when facing multiple enemies within 4 tiles.	Становится сильнее, сражаясь с несколькими врагами в пределах 4 клеток.
++1 vision tile. Ordinary monsters have a 15% chance to drop food.	+1 клетка обзора. Обычные монстры с вероятностью 15% оставляют еду.
++0.6% damage against a monster family per kill of that family, up to +15% at 25 kills.	+0,6% урона по семейству монстров за каждое убийство его представителя. Максимум +15% после 25 убийств.
+Every third skill use costs 50% less MP.	Каждое третье применение навыка расходует на 50% меньше MP.
+Potions restore 25% more and cost 20% less to buy.	Зелья восстанавливают на 25% больше и стоят при покупке на 20% дешевле.
++25% ore drop chance.	+25% к вероятности выпадения руды.
+Items sell for 15% more.	Цена продажи предметов выше на 15%.
+Aldric once served in a desert garrison. When the wells ran dry and the soldiers stopped receiving their pay, he left the service to seek adventure.	Альдрик служил в пустынном гарнизоне. Когда колодцы пересохли, а жалованье перестали платить, он оставил службу и отправился навстречу приключениям.
+Gareth grew up in a woodland settlement and earned his living hunting. When slimes drove the animals out of the forest, he lost his livelihood and set out on a new path.	Гарет вырос в лесном поселении и жил охотой. Когда слизни изгнали зверей из леса, он лишился заработка и отправился искать новый путь.
+Elias studied magic at a northern monastery. When its library closed for lack of funds, he set out to find ancient knowledge and the means to continue his research.	Элиас изучал магию в северном монастыре. Когда библиотека закрылась из-за нехватки средств, он отправился искать древние знания и способ продолжить исследования.
+Raven grew up among crystal mines and learned the art of thievery. When the deposits ran dry, Raven set out in search of treasure.	Рэйвен вырос среди кристальных шахт и освоил воровское ремесло. Когда месторождения истощились, он отправился на поиски сокровищ.
+
+# Basic skill hover descriptions and character identity
+Name	Имя
+Trap Search	Поиск ловушек
+Switch Weapons	Смена оружия
+AVAILABLE BY DEFAULT	ДОСТУПНО С НАЧАЛА
+Press Q to search within 3 tiles around you and reveal hidden traps. Uses one turn. Can be used on any map.	Нажмите Q, чтобы обнаружить скрытые ловушки в радиусе 3 клеток. Затрачивает один ход. Доступно на любой карте.
+Equip a reserve weapon in the secondary weapon slot, then press R to swap your main and secondary weapons.	Поместите запасное оружие во второй слот и нажмите R, чтобы поменять основное и запасное оружие местами.
+
+# Character epithets in the stats window
+Deserter of the Desert Garrison	Дезертир пустынного гарнизона
+Hunter Far from the Forest	Охотник вдали от леса
+Scholar in Search of Truth	Исследователь в поисках истины
+Treasure Hunter of the Abandoned Mines	Искатель сокровищ заброшенных шахт
+
++10% maximum HP.	+10% к максимальному HP.
+Reduce direct enemy damage by 5% per additional hostile enemy within 4 tiles (after the first), up to 20%.	Снижение прямого урона врагов на 5% за каждого дополнительного враждебного противника в радиусе 4 клеток (после первого), максимум 20%.
+
+
+
+Reduce direct enemy damage by 5% per additional visible hostile enemy within 4 tiles (after the first), up to 20%.	Снижение прямого урона на 5% за каждого дополнительного видимого враждебного противника в радиусе 4 клеток (после первого), максимум 20%.
+re:Visible hostile enemies within 4 tiles: (\d+)	Видимых враждебных противников в радиусе 4 клеток: $1
+re:Direct enemy damage reduction: (\d+)%	Снижение прямого урона врагов: $1%
+Maximum reduction: 20%	Максимальное снижение: 20%
+
++1 vision tile. Eligible ordinary monsters have an additional 15 percentage point food drop chance.	+1 клетка обзора. Подходящие обычные монстры дополнительно имеют 15 п.п. шанса выпадения еды.
+Every third paid Mage skill costs 50% less MP.	Каждый третий платный навык мага стоит на 50% меньше MP.
+Next skill costs 50% less MP.	Следующий навык стоит на 50% меньше MP.
+re:Next paid Mage skill: (.+)	Следующий платный навык мага: $1
+re:Kills: (.+)	Убито: $1
+re:Kills remaining: (.+)	Осталось убить: $1
+re:Damage bonus: \+(.+)%	Бонус урона: +$1%
+Does not affect bosses.	Не действует на боссов.
+Slimes	Слаймы
+Goblins	Гоблины
+Skeletons	Скелеты
+Golems	Големы
+Lizards	Ящеры
+Dragons	Драконы
+
+
+# Финал (EndingSequence, EndingCredits.asset)
+Small Health Potion	Малое зелье здоровья
+Medium Health Potion	Среднее зелье здоровья
+Large Health Potion	Большое зелье здоровья
+Small Mana Potion	Малое зелье маны
+Medium Mana Potion	Среднее зелье маны
+Large Mana Potion	Большое зелье маны
+Small Restoration Potion	Малое зелье восстановления
+Medium Restoration Potion	Среднее зелье восстановления
+Large Restoration Potion	Большое зелье восстановления
+Critical Potion	Зелье критического удара
+Accuracy Potion	Зелье точности
+Evasion Potion	Зелье уклонения
+Damage Potion	Зелье урона
+Defense Potion	Зелье защиты
+re:Restores (\d+) HP immediately\.	Мгновенно восстанавливает $1 ОЗ.
+re:Restores (\d+) MP immediately\.	Мгновенно восстанавливает $1 ОМ.
+re:Restores (\d+) HP and (\d+) MP immediately\.	Мгновенно восстанавливает $1 ОЗ и $2 ОМ.
+Critical +20 percentage points for 10 turns. Drinking again refreshes the duration; does not stack.	Шанс крита +20 п.п. на 10 ходов. Повторное применение обновляет длительность, эффект не суммируется.
+Accuracy +20 percentage points for 10 turns. Drinking again refreshes the duration; does not stack.	Точность +20 п.п. на 10 ходов. Повторное применение обновляет длительность, эффект не суммируется.
+Evasion +20 percentage points for 10 turns. Drinking again refreshes the duration; does not stack.	Уклонение +20 п.п. на 10 ходов. Повторное применение обновляет длительность, эффект не суммируется.
+Physical and magical damage +5% for 10 turns. Does not increase healing. Drinking again refreshes the duration; does not stack.	Физический и магический урон +5% на 10 ходов. Не усиливает лечение. Повторное применение обновляет длительность, эффект не суммируется.
+Armor +10% for 10 turns. Drinking again refreshes the duration; does not stack.	Броня +10% на 10 ходов. Повторное применение обновляет длительность, эффект не суммируется.
+Pork Chop	Свиная отбивная
+Shank Cut	Голяшка
+A ripe avocado. Restores health and mana slowly.	Спелое авокадо. Постепенно восстанавливает здоровье и ману.
+Character Passive I	Пассивная способность I
+Character Passive II	Пассивная способность II
+Lv. —	Ур. —
+Name : —	Имя : —
+STATS	ХАРАКТЕРИСТИКИ
+Escape Artist: automatically clears current Root/Stun at player's turn start, then 15-turn CD. TEST BALANCE.	Мастер побега: в начале хода автоматически снимает обездвиживание и оглушение. Перезарядка 15 ходов. ТЕСТОВЫЙ БАЛАНС.
+re:x (\d+)	x $1
+ACCESSORIES	АКСЕССУАРЫ
+Book of Agility	Книга ловкости
+Book of Insight	Книга озарения
+Book of Oblivion	Книга забвения
+Book of Perception	Книга восприятия
+Book of Strength	Книга силы
+Book of Vitality	Книга выносливости
+Book of Wisdom	Книга мудрости
+Cover a 3x3 area in poisonous smoke.	Покрывает область 3×3 ядовитым дымом.
+FINAL TIER	ФИНАЛЬНЫЙ УРОВЕНЬ
+Learn after finishing any 1 branch	После завершения любой одной ветки
+Freeze the ground in a wide storm. Enemies hit and anyone who steps on the ice may freeze for 2 turns.	Замораживает землю в широкой области. Поражённые враги и все, кто ступит на лёд, могут замёрзнуть на 2 хода.
+Goblin Den	Логово гоблинов
+Golem Ruins	Руины големов
+Hit an enemy with magic and recover MP when damage is dealt. Higher WIS recovers more.	Поражает врага магией и восстанавливает ОМ при нанесении урона. Чем выше WIS, тем больше восстановление.
+MOBILITY	МОБИЛЬНОСТЬ
+Move to a free tile in the 5x5 area around you and increase dodge.	Перемещает на свободную клетку в области 5×5 вокруг героя и повышает уклонение.
+Raise ice spikes. Enemies hit may freeze and lose their next 2 turns.	Создаёт ледяные шипы. Поражённые враги могут замёрзнуть и пропустить следующие 2 хода.
+Read to forget all learned skills and get back every Skill Point spent on them.	Сбрасывает все изученные навыки и возвращает все потраченные на них очки навыков.
+Read to gain 1 Skill Point.	Даёт 1 очко навыков при прочтении.
+Read to permanently gain +1 bonus AGI, like equipment (does not count for equipment requirements).	Навсегда даёт +1 к ловкости, как бонус экипировки (не учитывается в требованиях к экипировке).
+Read to permanently gain +1 bonus PER, like equipment (does not count for equipment requirements).	Навсегда даёт +1 к восприятию, как бонус экипировки (не учитывается в требованиях к экипировке).
+Read to permanently gain +1 bonus STR, like equipment (does not count for equipment requirements).	Навсегда даёт +1 к силе, как бонус экипировки (не учитывается в требованиях к экипировке).
+Read to permanently gain +1 bonus VIT, like equipment (does not count for equipment requirements).	Навсегда даёт +1 к выносливости, как бонус экипировки (не учитывается в требованиях к экипировке).
+Read to permanently gain +1 bonus WIS, like equipment (does not count for equipment requirements).	Навсегда даёт +1 к мудрости, как бонус экипировки (не учитывается в требованиях к экипировке).
+Scorched Desert	Выжженная пустыня
+Skeleton Crypt	Склеп скелетов
+Swap places with an enemy within two tiles. It is stunned for 2 turns and nearby enemies attack it instead of you.	Меняется местами с врагом в пределах двух клеток. Он оглушается на 2 хода, а ближайшие враги атакуют его вместо вас.
+Manual Attack	Ручная атака
+Ctrl + Right Click (any tile)	Ctrl + ПКМ (любая клетка)
+re:Restores (\d+) HP gradually over (\d+) turns?\.	Постепенно восстанавливает $1 ОЗ (ходов: $2).
+re:Restores (\d+) MP gradually over (\d+) turns?\.	Постепенно восстанавливает $1 ОМ (ходов: $2).
+
+# Runtime localization fixes
+Dungeon Select	Выбор этажа
+Choose the floor to descend to	Выберите этаж
+Clear the previous floor's quest and boss	Выполните задание и победите босса предыдущего этажа
+ENTER	ВОЙТИ
+Goblin Boss	Босс гоблинов
+Inventory full. Item remains on the ground.	Сумка заполнена. Предмет остался на земле.
+re:Picked up: (.+)	Подобрано: $1
+re:(\d+)/(\d+) \| MP	$1/$2 | ОМ
+re:(\d+)/(\d+) \| HP	$1/$2 | ОЗ
+
+# ABYSS controls and debug V2
+MOVEMENT & COMBAT	ДВИЖЕНИЕ И БОЙ
+Move / follow path	Движение / по маршруту
+WASD / LMB	WASD / ЛКМ
+Basic attack (within range)	Обычная атака (в радиусе)
+RMB	ПКМ
+Manual attack (within range)	Ручная атака (в радиусе)
+Ctrl + RMB	Ctrl + ПКМ
+Inspect enemy under cursor	Сведения о враге под курсором
+Wait one turn	Пропустить ход
+Stop automatic movement	Остановить движение
+Pan camera	Движение камеры
+Arrows / hold MMB	Стрелки / зажать СКМ
+Talk to nearby NPC	Разговор с NPC рядом
+INTERFACE & SKILLS	ИНТЕРФЕЙС И НАВЫКИ
+Open inventory	Инвентарь
+Open quest journal	Журнал заданий
+Open character sheet	Персонаж
+Open skill tree	Навыки
+Use hotbar slots	Использовать навыки / предметы
+Switch hotbar presets	Сменить набор навыков
+Search nearby traps	Поиск ловушек
+Swap active and reserve weapons	Смена основного и запасного оружия
+Open menu / close window	Меню / закрыть окно
+DEBUG SHORTCUTS	ОТЛАДОЧНЫЕ КЛАВИШИ
+Clear bag (keep quest items)	Очистить сумку (кроме квестовых)
+Toggle fog of war	Вкл. / выкл. туман войны
+Regenerate current dungeon	Перестроить подземелье
+Lv. 30, normal SP/AP, +10,000 G	Ур. 30, обычные SP/AP, +10 000 зол.
+Lv. 30, max base stats, 100+ SP, 100k+ G	Ур. 30, баз. статы 30, 100+ SP, 100 000+ зол.
+Restore full HP and MP	Полное восстановление ОЗ / ОМ
+Teleport to valid cursor cell	Телепорт к доступной клетке
+
+# ABYSS controls layout revision 3
+Move / path	Движение / маршрут
+Basic attack	Обычная атака
+Manual attack	Ручная атака
+Enemy info	Инфо о враге
+Hold L-Alt	Зажать лев. Alt
+Stop auto-move	Стоп движения
+Camera movement	Камера
+Arrows / MMB drag	Стрелки / зажать СКМ
+Talk to NPC	Разговор с NPC
+Use skills / items	Навыки / предметы
+Hotbar presets	Наборы панели
+Swap weapons	Смена оружия
+Menu / close	Меню / закрыть
+Clear bag	Очистить сумку
+Toggle fog	Туман войны вкл. / выкл.
+Rebuild dungeon	Перестроить подземелье
+Lv. 30, normal SP/AP, +10k G	Ур. 30, SP/AP, +10 000 G
+Lv. 30, max stats, 100+ SP\n100,000+ G balance	Ур. 30, статы 30, 100+ SP\nБаланс от 100 000 G
+Restore HP / MP	Восст. ОЗ / ОМ
+Teleport to cursor	Телепорт к курсору
+
+# Missing runtime messages (2026-11-29 audit)
+Attributes are not connected.	Характеристики не подключены.
+Skills are not connected.	Навыки не подключены.
+Skill points are not connected.	Очки навыков не подключены.
+Book attribute bonus already at maximum (+30).	Бонус характеристики от книг уже максимальный (+30).
+Cannot interact during combat.	Во время боя взаимодействовать нельзя.
+No accessible path.	Нет доступного пути.
+The Town return portal is open. Waiting for a safe staircase cell.	Портал в город открыт. Ожидание безопасной клетки для лестницы.
+re:Leap: choose an empty tile within (\d+) tiles\. Walls and crates block the jump\.	Прыжок: выберите свободную клетку в пределах $1 клеток. Стены и ящики мешают прыжку.
+Material	Материал
+No learned skills to reset.	Нет изученных навыков для сброса.
+You are frozen.	Вы заморожены и не можете двигаться.
+You cannot open quests during combat.	Во время боя нельзя открыть задания.
+Your feet are stuck in slime.	Ноги увязли в слизи.
+Kick: the target resists stun.	Пинок: цель сопротивляется оглушению.
+Kick: the target resists knockback.	Пинок: цель сопротивляется отбрасыванию.
+re:(\d+) turns left	Осталось ходов: $1
+Breakable Object	Разрушаемый предмет
+re:Breakable  (\d+) / (\d+)	Прочность  $1 / $2
+Chest	Сундук
+CLEAR	ПРОЙДЕНО
+Abyssal Sentinel	Страж Бездны
+Giant Slime	Гигантский слизень
+Great Dragon	Великий дракон
+Lizard Chief	Вожак ящеров
+re:(.+) read: (STR|AGI|VIT|WIS|PER) \+(\d+)	Прочитано: $1. $2 +$3
+re:(.+) read: Skill Point \+(\d+)	Прочитано: $1. Очки навыков +$2
+re:(.+) read: skills reset, Skill Point \+(\d+)	Прочитано: $1. Навыки сброшены, очки навыков +$2
+
+# Class selection START DEMO button
+START DEMO	НАЧАТЬ ДЕМО
+STARTING DEMO...	ЗАПУСК ДЕМО...
+Play your class tutorial, then visit a demo town with max level and plenty of gold to explore the dungeons. Nothing is saved.	Обучение вашего класса, затем демо-деревня: макс. уровень и много золота для подземелий. Прогресс не сохраняется.
+
+# Alt inspection
+Dune Dragon	Дюнный дракон
+Ashscale Dragon	Дракон пепельной чешуи
+Ember Dragon	Дракон тлеющих углей
+Obsidian Dragon	Обсидиановый дракон
+Trident Lizard	Ящер с трезубцем
+Lizard Spear	Ящер-копейщик
+Lizard Sword	Ящер-мечник
+Lizard Maiden	Воительница ящеров
+Lizard Brute	Ящер-громила
+Giant Slime Boss	Гигантский слизень
+Slime Lord	Повелитель слизней
+Golem1	Голем
+Golem2	Страж Бездны
+Golem3	Голем 3
+Golem4	Голем 4
+Golem5	Голем 5
+Golem Boss1	Страж Бездны
+Golem Boss2	Страж Бездны
+Open map	Открыть карту
+End conversation	Уйти
+Slime Forest	Лес слаймов
+Village	Деревня
+Village Chief	Староста
+Goblin Shaman	Гоблин-шаман
+Quest	Задание
+Quest Journal	Журнал заданий
+Claim reward	Получить награду
+Accept quests	Получить задания
+Leave	Уйти

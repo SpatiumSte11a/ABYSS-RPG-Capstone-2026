@@ -1,0 +1,354 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7df9cef4afaf78449e37a07bb8cb176, type: 3}
+  m_Name: TutorialCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialCatalog
+  prologueCards:
+  - classId: 0
+    cards:
+    - step: STEP 1 / 13
+      title: Talk to Drillmaster Gorrak
+      body: 'Move with W A S D, or left-click a tile to walk there.
+
+        Stand next to Drillmaster Gorrak and press E (or click them) to talk.'
+    - step: STEP 2 / 13
+      title: Open your Bag
+      body: Press I (or click the glowing Bag button).
+    - step: STEP 3 / 13
+      title: Equip your Bronze Sword
+      body: 'Drag the Bronze Sword onto the glowing weapon slot.
+
+        Right-click > EQUIP or double-click also works. Drag items to rearrange your Bag.'
+    - step: STEP 4 / 13
+      title: Open the Skill Tree
+      body: You have a skill point! Press K to open the Skill Tree.
+    - step: STEP 5 / 13
+      title: Learn a skill
+      body: Click a skill you can learn, then press LEARN.
+    - step: STEP 6 / 13
+      title: Put it on the hotbar
+      body: 'Drag your new skill from the Skill Tree onto the glowing hotbar slot.
+
+        F1-F3 switch between 3 hotbar sets.'
+    - step: STEP 7 / 13
+      title: 'Basic attack: RIGHT-CLICK'
+      body: 'Get within your weapon''s range, then RIGHT-CLICK the monster.
+
+        Combat is turn-based: monsters act after you.'
+    - step: STEP 8 / 13
+      title: 'Skill attack: key + LEFT-CLICK'
+      body: 'Press 1 to ready your skill, then LEFT-CLICK the monster.
+
+        Right-click or ESC cancels.'
+    - step: STEP 9 / 13
+      title: Finish it off
+      body: 'Keep attacking until the monster falls.
+
+        SPACE skips a turn. Hold Left Alt to see enemy info.'
+    - step: STEP 10 / 13
+      title: Level up! Raise a stat
+      body: 'Every level-up gives you 1 stat point (and 1 skill point). You have 1 now.
+
+        Press C, click + next to a stat, then press APPLY.'
+    - step: STEP 11 / 13
+      title: Heal up
+      body: 'Hurt? Open the Bag (I), right-click a potion > USE.
+
+        Tip: drag potions onto the hotbar to drink them with a number key.'
+    - step: STEP 12 / 13
+      title: Clear the way
+      body: 'More monsters block the road to town. Use your skills and potions wisely!
+
+        Defeated monsters drop gold and give you experience.'
+    - step: STEP 13 / 13
+      title: Head to town
+      body: 'The road is clear! Follow the arrow to the town at the edge of the Abyss.
+
+        Hidden paths may hold treasure. Press C to spend new stat points.'
+  - classId: 2
+    cards:
+    - step: STEP 1 / 13
+      title: Talk to Ranger Sylwen
+      body: 'Move with W A S D, or left-click a tile to walk there.
+
+        Stand next to Ranger Sylwen and press E (or click them) to talk.'
+    - step: STEP 2 / 13
+      title: Open your Bag
+      body: Press I (or click the glowing Bag button).
+    - step: STEP 3 / 13
+      title: Equip your Bronze Bow
+      body: 'Drag the Bronze Bow onto the glowing weapon slot.
+
+        Right-click > EQUIP or double-click also works. Drag items to rearrange your Bag.'
+    - step: STEP 4 / 13
+      title: Open the Skill Tree
+      body: You have a skill point! Press K to open the Skill Tree.
+    - step: STEP 5 / 13
+      title: Learn a skill
+      body: Click a skill you can learn, then press LEARN.
+    - step: STEP 6 / 13
+      title: Put it on the hotbar
+      body: 'Drag your new skill from the Skill Tree onto the glowing hotbar slot.
+
+        F1-F3 switch between 3 hotbar sets.'
+    - step: STEP 7 / 13
+      title: 'Basic attack: RIGHT-CLICK'
+      body: 'Get within your weapon''s range, then RIGHT-CLICK the monster.
+
+        Combat is turn-based: monsters act after you.'
+    - step: STEP 8 / 13
+      title: 'Skill attack: key + LEFT-CLICK'
+      body: 'Press 1 to ready your skill, then LEFT-CLICK the monster.
+
+        Right-click or ESC cancels.'
+    - step: STEP 9 / 13
+      title: Finish it off
+      body: 'Keep attacking until the monster falls.
+
+        SPACE skips a turn. Hold Left Alt to see enemy info.'
+    - step: STEP 10 / 13
+      title: Level up! Raise a stat
+      body: 'Every level-up gives you 1 stat point (and 1 skill point). You have 1 now.
+
+        Press C, click + next to a stat, then press APPLY.'
+    - step: STEP 11 / 13
+      title: Heal up
+      body: 'Hurt? Open the Bag (I), right-click a potion > USE.
+
+        Tip: drag potions onto the hotbar to drink them with a number key.'
+    - step: STEP 12 / 13
+      title: Clear the way
+      body: 'More monsters block the road to town. Use your skills and potions wisely!
+
+        Defeated monsters drop gold and give you experience.'
+    - step: STEP 13 / 13
+      title: Head to town
+      body: 'The road is clear! Follow the arrow to the town at the edge of the Abyss.
+
+        Hidden paths may hold treasure. Press C to spend new stat points.'
+  - classId: 1
+    cards:
+    - step: STEP 1 / 13
+      title: Talk to Archmage Hollis
+      body: 'Move with W A S D, or left-click a tile to walk there.
+
+        Stand next to Archmage Hollis and press E (or click them) to talk.'
+    - step: STEP 2 / 13
+      title: Open your Bag
+      body: Press I (or click the glowing Bag button).
+    - step: STEP 3 / 13
+      title: Equip your Bronze Staff
+      body: 'Drag the Bronze Staff onto the glowing weapon slot.
+
+        Right-click > EQUIP or double-click also works. Drag items to rearrange your Bag.'
+    - step: STEP 4 / 13
+      title: Open the Skill Tree
+      body: You have a skill point! Press K to open the Skill Tree.
+    - step: STEP 5 / 13
+      title: Learn a skill
+      body: Click a skill you can learn, then press LEARN.
+    - step: STEP 6 / 13
+      title: Put it on the hotbar
+      body: 'Drag your new skill from the Skill Tree onto the glowing hotbar slot.
+
+        F1-F3 switch between 3 hotbar sets.'
+    - step: STEP 7 / 13
+      title: 'Basic attack: RIGHT-CLICK'
+      body: 'Get within your weapon''s range, then RIGHT-CLICK the monster.
+
+        Combat is turn-based: monsters act after you.'
+    - step: STEP 8 / 13
+      title: 'Skill attack: key + LEFT-CLICK'
+      body: 'Press 1 to ready your skill, then LEFT-CLICK the monster.
+
+        Right-click or ESC cancels.'
+    - step: STEP 9 / 13
+      title: Finish it off
+      body: 'Keep attacking until the monster falls.
+
+        SPACE skips a turn. Hold Left Alt to see enemy info.'
+    - step: STEP 10 / 13
+      title: Level up! Raise a stat
+      body: 'Every level-up gives you 1 stat point (and 1 skill point). You have 1 now.
+
+        Press C, click + next to a stat, then press APPLY.'
+    - step: STEP 11 / 13
+      title: Heal up
+      body: 'Hurt? Open the Bag (I), right-click a potion > USE.
+
+        Tip: drag potions onto the hotbar to drink them with a number key.'
+    - step: STEP 12 / 13
+      title: Clear the way
+      body: 'More monsters block the road to town. Use your skills and potions wisely!
+
+        Defeated monsters drop gold and give you experience.'
+    - step: STEP 13 / 13
+      title: Head to town
+      body: 'The road is clear! Follow the arrow to the town at the edge of the Abyss.
+
+        Hidden paths may hold treasure. Press C to spend new stat points.'
+  - classId: 3
+    cards:
+    - step: STEP 1 / 13
+      title: Talk to Guildmaster Vesk
+      body: 'Move with W A S D, or left-click a tile to walk there.
+
+        Stand next to Guildmaster Vesk and press E (or click them) to talk.'
+    - step: STEP 2 / 13
+      title: Open your Bag
+      body: Press I (or click the glowing Bag button).
+    - step: STEP 3 / 13
+      title: Equip your Bronze Dagger
+      body: 'Drag the Bronze Dagger onto the glowing weapon slot.
+
+        Right-click > EQUIP or double-click also works. Drag items to rearrange your Bag.'
+    - step: STEP 4 / 13
+      title: Open the Skill Tree
+      body: You have a skill point! Press K to open the Skill Tree.
+    - step: STEP 5 / 13
+      title: Learn a skill
+      body: Click a skill you can learn, then press LEARN.
+    - step: STEP 6 / 13
+      title: Put it on the hotbar
+      body: 'Drag your new skill from the Skill Tree onto the glowing hotbar slot.
+
+        F1-F3 switch between 3 hotbar sets.'
+    - step: STEP 7 / 13
+      title: 'Basic attack: RIGHT-CLICK'
+      body: 'Get within your weapon''s range, then RIGHT-CLICK the monster.
+
+        Combat is turn-based: monsters act after you.'
+    - step: STEP 8 / 13
+      title: 'Skill attack: key + LEFT-CLICK'
+      body: 'Press 1 to ready your skill, then LEFT-CLICK the monster.
+
+        Right-click or ESC cancels.'
+    - step: STEP 9 / 13
+      title: Finish it off
+      body: 'Keep attacking until the monster falls.
+
+        SPACE skips a turn. Hold Left Alt to see enemy info.'
+    - step: STEP 10 / 13
+      title: Level up! Raise a stat
+      body: 'Every level-up gives you 1 stat point (and 1 skill point). You have 1 now.
+
+        Press C, click + next to a stat, then press APPLY.'
+    - step: STEP 11 / 13
+      title: Heal up
+      body: 'Hurt? Open the Bag (I), right-click a potion > USE.
+
+        Tip: drag potions onto the hotbar to drink them with a number key.'
+    - step: STEP 12 / 13
+      title: Clear the way
+      body: 'More monsters block the road to town. Use your skills and potions wisely!
+
+        Defeated monsters drop gold and give you experience.'
+    - step: STEP 13 / 13
+      title: Head to town
+      body: 'The road is clear! Follow the arrow to the town at the edge of the Abyss.
+
+        Hidden paths may hold treasure. Press C to spend new stat points.'
+  commonCards:
+  - step: TOWN GUIDE
+    title: Accept the quest
+    body: Stand next to DEV Hyeongwoo (Village Chief) and press E (or click them) to talk, then choose Accept.
+  - step: TOWN GUIDE
+    title: 'Quest: Slime Cleanup'
+    body: 'Go through the north gate to the Slime Forest and defeat 5 slimes.
+
+      Your progress is shown at the top right. Press J for quest details.
+
+      Press M to open the big map.'
+  - step: TOWN GUIDE
+    title: Report back
+    body: Quest complete! Return to DEV Hyeongwoo (Village Chief) and press E to claim your reward.
+  - step: TOWN GUIDE
+    title: Spend your gold
+    body: 'You have 180 G. Your gold is shown at the bottom of the Bag (I).
+
+      Walk to DEV Taehoon (Merchant) and press E, then choose Browse goods.'
+  - step: TOWN GUIDE
+    title: How to buy
+    body: '1. Pick a tab at the top (weapons, armor, potions...).
+
+      2. Click an item to see its stats and PRICE.
+
+      3. Press BUY. Items you buy go into your Bag.
+
+      4. To sell, press SELL (70%) and pick items from your Bag.'
+  - step: TOWN GUIDE
+    title: Use what you bought
+    body: 'Close the shop with ESC. Open the Bag (I) and right-click the item:
+
+      EQUIP for weapons and armor, USE for potions. Tip: drag potions onto the hotbar.
+
+      Or drag gear onto its slot. R swaps in the weapon from the slot next to it.'
+  - step: TOWN GUIDE
+    title: Meet the Blacksmith
+    body: 'DEV Jongin (Blacksmith) sells weapons and armor too.
+
+      Press E next to DEV Jongin (Blacksmith): Browse goods to buy gear,
+
+      Reforge equipment to reroll your gear''s bonus stats for gold.'
+  - step: TOWN GUIDE
+    title: Save your game
+    body: 'Press ESC and choose SAVE GAME, then pick a slot.
+
+      You can save anytime outside of combat.'
+  - step: TOWN GUIDE
+    title: Tutorial complete!
+    body: 'You learned the basics!
+
+      To continue later, choose LOAD GAME in the main menu (or ESC > LOAD GAME).'
+  - step: TOWN GUIDE
+    title: Continue the story
+    body: 'DEV Hyeongwoo (Village Chief) has a new quest for you. Press E next to DEV Hyeongwoo (Village Chief) to accept it.
+
+      Each quest leads you one floor deeper into the Abyss.
+
+      You can reread every tutorial anytime in ESC > SETTINGS > TUTORIAL.'
+  - step: 
+    title: 'Watch your step: traps!'
+    body: 'The dungeon hides 4 kinds of traps. Each one fires once, then it is disarmed.
+
+      SPIKE: spikes shoot up and hurt whoever steps on it.
+
+      FIRE: a burst of flame deals heavy damage.
+
+      POISON GAS: a toxic cloud spreads and poisons you for a few turns.
+
+      ALARM: a loud noise calls nearby enemies to you.
+
+      Press Q to search for hidden traps around you.'
+  - step: DUNGEON GUIDE
+    title: Break boxes
+    body: 'Boxes and barrels can be broken.
+
+      Walk next to the box and RIGHT-CLICK it to smash it.'
+  - step: DUNGEON GUIDE
+    title: Open treasure chests
+    body: 'Stand next to the chest and LEFT-CLICK it to open it.
+
+      Chests cannot be opened during combat.'
+  - step: DUNGEON GUIDE
+    title: Loot is everywhere
+    body: 'Chest items stay inside until you take them, so you can come back later.
+
+      Boxes, barrels and chests appear in random places on every floor.
+
+      Barrels can drop Gold or potions.
+
+      Boxes can drop potions, food or gear.
+
+      Chests hold food, potions and sometimes better gear.
+
+      Food and potions restore HP and MP, so check every room!'

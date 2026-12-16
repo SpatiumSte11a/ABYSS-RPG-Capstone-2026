@@ -1,0 +1,1939 @@
+fileFormatVersion: 2
+guid: bb34d7b103eaeab46b5a67d6dee0e077
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6278589354854488886
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_0"
+  - first:
+      213: 1641678404959961580
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_1"
+  - first:
+      213: 1411517767439644506
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_2"
+  - first:
+      213: -3414851448498226564
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_3"
+  - first:
+      213: -5348667979422007048
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_4"
+  - first:
+      213: -3661633201677763852
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_5"
+  - first:
+      213: -501049055041012980
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_6"
+  - first:
+      213: 7951037311282008738
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_7"
+  - first:
+      213: -8813587815226239466
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_8"
+  - first:
+      213: 8464590018574628850
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_9"
+  - first:
+      213: -3996269569943455117
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_10"
+  - first:
+      213: 4234869615847440285
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_11"
+  - first:
+      213: -8319755308890172
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_12"
+  - first:
+      213: 2272077339146300600
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_13"
+  - first:
+      213: -8797444887907621841
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_14"
+  - first:
+      213: -8824790230423332215
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_15"
+  - first:
+      213: -7144818732959425632
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_16"
+  - first:
+      213: 1612581669000302376
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_17"
+  - first:
+      213: -6660519489813963407
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_18"
+  - first:
+      213: 5476228253840971160
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_19"
+  - first:
+      213: 1082235052133100829
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_20"
+  - first:
+      213: -2454501093613480049
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_21"
+  - first:
+      213: -1439855816101233092
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_22"
+  - first:
+      213: -5993023560098095185
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_23"
+  - first:
+      213: -3030832411434867701
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_24"
+  - first:
+      213: 2588645539205196776
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_25"
+  - first:
+      213: -5103032500309819398
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_26"
+  - first:
+      213: -1520284894483261369
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_27"
+  - first:
+      213: 8063354908147420663
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_28"
+  - first:
+      213: -5749267708592242982
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_29"
+  - first:
+      213: 924092590516837913
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_30"
+  - first:
+      213: -7146898388643967941
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_31"
+  - first:
+      213: -3217725628147508318
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_32"
+  - first:
+      213: -480614570498889384
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_33"
+  - first:
+      213: -7013727556211988522
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_34"
+  - first:
+      213: -5896866014000822297
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_35"
+  - first:
+      213: -3448314645149925892
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_36"
+  - first:
+      213: -5243706144497072142
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_37"
+  - first:
+      213: -1962353132024458476
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_38"
+  - first:
+      213: 7720939294149784243
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_39"
+  - first:
+      213: 3751369990343885034
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_40"
+  - first:
+      213: 4928343537052918918
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_41"
+  - first:
+      213: -2135523526900313276
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_42"
+  - first:
+      213: 5359342075463222801
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_43"
+  - first:
+      213: -7936522654342651691
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_44"
+  - first:
+      213: -875521863955826294
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_45"
+  - first:
+      213: -3253691176308297174
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_46"
+  - first:
+      213: -6304603977194304902
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_47"
+  - first:
+      213: 4327699795440445984
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_48"
+  - first:
+      213: -7026938890492686497
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_49"
+  - first:
+      213: -6297643556233438919
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_50"
+  - first:
+      213: -931612047205916234
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_51"
+  - first:
+      213: -5955193895885696627
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_52"
+  - first:
+      213: -6664399508170360026
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_53"
+  - first:
+      213: 5428791770381022154
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_54"
+  - first:
+      213: -8663428374635816813
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_55"
+  - first:
+      213: -211537368162532843
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_56"
+  - first:
+      213: 1256701629086283621
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_57"
+  - first:
+      213: 2920666117509481097
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_58"
+  - first:
+      213: -207165889636209875
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_59"
+  - first:
+      213: -5335200291072595013
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_60"
+  - first:
+      213: 6697554438758759965
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_61"
+  - first:
+      213: 2681448869434658331
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_62"
+  - first:
+      213: -1498494028221411096
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_63"
+  - first:
+      213: -7194736656102659584
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_64"
+  - first:
+      213: -3785177536467318158
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_65"
+  - first:
+      213: 6400437244388349492
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_66"
+  - first:
+      213: 8310738891748207781
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_67"
+  - first:
+      213: -6318745547294198557
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_68"
+  - first:
+      213: -7874660032443026846
+    second: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_69"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.56959176, y: 0.18231517}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1433
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac469554f38fdd8a0800000000000000
+      internalID: -6278589354854488886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_1"
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1053
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce18113bfc968c610800000000000000
+      internalID: 1641678404959961580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_2"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1038
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5774625ee7b69310800000000000000
+      internalID: 1411517767439644506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_3"
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1020
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7af88343b20c90d0800000000000000
+      internalID: -3414851448498226564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_4"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 894
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f08b09afc6b5c5b0800000000000000
+      internalID: -5348667979422007048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_5"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 881
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa7834d0044f2dc0800000000000000
+      internalID: -3661633201677763852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_6"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 876
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b3c330a8aeb09f0800000000000000
+      internalID: -501049055041012980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_7"
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 830
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a257d6ee42c75e60800000000000000
+      internalID: 7951037311282008738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_8"
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 724
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6169ab41498dfa580800000000000000
+      internalID: -8813587815226239466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_9"
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 639
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7357a46c3487570800000000000000
+      internalID: 8464590018574628850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_10"
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 644
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a31d0dff56a88c0800000000000000
+      internalID: -3996269569943455117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_11"
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 530
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f7ea27a7745ca30800000000000000
+      internalID: 4234869615847440285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_12"
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 135
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c702340a3172eff0800000000000000
+      internalID: -8319755308890172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_13"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 118
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bca70e4d4a088f10800000000000000
+      internalID: 2272077339146300600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_14"
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 118
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24a03d3c7239e580800000000000000
+      internalID: -8797444887907621841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_15"
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 96
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a974a8a0c088580800000000000000
+      internalID: -8824790230423332215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_16"
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 98
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab956d973188dc90800000000000000
+      internalID: -7144818732959425632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_17"
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 94
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fc110fb7a016610800000000000000
+      internalID: 1612581669000302376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_18"
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 35
+        width: 113
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d921e10d41193a0800000000000000
+      internalID: -6660519489813963407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_19"
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 106
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895162325987ffb40800000000000000
+      internalID: 5476228253840971160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_20"
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 110
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1daed5cb0fd40f00800000000000000
+      internalID: 1082235052133100829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_21"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 84
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f875c56824cdfedd0800000000000000
+      internalID: -2454501093613480049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_22"
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 98
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e718193ca940ce0800000000000000
+      internalID: -1439855816101233092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_23"
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 54
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf5ec113d084dca0800000000000000
+      internalID: -5993023560098095185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_24"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 96
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b042fa6daf150f5d0800000000000000
+      internalID: -3030832411434867701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_25"
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 80
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eba9b51767bce320800000000000000
+      internalID: 2588645539205196776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_26"
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 59
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff72cd5af26e29b0800000000000000
+      internalID: -5103032500309819398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_27"
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 64
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748deea71fcd6eae0800000000000000
+      internalID: -1520284894483261369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_28"
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 29
+        width: 111
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd8706419ac6ef60800000000000000
+      internalID: 8063354908147420663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_29"
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 80
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade3cbeda7f7630b0800000000000000
+      internalID: -5749267708592242982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_30"
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 68
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e9355a05903dc00800000000000000
+      internalID: 924092590516837913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_31"
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 64
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c801b08cd11dc90800000000000000
+      internalID: -7146898388643967941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_32"
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 48
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abd895e6975853d0800000000000000
+      internalID: -3217725628147508318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_33"
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 48
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859698338938459f0800000000000000
+      internalID: -480614570498889384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_34"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 79
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7ad9ca2fb3aae90800000000000000
+      internalID: -7013727556211988522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_35"
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 33
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7486b6a9f1a2ea0800000000000000
+      internalID: -5896866014000822297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_36"
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 30
+        width: 106
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdbf06a9102520d0800000000000000
+      internalID: -3448314645149925892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_37"
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 68
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f708be3b0d9a37b0800000000000000
+      internalID: -5243706144497072142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_38"
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 122
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4139ec1393254c4e0800000000000000
+      internalID: -1962353132024458476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_39"
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 29
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b237287169462b60800000000000000
+      internalID: 7720939294149784243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_40"
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 64
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0028f612b8f0430800000000000000
+      internalID: 3751369990343885034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_41"
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 54
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684a121e55ef46440800000000000000
+      internalID: 4928343537052918918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_42"
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 64
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4431e91baa81d52e0800000000000000
+      internalID: -2135523526900313276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_43"
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 39
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1164acdf835306a40800000000000000
+      internalID: 5359342075463222801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_44"
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 47
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0e01402becbd190800000000000000
+      internalID: -7936522654342651691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_45"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 48
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8933d1e08589d3f0800000000000000
+      internalID: -875521863955826294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_46"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 48
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22325b2d1198d2d0800000000000000
+      internalID: -3253691176308297174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_47"
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 48
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a81d1061c8188a0800000000000000
+      internalID: -6304603977194304902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_48"
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 44
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a22c9e8041f0c30800000000000000
+      internalID: 4327699795440445984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_49"
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 25
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f4ec53f4c4b7e90800000000000000
+      internalID: -7026938890492686497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_50"
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 50
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9399dac4d864a98a0800000000000000
+      internalID: -6297643556233438919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_51"
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 43
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b121d967cf3213f0800000000000000
+      internalID: -931612047205916234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_52"
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 46
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81982324b6ea5da0800000000000000
+      internalID: -5955193895885696627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_53"
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 48
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bb732f4fb4383a0800000000000000
+      internalID: -6664399508170360026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_54"
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 39
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3ff192a51f65b40800000000000000
+      internalID: 5428791770381022154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_55"
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 37
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398dac84bc155c780800000000000000
+      internalID: -8663428374635816813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_56"
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 46
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51283f962e7701df0800000000000000
+      internalID: -211537368162532843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_57"
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 48
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567b75e2973b07110800000000000000
+      internalID: 1256701629086283621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_58"
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 36
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9820ca90c5a488820800000000000000
+      internalID: 2920666117509481097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_59"
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 29
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2be7a298bfff1df0800000000000000
+      internalID: -207165889636209875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_60"
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 0
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbae053a9f85f5b0800000000000000
+      internalID: -5335200291072595013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_61"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 15
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e7e02e64e72fc50800000000000000
+      internalID: 6697554438758759965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_62"
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 21
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e86023a8b663520800000000000000
+      internalID: 2681448869434658331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_63"
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 31
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e091d5ee97443be0800000000000000
+      internalID: -1498494028221411096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_64"
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 21
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ae4807129272c90800000000000000
+      internalID: -7194736656102659584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_65"
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 31
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ac317d519587bc0800000000000000
+      internalID: -3785177536467318158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_66"
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43692f643cbe2d850800000000000000
+      internalID: 6400437244388349492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_67"
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 17
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aceca76dfca55370800000000000000
+      internalID: 8310738891748207781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_68"
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 15
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4b273276e4f48a0800000000000000
+      internalID: -6318745547294198557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_69"
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26274471c6697b290800000000000000
+      internalID: -7874660032443026846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_0": -6278589354854488886
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_1": 1641678404959961580
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_10": -3996269569943455117
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_11": 4234869615847440285
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_12": -8319755308890172
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_13": 2272077339146300600
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_14": -8797444887907621841
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_15": -8824790230423332215
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_16": -7144818732959425632
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_17": 1612581669000302376
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_18": -6660519489813963407
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_19": 5476228253840971160
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_2": 1411517767439644506
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_20": 1082235052133100829
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_21": -2454501093613480049
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_22": -1439855816101233092
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_23": -5993023560098095185
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_24": -3030832411434867701
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_25": 2588645539205196776
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_26": -5103032500309819398
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_27": -1520284894483261369
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_28": 8063354908147420663
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_29": -5749267708592242982
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_3": -3414851448498226564
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_30": 924092590516837913
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_31": -7146898388643967941
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_32": -3217725628147508318
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_33": -480614570498889384
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_34": -7013727556211988522
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_35": -5896866014000822297
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_36": -3448314645149925892
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_37": -5243706144497072142
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_38": -1962353132024458476
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_39": 7720939294149784243
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_4": -5348667979422007048
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_40": 3751369990343885034
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_41": 4928343537052918918
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_42": -2135523526900313276
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_43": 5359342075463222801
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_44": -7936522654342651691
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_45": -875521863955826294
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_46": -3253691176308297174
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_47": -6304603977194304902
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_48": 4327699795440445984
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_49": -7026938890492686497
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_5": -3661633201677763852
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_50": -6297643556233438919
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_51": -931612047205916234
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_52": -5955193895885696627
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_53": -6664399508170360026
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_54": 5428791770381022154
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_55": -8663428374635816813
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_56": -211537368162532843
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_57": 1256701629086283621
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_58": 2920666117509481097
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_59": -207165889636209875
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_6": -501049055041012980
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_60": -5335200291072595013
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_61": 6697554438758759965
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_62": 2681448869434658331
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_63": -1498494028221411096
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_64": -7194736656102659584
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_65": -3785177536467318158
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_66": 6400437244388349492
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_67": 8310738891748207781
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_68": -6318745547294198557
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_69": -7874660032443026846
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_7": 7951037311282008738
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_8": -8813587815226239466
+      "\u0414\u043E\u043C \u043D\u0430 \u0441\u0432\u0430\u044F\u0445 \u0432 \u0441\u0442\u0438\u043B\u0435 ABYSS RPG_9": 8464590018574628850
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

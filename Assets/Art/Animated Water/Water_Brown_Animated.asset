@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Water_Brown_Animated
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: -2031333944730179908, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  - {fileID: 1155561705, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  - {fileID: 1866135199, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  - {fileID: 2082599767, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  - {fileID: -1190761056, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  - {fileID: 474379405, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  - {fileID: -2010942282, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  - {fileID: -1499306580, guid: 227d11e64d16bd7488228dc312a21e14, type: 3}
+  m_MinSpeed: 1
+  m_MaxSpeed: 1
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 1
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

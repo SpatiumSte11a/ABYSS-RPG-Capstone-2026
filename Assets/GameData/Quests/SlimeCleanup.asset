@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42e6403420234ddab7af5066151b20ce, type: 3}
+  m_Name: SlimeCleanup
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questId: slime_cleanup
+  displayName: Slime Cleanup
+  description: Defeat 5 slimes in the Slime Forest beyond the north gate.
+  objectives:
+  - type: 0
+    targetId: slime
+    item: {fileID: 0}
+    requiredAmount: 5
+    description: Defeat slimes
+  prerequisite: {fileID: 0}
+  nextQuest: {fileID: 11400000, guid: f7377e5966fd423282ee3705c54f689c, type: 2}
+  showEndingOnReward: 0
+  experience: 300
+  items:
+  - item: {fileID: 11400000, guid: ce9a6537cbe12d647a38e30ef17348e3, type: 2}
+    count: 3
+  gold: 150
+  returnToNpc: 1
+  offerText: "Slimes from the northern forest have been creeping into our fields. We used to see a few, but their numbers have grown lately. Could you clear out five? I'll have your reward ready."
+  inProgressText: The Slime Forest lies beyond the north gate. Be careful out there.
+  readyText: "You've given the farmers some breathing room. Here is what I promised."
+  completedText: "More animals have been coming down from the forest, too. Something must be happening up there. I'll see what I can find out."

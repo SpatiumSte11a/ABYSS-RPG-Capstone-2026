@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_Dragon5
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: 5165697400855327992, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  - {fileID: -2122259541057795811, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  - {fileID: 5819490082734488790, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  - {fileID: 1169360482872933552, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  - {fileID: -7300820958692356472, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  - {fileID: 7328958849903993407, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  - {fileID: 6358094407146920112, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  - {fileID: 8699872620954678162, guid: 40bfc1641bf945a58cd00a3c4429fd95, type: 3}
+  framesPerSecond: 10

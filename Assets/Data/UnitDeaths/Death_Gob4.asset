@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_Gob4
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: -824711094007793089, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  - {fileID: 1171634103140840798, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  - {fileID: -1246739185713005250, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  - {fileID: 5662139721039574223, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  - {fileID: -1343822467382723731, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  - {fileID: -1140847345790213676, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  - {fileID: 8039543831312029011, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  - {fileID: 4480623045700568979, guid: 1bb9c9632ab350bdbbcd409b06a1d78e, type: 3}
+  framesPerSecond: 10

@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 877032d33e384599bef2eeb23231f4cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5522297913367467478
+    second: Golem4_GroundBlade_Rise_32x48_0
+  - first:
+      213: 6031325809822156947
+    second: Golem4_GroundBlade_Rise_32x48_1
+  - first:
+      213: 9092797443578364326
+    second: Golem4_GroundBlade_Rise_32x48_2
+  - first:
+      213: -5747018890377549410
+    second: Golem4_GroundBlade_Rise_32x48_3
+  - first:
+      213: -6200743457923546334
+    second: Golem4_GroundBlade_Rise_32x48_4
+  - first:
+      213: 5419815174516807873
+    second: Golem4_GroundBlade_Rise_32x48_5
+  - first:
+      213: 4863256411924316919
+    second: Golem4_GroundBlade_Rise_32x48_6
+  - first:
+      213: 6661838471416568296
+    second: Golem4_GroundBlade_Rise_32x48_7
+  - first:
+      213: 7076058984911816144
+    second: Golem4_GroundBlade_Rise_32x48_8
+  - first:
+      213: 6934963418831226884
+    second: Golem4_GroundBlade_Rise_32x48_9
+  - first:
+      213: -4782872338369928310
+    second: Golem4_GroundBlade_Rise_32x48_10
+  - first:
+      213: 8385230988548295745
+    second: Golem4_GroundBlade_Rise_32x48_11
+  - first:
+      213: 8131789502143914363
+    second: Golem4_GroundBlade_Rise_32x48_12
+  - first:
+      213: 6627032506244715465
+    second: Golem4_GroundBlade_Rise_32x48_13
+  - first:
+      213: -4691753983381795121
+    second: Golem4_GroundBlade_Rise_32x48_14
+  - first:
+      213: -9027781123689987236
+    second: Golem4_GroundBlade_Rise_32x48_15
+  - first:
+      213: -4941123638374738623
+    second: Golem4_GroundBlade_Rise_32x48_16
+  - first:
+      213: 5231292600950888627
+    second: Golem4_GroundBlade_Rise_32x48_17
+  - first:
+      213: 8616181701316834652
+    second: Golem4_GroundBlade_Rise_32x48_18
+  - first:
+      213: -8842284092111229653
+    second: Golem4_GroundBlade_Rise_32x48_19
+  - first:
+      213: -5529906085057810611
+    second: Golem4_GroundBlade_Rise_32x48_20
+  - first:
+      213: -8327938858659313157
+    second: Golem4_GroundBlade_Rise_32x48_21
+  - first:
+      213: 7812960361351596780
+    second: Golem4_GroundBlade_Rise_32x48_22
+  - first:
+      213: 8443532021713557032
+    second: Golem4_GroundBlade_Rise_32x48_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d8646962aa4de689e0804a92ddae24
+      internalID: 5522297913367467478
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e17da8c84644ec8807fc8f49aee2f0
+      internalID: 6031325809822156947
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49eda1afefd44749f7dd8aae43dbbed
+      internalID: 9092797443578364326
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f3575985684460a74d7e61c3c1db3c
+      internalID: -5747018890377549410
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17828e9d9bc14d5a91c479236490f77a
+      internalID: -6200743457923546334
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9971074f996646cfab5c55e4c2b3a5bc
+      internalID: 5419815174516807873
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a89c2884224211ab2ca7eeee459d3d
+      internalID: 4863256411924316919
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36b1eb546fa49e89fc64b864e1571c9
+      internalID: 6661838471416568296
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ab7a71c8424e54850b0c8569a4c5d0
+      internalID: 7076058984911816144
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c7fd63fada448880cf898b3731a2ba
+      internalID: 6934963418831226884
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f55fad592d422798929269fbc4a263
+      internalID: -4782872338369928310
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bbc10c0ff941e6ba7e24e204b738e3
+      internalID: 8385230988548295745
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3756439d09a24759830bfde2bbd8c7ff
+      internalID: 8131789502143914363
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434bd3e77ce24b57b5ccaf2db1903c46
+      internalID: 6627032506244715465
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9e00bafb3e434c8f4bf773fd178b5a
+      internalID: -4691753983381795121
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_15
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d05a87c3aa245d1b1c4ae5442fb0c21
+      internalID: -9027781123689987236
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f911782beef64f25bd8de8aafbcc501b
+      internalID: -4941123638374738623
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_17
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b393f0d6ff104739bc1ae4a039dd356e
+      internalID: 5231292600950888627
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_18
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c28225041e640ae90d893a6900d0687
+      internalID: 8616181701316834652
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_19
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56700db9488d41179a36f559d68ef112
+      internalID: -8842284092111229653
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_20
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a7f67984e345eebe239badbcb70bf1
+      internalID: -5529906085057810611
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_21
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff0abeaa1af4670bc77e448fa04d4e7
+      internalID: -8327938858659313157
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_22
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e4a88f5e564d6c84bf39fc68ad80a5
+      internalID: 7812960361351596780
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem4_GroundBlade_Rise_32x48_23
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfdebc7f41d45b3aea9c7e277bfd7f5
+      internalID: 8443532021713557032
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData:
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Golem4_GroundBlade_Rise_32x48_0: 5522297913367467478
+      Golem4_GroundBlade_Rise_32x48_1: 6031325809822156947
+      Golem4_GroundBlade_Rise_32x48_2: 9092797443578364326
+      Golem4_GroundBlade_Rise_32x48_3: -5747018890377549410
+      Golem4_GroundBlade_Rise_32x48_4: -6200743457923546334
+      Golem4_GroundBlade_Rise_32x48_5: 5419815174516807873
+      Golem4_GroundBlade_Rise_32x48_6: 4863256411924316919
+      Golem4_GroundBlade_Rise_32x48_7: 6661838471416568296
+      Golem4_GroundBlade_Rise_32x48_8: 7076058984911816144
+      Golem4_GroundBlade_Rise_32x48_9: 6934963418831226884
+      Golem4_GroundBlade_Rise_32x48_10: -4782872338369928310
+      Golem4_GroundBlade_Rise_32x48_11: 8385230988548295745
+      Golem4_GroundBlade_Rise_32x48_12: 8131789502143914363
+      Golem4_GroundBlade_Rise_32x48_13: 6627032506244715465
+      Golem4_GroundBlade_Rise_32x48_14: -4691753983381795121
+      Golem4_GroundBlade_Rise_32x48_15: -9027781123689987236
+      Golem4_GroundBlade_Rise_32x48_16: -4941123638374738623
+      Golem4_GroundBlade_Rise_32x48_17: 5231292600950888627
+      Golem4_GroundBlade_Rise_32x48_18: 8616181701316834652
+      Golem4_GroundBlade_Rise_32x48_19: -8842284092111229653
+      Golem4_GroundBlade_Rise_32x48_20: -5529906085057810611
+      Golem4_GroundBlade_Rise_32x48_21: -8327938858659313157
+      Golem4_GroundBlade_Rise_32x48_22: 7812960361351596780
+      Golem4_GroundBlade_Rise_32x48_23: 8443532021713557032
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

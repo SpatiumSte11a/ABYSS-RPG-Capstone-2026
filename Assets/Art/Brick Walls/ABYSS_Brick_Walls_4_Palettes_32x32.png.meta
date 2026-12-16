@@ -1,0 +1,3074 @@
+fileFormatVersion: 2
+guid: 43f210c1c3462ad48b4ad39a74e31de4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 256774936150970444
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_0
+  - first:
+      213: 5148226289826870638
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_1
+  - first:
+      213: -2417477179346123860
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_2
+  - first:
+      213: -394576887298878072
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_3
+  - first:
+      213: 6696039356562761825
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_4
+  - first:
+      213: -6915245025683002040
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_5
+  - first:
+      213: -8713843870998412937
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_6
+  - first:
+      213: -2567936837394991859
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_7
+  - first:
+      213: 9098263948897584274
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_8
+  - first:
+      213: 5965498863804409091
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_9
+  - first:
+      213: -1707086943789179973
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_10
+  - first:
+      213: -6016287249027215650
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_11
+  - first:
+      213: -6008350134682411756
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_12
+  - first:
+      213: 2844214867241175791
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_13
+  - first:
+      213: -5650537883658154245
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_14
+  - first:
+      213: -5900055999663447237
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_15
+  - first:
+      213: 3838928230121875640
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_16
+  - first:
+      213: 2582854658431237565
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_17
+  - first:
+      213: -7735957382373986328
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_18
+  - first:
+      213: -7163277785026508710
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_19
+  - first:
+      213: -7956921503084991975
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_20
+  - first:
+      213: 7053054368650836291
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_21
+  - first:
+      213: -4150522304923256250
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_22
+  - first:
+      213: -8320686782474648198
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_23
+  - first:
+      213: -2605796331164095989
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_24
+  - first:
+      213: 1311735722333713661
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_25
+  - first:
+      213: 6545501673502259423
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_26
+  - first:
+      213: -8148979732973288434
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_27
+  - first:
+      213: -5873929937291799840
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_28
+  - first:
+      213: 1530411998685769631
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_29
+  - first:
+      213: -3482274027411990995
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_30
+  - first:
+      213: 5492786993474981664
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_31
+  - first:
+      213: 7358128355282507274
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_32
+  - first:
+      213: -4725872148192063660
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_33
+  - first:
+      213: -8441515695563647105
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_34
+  - first:
+      213: 7067492394112637877
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_35
+  - first:
+      213: -4582540524390860476
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_36
+  - first:
+      213: 2374481662934711899
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_37
+  - first:
+      213: 943261691553762450
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_38
+  - first:
+      213: -3455336778810850992
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_39
+  - first:
+      213: 5263267641015863746
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_40
+  - first:
+      213: -1312614430946372997
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_41
+  - first:
+      213: -7253465272152756419
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_42
+  - first:
+      213: -7872280805483926445
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_43
+  - first:
+      213: 7258693252817973578
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_44
+  - first:
+      213: -3412020464817849950
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_45
+  - first:
+      213: 1220022743498812756
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_46
+  - first:
+      213: -8286153506290826918
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_47
+  - first:
+      213: 2805289250622331597
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_48
+  - first:
+      213: 1040949866861562713
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_49
+  - first:
+      213: 4168299025425073660
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_50
+  - first:
+      213: -5032200924620880599
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_51
+  - first:
+      213: -2964417150926080991
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_52
+  - first:
+      213: 6013441125721192377
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_53
+  - first:
+      213: -3862274184613097919
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_54
+  - first:
+      213: -5032034021570794
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_55
+  - first:
+      213: 6551811162343852530
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_56
+  - first:
+      213: -7307814483600207400
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_57
+  - first:
+      213: -4771178494289393479
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_58
+  - first:
+      213: -4809555210234453541
+    second: ABYSS_Brick_Walls_4_Palettes_32x32_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c409088a17f309300800000000000000
+      internalID: 256774936150970444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65357cb88c227740800000000000000
+      internalID: 5148226289826870638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca306705055637ed0800000000000000
+      internalID: -2417477179346123860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88598fb596e268af0800000000000000
+      internalID: -394576887298878072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16865f1515c1dec50800000000000000
+      internalID: 6696039356562761825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84da065a94d1800a0800000000000000
+      internalID: -6915245025683002040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771cce0da25321780800000000000000
+      internalID: -8713843870998412937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d057e694d0bdc5cd0800000000000000
+      internalID: -2567936837394991859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29488ca5bd6834e70800000000000000
+      internalID: 9098263948897584274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305ee0d2c95b9c250800000000000000
+      internalID: 5965498863804409091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb1dba18753f48e0800000000000000
+      internalID: -1707086943789179973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede45076f9ad18ca0800000000000000
+      internalID: -6016287249027215650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d9518d26d0e9ca0800000000000000
+      internalID: -6008350134682411756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea8bca3a5ea87720800000000000000
+      internalID: 2844214867241175791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe0bae8bb14591b0800000000000000
+      internalID: -5650537883658154245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33e521045ace1ea0800000000000000
+      internalID: -5900055999663447237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b822a2c2ec964530800000000000000
+      internalID: 3838928230121875640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdb14690a428d320800000000000000
+      internalID: 2582854658431237565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efa9026fbb54a490800000000000000
+      internalID: -7735957382373986328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a584c04aecce69c90800000000000000
+      internalID: -7163277785026508710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aa3feec06539190800000000000000
+      internalID: -7956921503084991975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34933f0649b71e160800000000000000
+      internalID: 7053054368650836291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ab6be34f16666c0800000000000000
+      internalID: -4150522304923256250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a758f4bc47bf68c80800000000000000
+      internalID: -8320686782474648198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aa2fbfa0a56dbd0800000000000000
+      internalID: -2605796331164095989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df434e880b8343210800000000000000
+      internalID: 1311735722333713661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8b3dda71b46da50800000000000000
+      internalID: 6545501673502259423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e040546ab1209ee80800000000000000
+      internalID: -8148979732973288434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2903ce7db9b7ea0800000000000000
+      internalID: -5873929937291799840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f29a5ba9d1d3510800000000000000
+      internalID: 1530411998685769631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d261a81d83a7cafc0800000000000000
+      internalID: -3482274027411990995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f46f42bac4a3c40800000000000000
+      internalID: 5492786993474981664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06d75c01c25d1660800000000000000
+      internalID: 7358128355282507274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f8919e1545a6eb0800000000000000
+      internalID: -4725872148192063660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f775b003336b9da80800000000000000
+      internalID: -8441515695563647105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbdbd323e6c41260800000000000000
+      internalID: 7067492394112637877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449b9d22cab8760c0800000000000000
+      internalID: -4582540524390860476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ef6eced7ad3f020800000000000000
+      internalID: 2374481662934711899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ccb47c283271d00800000000000000
+      internalID: 943261691553762450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05103afb18d2c00d0800000000000000
+      internalID: -3455336778810850992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c90f849802ea0940800000000000000
+      internalID: 5263267641015863746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72d36c2128a8cde0800000000000000
+      internalID: -1312614430946372997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fe3b6f3c3865b90800000000000000
+      internalID: -7253465272152756419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c2109015a00c290800000000000000
+      internalID: -7872280805483926445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a417db32e0f0cb460800000000000000
+      internalID: 7258693252817973578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a93b24077116a0d0800000000000000
+      internalID: -3412020464817849950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45de424a8346ee010800000000000000
+      internalID: 1220022743498812756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a518d27b94ba10d80800000000000000
+      internalID: -8286153506290826918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_48
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcad09bd5b36ee620800000000000000
+      internalID: 2805289250622331597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_49
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b06438362327e00800000000000000
+      internalID: 1040949866861562713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5811801e5c8d930800000000000000
+      internalID: 4168299025425073660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_51
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9258499bbe70a2ab0800000000000000
+      internalID: -5032200924620880599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_52
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124b9f0be464cd6d0800000000000000
+      internalID: -2964417150926080991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_53
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b73650e7d8047350800000000000000
+      internalID: 6013441125721192377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_54
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e89f0a712766ac0800000000000000
+      internalID: -3862274184613097919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_55
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61785a7446f1eeff0800000000000000
+      internalID: -5032034021570794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_56
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9c1f60a85bcea50800000000000000
+      internalID: 6551811162343852530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_57
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d11e84127d659a90800000000000000
+      internalID: -7307814483600207400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_58
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8c5ef207e59cdb0800000000000000
+      internalID: -4771178494289393479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_59
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1a856b407014db0800000000000000
+      internalID: -4809555210234453541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f54cc2ecd14e38e40a34d0018fc4a95a
+      internalID: -1799660122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_61
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ed58a7ce1136748a0c407eb0534a80
+      internalID: 1662422445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_62
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87983007c91d8754ab4fea94b0db65fc
+      internalID: -1335222595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_63
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f5edd5f53a9ce448df412e56bd47fd
+      internalID: -773199074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_64
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48082f60e720daf4e80477684f999193
+      internalID: -67909976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_65
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5959012b110a4db448653f596e9115c9
+      internalID: -1908065454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_66
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4693e50e49b1b64458d7d1c68cb7b689
+      internalID: -1129413623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_67
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb3b024d3b3e42d4aa3472410e272bfa
+      internalID: -434090814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_68
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53eae33239c46746956b15a5d3085e2
+      internalID: -1895378811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_69
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa1c86a5f46a809468948693c8e2bf62
+      internalID: -171218481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb3691c1de418aa41adc899f68dae17d
+      internalID: 33969370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_71
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2448318382b6a340845d3539c236b2e
+      internalID: -1640052386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_72
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b36ddbaad187236418d1857440783abf
+      internalID: 1149756603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_73
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d025ffc453562428c59e833c1fbfc6
+      internalID: 1525709459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_74
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62849690070545947be4727b0266014e
+      internalID: -664082083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_75
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbc26eed6df29b47a050b33ac65b885
+      internalID: -1115660109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_76
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74041a9c66b08b848ab3eb1d857a5cf9
+      internalID: -1368501403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_77
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1bcc9180cc242449f41f4377bdd3e5
+      internalID: 1551722126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_78
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d796607a35f440e459403f358c6d1d62
+      internalID: -1446974493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_79
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be7ff4df75bcf5f49baf85401a3dbfe3
+      internalID: -1247076916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa9c169284f322f4fb01be3394a03280
+      internalID: 2077032345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_81
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e314184d2b692dd4cba75af43c402efd
+      internalID: -2083366885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_82
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e58d1f6cc375f0468cefccd257c7f75
+      internalID: -1532266060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_83
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a489ca8803423524c92be3705fbce35e
+      internalID: -2046749397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_84
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d415b85f844c844a847ba5a91359811
+      internalID: 1364925107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_85
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5cb8f9ac78ec5d40a7d4e19272216bb
+      internalID: 16282072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_86
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61eeeba60bd73f74f9df6848f56a1d0f
+      internalID: 613871210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_87
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cff8ba7dbc8c2143be7f2697fb047ca
+      internalID: -1790768024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_88
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb1571a47ba305b4d8ed11a7810df05e
+      internalID: 1142161288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_89
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58660bc9370872848a8ea5b510fc7486
+      internalID: -1305100613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8f7bcca270edc4186846c0c2040f87
+      internalID: 1126614179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_91
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6df8e7bf3d08e843985d59d2ae94f3c
+      internalID: 1512373612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_92
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07af6ebc23df1a644b91c4d9275fe787
+      internalID: -299537372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_93
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5589f526787863d41b8b4c204fbccc93
+      internalID: 34360407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_94
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b25296573b18548a128b484dc6bebd
+      internalID: -1376801655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_95
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43577a920602bbb49abb986a8390b861
+      internalID: 320635393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_96
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e12c6bbd95716348ba7d06beb714313
+      internalID: 1145726940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_97
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94c3ef4e6c0cfba46b47d44cc55abae3
+      internalID: 1379734065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_98
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97451879ff3d0c64395992b0b82086d1
+      internalID: 217917702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_99
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8596f3701817749a71202857f8a6b2
+      internalID: 1405894458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79e4f1afd4f4ad74bb9550fe93704487
+      internalID: -163817432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_101
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf3e85ba80d4b044ea98853b3a9ab4e1
+      internalID: -1717126270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_102
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28accfe555e08c24da331050317df585
+      internalID: 1374477765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_103
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5936df9f1d055c4ab5e4583954b1444
+      internalID: 1733130525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_104
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc0090517a3bd447b91d7a8236e9d27
+      internalID: 1667495318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_105
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef4019aec7d1504783cacec3adc70d6
+      internalID: 983095140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_106
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e0c979206e8ebf4f89cdd85da02a25f
+      internalID: 553960259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_107
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 092280d551cc71f4a9d5a2bb5bac9380
+      internalID: 443193322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_108
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2c20fb87084364bb809493428856cc
+      internalID: 652131525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_109
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b03676a58fafe4faea3dfda80b95b2
+      internalID: -1567929377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edd369e571baadd4a9e138cc20ba166b
+      internalID: 45075673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_111
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 700cc64432ea05f45bac1fec046602ca
+      internalID: -1241617015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_112
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a31fae212a1e542ac116a48bcdfad3
+      internalID: -1347714465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_113
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab6c9e9e712e7714a81306d59db6c558
+      internalID: 651009142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_114
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b8cb6b3acb4f51499dae4906eeefd47
+      internalID: -228943067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_115
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03147d79957c9bc40a7c695954a39fd0
+      internalID: -1931444108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_116
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479d15c13831345439bf826a3ee0c87d
+      internalID: 1675682283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_117
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e2bb0746a1af44cb94d3155e932165
+      internalID: 102309832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_118
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8953f83bf3a35b44f907ee1422719caa
+      internalID: -990435882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ABYSS_Brick_Walls_4_Palettes_32x32_119
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dcb1b6e5862cee4ba7223d7ae04865d
+      internalID: 953359384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f2bfe251eabfdff4c84d32464b72d068
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ABYSS_Brick_Walls_4_Palettes_32x32_0: 256774936150970444
+      ABYSS_Brick_Walls_4_Palettes_32x32_1: 5148226289826870638
+      ABYSS_Brick_Walls_4_Palettes_32x32_10: -1707086943789179973
+      ABYSS_Brick_Walls_4_Palettes_32x32_100: -163817432
+      ABYSS_Brick_Walls_4_Palettes_32x32_101: -1717126270
+      ABYSS_Brick_Walls_4_Palettes_32x32_102: 1374477765
+      ABYSS_Brick_Walls_4_Palettes_32x32_103: 1733130525
+      ABYSS_Brick_Walls_4_Palettes_32x32_104: 1667495318
+      ABYSS_Brick_Walls_4_Palettes_32x32_105: 983095140
+      ABYSS_Brick_Walls_4_Palettes_32x32_106: 553960259
+      ABYSS_Brick_Walls_4_Palettes_32x32_107: 443193322
+      ABYSS_Brick_Walls_4_Palettes_32x32_108: 652131525
+      ABYSS_Brick_Walls_4_Palettes_32x32_109: -1567929377
+      ABYSS_Brick_Walls_4_Palettes_32x32_11: -6016287249027215650
+      ABYSS_Brick_Walls_4_Palettes_32x32_110: 45075673
+      ABYSS_Brick_Walls_4_Palettes_32x32_111: -1241617015
+      ABYSS_Brick_Walls_4_Palettes_32x32_112: -1347714465
+      ABYSS_Brick_Walls_4_Palettes_32x32_113: 651009142
+      ABYSS_Brick_Walls_4_Palettes_32x32_114: -228943067
+      ABYSS_Brick_Walls_4_Palettes_32x32_115: -1931444108
+      ABYSS_Brick_Walls_4_Palettes_32x32_116: 1675682283
+      ABYSS_Brick_Walls_4_Palettes_32x32_117: 102309832
+      ABYSS_Brick_Walls_4_Palettes_32x32_118: -990435882
+      ABYSS_Brick_Walls_4_Palettes_32x32_119: 953359384
+      ABYSS_Brick_Walls_4_Palettes_32x32_12: -6008350134682411756
+      ABYSS_Brick_Walls_4_Palettes_32x32_13: 2844214867241175791
+      ABYSS_Brick_Walls_4_Palettes_32x32_14: -5650537883658154245
+      ABYSS_Brick_Walls_4_Palettes_32x32_15: -5900055999663447237
+      ABYSS_Brick_Walls_4_Palettes_32x32_16: 3838928230121875640
+      ABYSS_Brick_Walls_4_Palettes_32x32_17: 2582854658431237565
+      ABYSS_Brick_Walls_4_Palettes_32x32_18: -7735957382373986328
+      ABYSS_Brick_Walls_4_Palettes_32x32_19: -7163277785026508710
+      ABYSS_Brick_Walls_4_Palettes_32x32_2: -2417477179346123860
+      ABYSS_Brick_Walls_4_Palettes_32x32_20: -7956921503084991975
+      ABYSS_Brick_Walls_4_Palettes_32x32_21: 7053054368650836291
+      ABYSS_Brick_Walls_4_Palettes_32x32_22: -4150522304923256250
+      ABYSS_Brick_Walls_4_Palettes_32x32_23: -8320686782474648198
+      ABYSS_Brick_Walls_4_Palettes_32x32_24: -2605796331164095989
+      ABYSS_Brick_Walls_4_Palettes_32x32_25: 1311735722333713661
+      ABYSS_Brick_Walls_4_Palettes_32x32_26: 6545501673502259423
+      ABYSS_Brick_Walls_4_Palettes_32x32_27: -8148979732973288434
+      ABYSS_Brick_Walls_4_Palettes_32x32_28: -5873929937291799840
+      ABYSS_Brick_Walls_4_Palettes_32x32_29: 1530411998685769631
+      ABYSS_Brick_Walls_4_Palettes_32x32_3: -394576887298878072
+      ABYSS_Brick_Walls_4_Palettes_32x32_30: -3482274027411990995
+      ABYSS_Brick_Walls_4_Palettes_32x32_31: 5492786993474981664
+      ABYSS_Brick_Walls_4_Palettes_32x32_32: 7358128355282507274
+      ABYSS_Brick_Walls_4_Palettes_32x32_33: -4725872148192063660
+      ABYSS_Brick_Walls_4_Palettes_32x32_34: -8441515695563647105
+      ABYSS_Brick_Walls_4_Palettes_32x32_35: 7067492394112637877
+      ABYSS_Brick_Walls_4_Palettes_32x32_36: -4582540524390860476
+      ABYSS_Brick_Walls_4_Palettes_32x32_37: 2374481662934711899
+      ABYSS_Brick_Walls_4_Palettes_32x32_38: 943261691553762450
+      ABYSS_Brick_Walls_4_Palettes_32x32_39: -3455336778810850992
+      ABYSS_Brick_Walls_4_Palettes_32x32_4: 6696039356562761825
+      ABYSS_Brick_Walls_4_Palettes_32x32_40: 5263267641015863746
+      ABYSS_Brick_Walls_4_Palettes_32x32_41: -1312614430946372997
+      ABYSS_Brick_Walls_4_Palettes_32x32_42: -7253465272152756419
+      ABYSS_Brick_Walls_4_Palettes_32x32_43: -7872280805483926445
+      ABYSS_Brick_Walls_4_Palettes_32x32_44: 7258693252817973578
+      ABYSS_Brick_Walls_4_Palettes_32x32_45: -3412020464817849950
+      ABYSS_Brick_Walls_4_Palettes_32x32_46: 1220022743498812756
+      ABYSS_Brick_Walls_4_Palettes_32x32_47: -8286153506290826918
+      ABYSS_Brick_Walls_4_Palettes_32x32_48: 2805289250622331597
+      ABYSS_Brick_Walls_4_Palettes_32x32_49: 1040949866861562713
+      ABYSS_Brick_Walls_4_Palettes_32x32_5: -6915245025683002040
+      ABYSS_Brick_Walls_4_Palettes_32x32_50: 4168299025425073660
+      ABYSS_Brick_Walls_4_Palettes_32x32_51: -5032200924620880599
+      ABYSS_Brick_Walls_4_Palettes_32x32_52: -2964417150926080991
+      ABYSS_Brick_Walls_4_Palettes_32x32_53: 6013441125721192377
+      ABYSS_Brick_Walls_4_Palettes_32x32_54: -3862274184613097919
+      ABYSS_Brick_Walls_4_Palettes_32x32_55: -5032034021570794
+      ABYSS_Brick_Walls_4_Palettes_32x32_56: 6551811162343852530
+      ABYSS_Brick_Walls_4_Palettes_32x32_57: -7307814483600207400
+      ABYSS_Brick_Walls_4_Palettes_32x32_58: -4771178494289393479
+      ABYSS_Brick_Walls_4_Palettes_32x32_59: -4809555210234453541
+      ABYSS_Brick_Walls_4_Palettes_32x32_6: -8713843870998412937
+      ABYSS_Brick_Walls_4_Palettes_32x32_60: -1799660122
+      ABYSS_Brick_Walls_4_Palettes_32x32_61: 1662422445
+      ABYSS_Brick_Walls_4_Palettes_32x32_62: -1335222595
+      ABYSS_Brick_Walls_4_Palettes_32x32_63: -773199074
+      ABYSS_Brick_Walls_4_Palettes_32x32_64: -67909976
+      ABYSS_Brick_Walls_4_Palettes_32x32_65: -1908065454
+      ABYSS_Brick_Walls_4_Palettes_32x32_66: -1129413623
+      ABYSS_Brick_Walls_4_Palettes_32x32_67: -434090814
+      ABYSS_Brick_Walls_4_Palettes_32x32_68: -1895378811
+      ABYSS_Brick_Walls_4_Palettes_32x32_69: -171218481
+      ABYSS_Brick_Walls_4_Palettes_32x32_7: -2567936837394991859
+      ABYSS_Brick_Walls_4_Palettes_32x32_70: 33969370
+      ABYSS_Brick_Walls_4_Palettes_32x32_71: -1640052386
+      ABYSS_Brick_Walls_4_Palettes_32x32_72: 1149756603
+      ABYSS_Brick_Walls_4_Palettes_32x32_73: 1525709459
+      ABYSS_Brick_Walls_4_Palettes_32x32_74: -664082083
+      ABYSS_Brick_Walls_4_Palettes_32x32_75: -1115660109
+      ABYSS_Brick_Walls_4_Palettes_32x32_76: -1368501403
+      ABYSS_Brick_Walls_4_Palettes_32x32_77: 1551722126
+      ABYSS_Brick_Walls_4_Palettes_32x32_78: -1446974493
+      ABYSS_Brick_Walls_4_Palettes_32x32_79: -1247076916
+      ABYSS_Brick_Walls_4_Palettes_32x32_8: 9098263948897584274
+      ABYSS_Brick_Walls_4_Palettes_32x32_80: 2077032345
+      ABYSS_Brick_Walls_4_Palettes_32x32_81: -2083366885
+      ABYSS_Brick_Walls_4_Palettes_32x32_82: -1532266060
+      ABYSS_Brick_Walls_4_Palettes_32x32_83: -2046749397
+      ABYSS_Brick_Walls_4_Palettes_32x32_84: 1364925107
+      ABYSS_Brick_Walls_4_Palettes_32x32_85: 16282072
+      ABYSS_Brick_Walls_4_Palettes_32x32_86: 613871210
+      ABYSS_Brick_Walls_4_Palettes_32x32_87: -1790768024
+      ABYSS_Brick_Walls_4_Palettes_32x32_88: 1142161288
+      ABYSS_Brick_Walls_4_Palettes_32x32_89: -1305100613
+      ABYSS_Brick_Walls_4_Palettes_32x32_9: 5965498863804409091
+      ABYSS_Brick_Walls_4_Palettes_32x32_90: 1126614179
+      ABYSS_Brick_Walls_4_Palettes_32x32_91: 1512373612
+      ABYSS_Brick_Walls_4_Palettes_32x32_92: -299537372
+      ABYSS_Brick_Walls_4_Palettes_32x32_93: 34360407
+      ABYSS_Brick_Walls_4_Palettes_32x32_94: -1376801655
+      ABYSS_Brick_Walls_4_Palettes_32x32_95: 320635393
+      ABYSS_Brick_Walls_4_Palettes_32x32_96: 1145726940
+      ABYSS_Brick_Walls_4_Palettes_32x32_97: 1379734065
+      ABYSS_Brick_Walls_4_Palettes_32x32_98: 217917702
+      ABYSS_Brick_Walls_4_Palettes_32x32_99: 1405894458
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

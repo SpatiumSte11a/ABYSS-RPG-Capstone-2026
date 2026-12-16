@@ -1,0 +1,583 @@
+fileFormatVersion: 2
+guid: 0afa1e24063eaf04ba6b856ff897565a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -86014996928587499
+    second: WarriorExecutionBuried_0
+  - first:
+      213: -831588960192572492
+    second: WarriorExecutionBuried_1
+  - first:
+      213: 7735643984381635134
+    second: WarriorExecutionBuried_2
+  - first:
+      213: 5024194096355974922
+    second: WarriorExecutionBuried_3
+  - first:
+      213: -5628009661659283621
+    second: WarriorExecutionBuried_4
+  - first:
+      213: -8028255767480579468
+    second: WarriorExecutionBuried_5
+  - first:
+      213: -4131422944107351536
+    second: WarriorExecutionBuried_6
+  - first:
+      213: -9000772770906710630
+    second: WarriorExecutionBuried_7
+  - first:
+      213: 1091741003487499621
+    second: WarriorExecutionBuried_8
+  - first:
+      213: -2709877185129199567
+    second: WarriorExecutionBuried_9
+  - first:
+      213: 994182825265423505
+    second: WarriorExecutionBuried_10
+  - first:
+      213: -1090444682441282022
+    second: WarriorExecutionBuried_11
+  - first:
+      213: 5559986921304937268
+    second: WarriorExecutionBuried_12
+  - first:
+      213: 4994964458877762881
+    second: WarriorExecutionBuried_13
+  - first:
+      213: -1904526198492722388
+    second: WarriorExecutionBuried_14
+  - first:
+      213: 3024227676509484415
+    second: WarriorExecutionBuried_15
+  - first:
+      213: 780179389267193530
+    second: WarriorExecutionBuried_16
+  - first:
+      213: -5753177797178446510
+    second: WarriorExecutionBuried_17
+  - first:
+      213: -41258373664499193
+    second: WarriorExecutionBuried_18
+  - first:
+      213: 99096734317380050
+    second: WarriorExecutionBuried_19
+  - first:
+      213: -9027262587938790729
+    second: WarriorExecutionBuried_20
+  - first:
+      213: 7784501667699998313
+    second: WarriorExecutionBuried_21
+  - first:
+      213: -2707449097984218778
+    second: WarriorExecutionBuried_22
+  - first:
+      213: -6688975271415476599
+    second: WarriorExecutionBuried_23
+  - first:
+      213: 6816878996915507618
+    second: WarriorExecutionBuried_24
+  - first:
+      213: 3760523240297732020
+    second: WarriorExecutionBuried_25
+  - first:
+      213: 4139599588198273796
+    second: WarriorExecutionBuried_26
+  - first:
+      213: -3982877830106760344
+    second: WarriorExecutionBuried_27
+  - first:
+      213: -1578159241602344537
+    second: WarriorExecutionBuried_28
+  - first:
+      213: -6691232309363624154
+    second: WarriorExecutionBuried_29
+  - first:
+      213: -8368719352452271440
+    second: WarriorExecutionBuried_30
+  - first:
+      213: 4646814893752787078
+    second: WarriorExecutionBuried_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1946dbd130c0ccd00800000000000000
+      internalID: 994182825265423505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1eafd7b656fdd0f0800000000000000
+      internalID: -1090444682441282022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433d23895aa092d40800000000000000
+      internalID: 5559986921304937268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d3c1df5bda15540800000000000000
+      internalID: 4994964458877762881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b8a695383c195e0800000000000000
+      internalID: -1904526198492722388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75b04a7c0738f920800000000000000
+      internalID: 3024227676509484415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c03b9a1b476554c9e12e261b876f74
+      internalID: -2144888213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d2c21813533604cbce232e935704d5
+      internalID: 1579257336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5342779eb938764da03405bfe8866e5
+      internalID: 669510971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081da14aabaee674890631d012e9ad23
+      internalID: 958555203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4446b2c5624553d4bb7d263dcb3c50d4
+      internalID: -137788319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9fdd9c52c6f717489f5c8922be81370
+      internalID: -1611138108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49348f95e4b29a14497f4b062042cfbe
+      internalID: -83339556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0165d1b4539800f45a5290a8f472db5f
+      internalID: -704281349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8605f3b545df122498345fc9709527ba
+      internalID: -1768059354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorExecutionBuried_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 528bb992ccb351846b5f7a9f61e720b4
+      internalID: 1455608933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c221c794438dcd9499be8f452febab4d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WarriorExecutionBuried_00: -2144888213
+      WarriorExecutionBuried_01: 1579257336
+      WarriorExecutionBuried_02: 669510971
+      WarriorExecutionBuried_03: 958555203
+      WarriorExecutionBuried_04: -137788319
+      WarriorExecutionBuried_05: -1611138108
+      WarriorExecutionBuried_06: -83339556
+      WarriorExecutionBuried_07: -704281349
+      WarriorExecutionBuried_08: -1768059354
+      WarriorExecutionBuried_09: 1455608933
+      WarriorExecutionBuried_10: 994182825265423505
+      WarriorExecutionBuried_11: -1090444682441282022
+      WarriorExecutionBuried_12: 5559986921304937268
+      WarriorExecutionBuried_13: 4994964458877762881
+      WarriorExecutionBuried_14: -1904526198492722388
+      WarriorExecutionBuried_15: 3024227676509484415
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

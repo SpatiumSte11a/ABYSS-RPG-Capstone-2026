@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7131305c9a8ed8b4584f7437387725bd, type: 3}
+  m_Name: MeteorShowerSettings
+  m_EditorClassIdentifier: Assembly-CSharp::FireballSettings
+  mode: 2
+  wallHalfLength: 1
+  meteorHeight: 5
+  meteorPortalPrefab: {fileID: 6805929695894081261, guid: 31022f6537155e74b8b3a903bb55a3a3, type: 3}
+  meteorHorizontalOffset: 2.5
+  meteorFallDuration: 0.9
+  missileCount: 1
+  centerHitChancePercent: 60
+  impactDamage: 65
+  wisPercentPerPoint: 1
+  groundDamage: 0
+  burnDamage: 0
+  groundRounds: 3
+  burnTurns: 3
+  missilePrefab: {fileID: 8873947786761190863, guid: f1e551a81db54d52bdb9795a47c8cb16, type: 3}
+  groundPrefab: {fileID: 0}
+  burnPrefab: {fileID: 0}
+  burnHeight: 1
+  impactPrefab: {fileID: 808316769486311263, guid: 9acfb882519cd81428d99cc7c3923491, type: 3}
+  cameraShakeDistance: 0.125
+  cameraShakeDuration: 0.32

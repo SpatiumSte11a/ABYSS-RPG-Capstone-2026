@@ -1,0 +1,1645 @@
+fileFormatVersion: 2
+guid: 6614e2e50077d73449fc3f76373b780c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2954087971820975814
+    second: OriginalClassEquipment_0
+  - first:
+      213: -2648539221994643219
+    second: OriginalClassEquipment_1
+  - first:
+      213: 664129329771783740
+    second: OriginalClassEquipment_2
+  - first:
+      213: -4151500168792393010
+    second: OriginalClassEquipment_3
+  - first:
+      213: 4375965995916498776
+    second: OriginalClassEquipment_4
+  - first:
+      213: 1522953587218476449
+    second: OriginalClassEquipment_5
+  - first:
+      213: 8828028188469716893
+    second: OriginalClassEquipment_6
+  - first:
+      213: -5444405297779410683
+    second: OriginalClassEquipment_7
+  - first:
+      213: 5523926003611583185
+    second: OriginalClassEquipment_8
+  - first:
+      213: -6754883404090220170
+    second: OriginalClassEquipment_9
+  - first:
+      213: 5694072522251544198
+    second: OriginalClassEquipment_10
+  - first:
+      213: 3587096592466728212
+    second: OriginalClassEquipment_11
+  - first:
+      213: -4568145891667740002
+    second: OriginalClassEquipment_12
+  - first:
+      213: 8892183940744100738
+    second: OriginalClassEquipment_13
+  - first:
+      213: -5447618172305511562
+    second: OriginalClassEquipment_14
+  - first:
+      213: -1723197063130221583
+    second: OriginalClassEquipment_15
+  - first:
+      213: 2149921208493194918
+    second: OriginalClassEquipment_16
+  - first:
+      213: 1377355517736688232
+    second: OriginalClassEquipment_17
+  - first:
+      213: 4373315042996405509
+    second: OriginalClassEquipment_18
+  - first:
+      213: 9074606916087239940
+    second: OriginalClassEquipment_19
+  - first:
+      213: -2696663112260507273
+    second: OriginalClassEquipment_20
+  - first:
+      213: -7632182062833714964
+    second: OriginalClassEquipment_21
+  - first:
+      213: -2099517366771925949
+    second: OriginalClassEquipment_22
+  - first:
+      213: -1996205233845156227
+    second: OriginalClassEquipment_23
+  - first:
+      213: -2970985099331837921
+    second: OriginalClassEquipment_24
+  - first:
+      213: 7486691067557318083
+    second: OriginalClassEquipment_25
+  - first:
+      213: 6797768213890814343
+    second: OriginalClassEquipment_26
+  - first:
+      213: 3252871917394614975
+    second: OriginalClassEquipment_27
+  - first:
+      213: -5908548638044167912
+    second: OriginalClassEquipment_28
+  - first:
+      213: -4385220653947650133
+    second: OriginalClassEquipment_29
+  - first:
+      213: -3406387878475946549
+    second: OriginalClassEquipment_30
+  - first:
+      213: -4905881778970812462
+    second: OriginalClassEquipment_31
+  - first:
+      213: 5566693315667307288
+    second: OriginalClassEquipment_32
+  - first:
+      213: 144847922943709612
+    second: OriginalClassEquipment_33
+  - first:
+      213: -825147577344591168
+    second: OriginalClassEquipment_34
+  - first:
+      213: 8837233332297836755
+    second: OriginalClassEquipment_35
+  - first:
+      213: -4939711010092794688
+    second: OriginalClassEquipment_36
+  - first:
+      213: 2404135087791634350
+    second: OriginalClassEquipment_37
+  - first:
+      213: 6214016941353458748
+    second: OriginalClassEquipment_38
+  - first:
+      213: 5877044969180419427
+    second: OriginalClassEquipment_39
+  - first:
+      213: 8864710023348897649
+    second: OriginalClassEquipment_40
+  - first:
+      213: 8079994657272371460
+    second: OriginalClassEquipment_41
+  - first:
+      213: 3734624655549957281
+    second: OriginalClassEquipment_42
+  - first:
+      213: 4653590695399473333
+    second: OriginalClassEquipment_43
+  - first:
+      213: -9140272146555903694
+    second: OriginalClassEquipment_44
+  - first:
+      213: 2375184134040297843
+    second: OriginalClassEquipment_45
+  - first:
+      213: 4973887177664522057
+    second: OriginalClassEquipment_46
+  - first:
+      213: 6827778950099887109
+    second: OriginalClassEquipment_47
+  - first:
+      213: 8680658725063845475
+    second: OriginalClassEquipment_48
+  - first:
+      213: 7243611619604837772
+    second: OriginalClassEquipment_49
+  - first:
+      213: 7069012095222238569
+    second: OriginalClassEquipment_50
+  - first:
+      213: 6449551928401177840
+    second: OriginalClassEquipment_51
+  - first:
+      213: -6255079644026096306
+    second: OriginalClassEquipment_52
+  - first:
+      213: 6175093305866054982
+    second: OriginalClassEquipment_53
+  - first:
+      213: -733925085409538699
+    second: OriginalClassEquipment_54
+  - first:
+      213: -7861764659643195660
+    second: OriginalClassEquipment_55
+  - first:
+      213: 5423602754907891992
+    second: OriginalClassEquipment_56
+  - first:
+      213: 6943214732551549698
+    second: OriginalClassEquipment_57
+  - first:
+      213: -7404883526498572609
+    second: OriginalClassEquipment_58
+  - first:
+      213: 6513216035341434936
+    second: OriginalClassEquipment_59
+  - first:
+      213: -4290487147656583922
+    second: OriginalClassEquipment_60
+  - first:
+      213: 7279052765022358369
+    second: OriginalClassEquipment_61
+  - first:
+      213: -6892672106410065414
+    second: OriginalClassEquipment_62
+  - first:
+      213: -1898675674738498494
+    second: WarriorHelmet_Bronze
+  - first:
+      213: -6405663413417569379
+    second: WarriorHelmet_Silver
+  - first:
+      213: 8056581412555384136
+    second: WarriorHelmet_Gold
+  - first:
+      213: -2350212837077252801
+    second: WarriorHelmet_Emerald
+  - first:
+      213: -3330219174677509127
+    second: WarriorHelmet_Diamond
+  - first:
+      213: 5325643880389505080
+    second: WarriorHelmet_Adamantite
+  - first:
+      213: -6458719289413292300
+    second: WarriorHelmet_Arcanite
+  - first:
+      213: -3511679948076965253
+    second: MageHelmet_Bronze
+  - first:
+      213: -5911520438162888742
+    second: MageHelmet_Silver
+  - first:
+      213: 3052821951645272459
+    second: MageHelmet_Gold
+  - first:
+      213: -3416290952608687025
+    second: MageHelmet_Emerald
+  - first:
+      213: 3003723160422893703
+    second: MageHelmet_Diamond
+  - first:
+      213: -1169042572198261450
+    second: MageHelmet_Adamantite
+  - first:
+      213: 8503619699980114819
+    second: MageHelmet_Arcanite
+  - first:
+      213: 3026108742236709910
+    second: RogueHelmet_Bronze
+  - first:
+      213: 4679999479489678646
+    second: RogueHelmet_Silver
+  - first:
+      213: -7168498741327048792
+    second: RogueHelmet_Gold
+  - first:
+      213: -2694524919196760157
+    second: RogueHelmet_Emerald
+  - first:
+      213: -6711220635876250389
+    second: RogueHelmet_Diamond
+  - first:
+      213: 5785045664171527510
+    second: RogueHelmet_Adamantite
+  - first:
+      213: 9056077638060727075
+    second: RogueHelmet_Arcanite
+  - first:
+      213: -8476817810119534665
+    second: WarriorArmor_Bronze
+  - first:
+      213: -5421971075151392612
+    second: WarriorArmor_Silver
+  - first:
+      213: -5692543523499384373
+    second: WarriorArmor_Gold
+  - first:
+      213: 5031174585251251896
+    second: WarriorArmor_Emerald
+  - first:
+      213: -5034679265958107609
+    second: WarriorArmor_Diamond
+  - first:
+      213: 6929781270579351210
+    second: WarriorArmor_Adamantite
+  - first:
+      213: -7335579670333494732
+    second: WarriorArmor_Arcanite
+  - first:
+      213: 6132538642726699688
+    second: RogueArmor_Bronze
+  - first:
+      213: 8252578729712915813
+    second: RogueArmor_Silver
+  - first:
+      213: 9005531849051000918
+    second: RogueArmor_Gold
+  - first:
+      213: -1978815352772318611
+    second: RogueArmor_Emerald
+  - first:
+      213: 2739250434231534066
+    second: RogueArmor_Diamond
+  - first:
+      213: 8845291783528631545
+    second: RogueArmor_Adamantite
+  - first:
+      213: -1132594036086710654
+    second: RogueArmor_Arcanite
+  - first:
+      213: 5011331272913975145
+    second: WarriorBoots_Bronze
+  - first:
+      213: -5616574741089655137
+    second: WarriorBoots_Silver
+  - first:
+      213: -8384086442787039229
+    second: WarriorBoots_Gold
+  - first:
+      213: 5152075487432600966
+    second: WarriorBoots_Emerald
+  - first:
+      213: -6259979641445758427
+    second: WarriorBoots_Diamond
+  - first:
+      213: -1932718759991648261
+    second: WarriorBoots_Adamantite
+  - first:
+      213: -210784019936569026
+    second: WarriorBoots_Arcanite
+  - first:
+      213: 6312405044896103977
+    second: MageBoots_Bronze
+  - first:
+      213: 1389735436990654616
+    second: MageBoots_Silver
+  - first:
+      213: -1832181810494391062
+    second: MageBoots_Gold
+  - first:
+      213: 7250506702344910002
+    second: MageBoots_Emerald
+  - first:
+      213: 553685224541804035
+    second: MageBoots_Diamond
+  - first:
+      213: -5459753466939815729
+    second: MageBoots_Adamantite
+  - first:
+      213: 3274707667489842015
+    second: MageBoots_Arcanite
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WarriorHelmet_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244698f888c86a5e0800000000000000
+      internalID: -1898675674738498494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorHelmet_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93978c60138a17a0800000000000000
+      internalID: -6405663413417569379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorHelmet_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845e06feb1abecf60800000000000000
+      internalID: 8056581412555384136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorHelmet_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35827b60ed526fd0800000000000000
+      internalID: -2350212837077252801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorHelmet_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb072d0e4fa8c1d0800000000000000
+      internalID: -3330219174677509127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorHelmet_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83079da84ec78e940800000000000000
+      internalID: 5325643880389505080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorHelmet_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4feae8aa6050e56a0800000000000000
+      internalID: -6458719289413292300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageHelmet_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72a20261b1044fc0800000000000000
+      internalID: -3511679948076965253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageHelmet_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7e6d86b7f06fda0800000000000000
+      internalID: -5911520438162888742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageHelmet_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89c456f36dcd5a20800000000000000
+      internalID: 3052821951645272459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageHelmet_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cd0689a75e690d0800000000000000
+      internalID: -3416290952608687025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageHelmet_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788ce9ccc4e5fa920800000000000000
+      internalID: 3003723160422893703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageHelmet_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d40d479f9b6cfe0800000000000000
+      internalID: -1169042572198261450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageHelmet_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b1452201de20670800000000000000
+      internalID: 8503619699980114819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueHelmet_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61429b83ed5eef920800000000000000
+      internalID: 3026108742236709910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueHelmet_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dcefb1bb2b2f040800000000000000
+      internalID: 4679999479489678646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueHelmet_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afcd560060648c90800000000000000
+      internalID: -7168498741327048792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueHelmet_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7c6d8bcdf1b9ad0800000000000000
+      internalID: -2694524919196760157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueHelmet_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec2355a364fcd2a0800000000000000
+      internalID: -6711220635876250389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueHelmet_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d8b5e816c984050800000000000000
+      internalID: 5785045664171527510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueHelmet_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bd7f271a6adad70800000000000000
+      internalID: 9056077638060727075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorArmor_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7de122d1b4c5a80800000000000000
+      internalID: -8476817810119534665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorArmor_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c909823b80a41c4b0800000000000000
+      internalID: -5421971075151392612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorArmor_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc16e5563d50001b0800000000000000
+      internalID: -5692543523499384373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorArmor_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6cfd401a252d540800000000000000
+      internalID: 5031174585251251896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorArmor_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726ea8ae1e9312ab0800000000000000
+      internalID: -5034679265958107609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorArmor_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae890c99578b2060800000000000000
+      internalID: 6929781270579351210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorArmor_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ae138c729c23a90800000000000000
+      internalID: -7335579670333494732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueArmor_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2c41b67672b1550800000000000000
+      internalID: 6132538642726699688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueArmor_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5659b7171ac078270800000000000000
+      internalID: 8252578729712915813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueArmor_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650d62cd0831afc70800000000000000
+      internalID: 9005531849051000918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueArmor_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6aaaedbbe5d984e0800000000000000
+      internalID: -1978815352772318611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueArmor_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1843bb1c5c30620800000000000000
+      internalID: 2739250434231534066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueArmor_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcc7e3430ac0ca70800000000000000
+      internalID: 8845291783528631545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueArmor_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e535499b73840f0800000000000000
+      internalID: -1132594036086710654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorBoots_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967f7d5dd33db8540800000000000000
+      internalID: 5011331272913975145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorBoots_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f966be6e70bed02b0800000000000000
+      internalID: -5616574741089655137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorBoots_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30892831dcdb5ab80800000000000000
+      internalID: -8384086442787039229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorBoots_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dea64eb59df7740800000000000000
+      internalID: 5152075487432600966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorBoots_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ac272dea51029a0800000000000000
+      internalID: -6259979641445758427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorBoots_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffd6fb178a9d25e0800000000000000
+      internalID: -1932718759991648261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarriorBoots_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e391a57fc05231df0800000000000000
+      internalID: -210784019936569026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageBoots_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e7a6b91fa2a9750800000000000000
+      internalID: 6312405044896103977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageBoots_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898a99d4405594310800000000000000
+      internalID: 1389735436990654616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageBoots_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecbc85c958c296e0800000000000000
+      internalID: -1832181810494391062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageBoots_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b47bd25e69fe9460800000000000000
+      internalID: 7250506702344910002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageBoots_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306523637c51fa700800000000000000
+      internalID: 553685224541804035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageBoots_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc848d9162f0b34b0800000000000000
+      internalID: -5459753466939815729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageBoots_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53eafff549127d20800000000000000
+      internalID: 3274707667489842015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MageBoots_Adamantite: -5459753466939815729
+      MageBoots_Arcanite: 3274707667489842015
+      MageBoots_Bronze: 6312405044896103977
+      MageBoots_Diamond: 553685224541804035
+      MageBoots_Emerald: 7250506702344910002
+      MageBoots_Gold: -1832181810494391062
+      MageBoots_Silver: 1389735436990654616
+      MageHelmet_Adamantite: -1169042572198261450
+      MageHelmet_Arcanite: 8503619699980114819
+      MageHelmet_Bronze: -3511679948076965253
+      MageHelmet_Diamond: 3003723160422893703
+      MageHelmet_Emerald: -3416290952608687025
+      MageHelmet_Gold: 3052821951645272459
+      MageHelmet_Silver: -5911520438162888742
+      OriginalClassEquipment_0: -2954087971820975814
+      OriginalClassEquipment_1: -2648539221994643219
+      OriginalClassEquipment_10: 5694072522251544198
+      OriginalClassEquipment_11: 3587096592466728212
+      OriginalClassEquipment_12: -4568145891667740002
+      OriginalClassEquipment_13: 8892183940744100738
+      OriginalClassEquipment_14: -5447618172305511562
+      OriginalClassEquipment_15: -1723197063130221583
+      OriginalClassEquipment_16: 2149921208493194918
+      OriginalClassEquipment_17: 1377355517736688232
+      OriginalClassEquipment_18: 4373315042996405509
+      OriginalClassEquipment_19: 9074606916087239940
+      OriginalClassEquipment_2: 664129329771783740
+      OriginalClassEquipment_20: -2696663112260507273
+      OriginalClassEquipment_21: -7632182062833714964
+      OriginalClassEquipment_22: -2099517366771925949
+      OriginalClassEquipment_23: -1996205233845156227
+      OriginalClassEquipment_24: -2970985099331837921
+      OriginalClassEquipment_25: 7486691067557318083
+      OriginalClassEquipment_26: 6797768213890814343
+      OriginalClassEquipment_27: 3252871917394614975
+      OriginalClassEquipment_28: -5908548638044167912
+      OriginalClassEquipment_29: -4385220653947650133
+      OriginalClassEquipment_3: -4151500168792393010
+      OriginalClassEquipment_30: -3406387878475946549
+      OriginalClassEquipment_31: -4905881778970812462
+      OriginalClassEquipment_32: 5566693315667307288
+      OriginalClassEquipment_33: 144847922943709612
+      OriginalClassEquipment_34: -825147577344591168
+      OriginalClassEquipment_35: 8837233332297836755
+      OriginalClassEquipment_36: -4939711010092794688
+      OriginalClassEquipment_37: 2404135087791634350
+      OriginalClassEquipment_38: 6214016941353458748
+      OriginalClassEquipment_39: 5877044969180419427
+      OriginalClassEquipment_4: 4375965995916498776
+      OriginalClassEquipment_40: 8864710023348897649
+      OriginalClassEquipment_41: 8079994657272371460
+      OriginalClassEquipment_42: 3734624655549957281
+      OriginalClassEquipment_43: 4653590695399473333
+      OriginalClassEquipment_44: -9140272146555903694
+      OriginalClassEquipment_45: 2375184134040297843
+      OriginalClassEquipment_46: 4973887177664522057
+      OriginalClassEquipment_47: 6827778950099887109
+      OriginalClassEquipment_48: 8680658725063845475
+      OriginalClassEquipment_49: 7243611619604837772
+      OriginalClassEquipment_5: 1522953587218476449
+      OriginalClassEquipment_50: 7069012095222238569
+      OriginalClassEquipment_51: 6449551928401177840
+      OriginalClassEquipment_52: -6255079644026096306
+      OriginalClassEquipment_53: 6175093305866054982
+      OriginalClassEquipment_54: -733925085409538699
+      OriginalClassEquipment_55: -7861764659643195660
+      OriginalClassEquipment_56: 5423602754907891992
+      OriginalClassEquipment_57: 6943214732551549698
+      OriginalClassEquipment_58: -7404883526498572609
+      OriginalClassEquipment_59: 6513216035341434936
+      OriginalClassEquipment_6: 8828028188469716893
+      OriginalClassEquipment_60: -4290487147656583922
+      OriginalClassEquipment_61: 7279052765022358369
+      OriginalClassEquipment_62: -6892672106410065414
+      OriginalClassEquipment_7: -5444405297779410683
+      OriginalClassEquipment_8: 5523926003611583185
+      OriginalClassEquipment_9: -6754883404090220170
+      RogueArmor_Adamantite: 8845291783528631545
+      RogueArmor_Arcanite: -1132594036086710654
+      RogueArmor_Bronze: 6132538642726699688
+      RogueArmor_Diamond: 2739250434231534066
+      RogueArmor_Emerald: -1978815352772318611
+      RogueArmor_Gold: 9005531849051000918
+      RogueArmor_Silver: 8252578729712915813
+      RogueHelmet_Adamantite: 5785045664171527510
+      RogueHelmet_Arcanite: 9056077638060727075
+      RogueHelmet_Bronze: 3026108742236709910
+      RogueHelmet_Diamond: -6711220635876250389
+      RogueHelmet_Emerald: -2694524919196760157
+      RogueHelmet_Gold: -7168498741327048792
+      RogueHelmet_Silver: 4679999479489678646
+      WarriorArmor_Adamantite: 6929781270579351210
+      WarriorArmor_Arcanite: -7335579670333494732
+      WarriorArmor_Bronze: -8476817810119534665
+      WarriorArmor_Diamond: -5034679265958107609
+      WarriorArmor_Emerald: 5031174585251251896
+      WarriorArmor_Gold: -5692543523499384373
+      WarriorArmor_Silver: -5421971075151392612
+      WarriorBoots_Adamantite: -1932718759991648261
+      WarriorBoots_Arcanite: -210784019936569026
+      WarriorBoots_Bronze: 5011331272913975145
+      WarriorBoots_Diamond: -6259979641445758427
+      WarriorBoots_Emerald: 5152075487432600966
+      WarriorBoots_Gold: -8384086442787039229
+      WarriorBoots_Silver: -5616574741089655137
+      WarriorHelmet_Adamantite: 5325643880389505080
+      WarriorHelmet_Arcanite: -6458719289413292300
+      WarriorHelmet_Bronze: -1898675674738498494
+      WarriorHelmet_Diamond: -3330219174677509127
+      WarriorHelmet_Emerald: -2350212837077252801
+      WarriorHelmet_Gold: 8056581412555384136
+      WarriorHelmet_Silver: -6405663413417569379
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

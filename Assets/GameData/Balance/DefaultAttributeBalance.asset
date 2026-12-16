@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb893fd8f1cd4a54184bc2ce4f0fb15b, type: 3}
+  m_Name: DefaultAttributeBalance
+  m_EditorClassIdentifier: Assembly-CSharp::AttributeBalance
+  baseHP: 100
+  baseMP: 100
+  baseAccuracy: 80
+  baseDodge: 5
+  baseCritChance: 5
+  baseCritMultiplier: 1.5
+  maxAccuracy: 150
+  baseBlockReduction: 5
+  shieldBlockReduction: 35
+  physicalDamage: 1.5
+  blockChance: 0.5
+  strMilestoneDamage: 2.5
+  strMilestoneCritMultiplier: 0.1
+  dodge: 0.6
+  critChance: 0.25
+  critMultiplierPerPoint: 0
+  agiMilestoneDodge: 1.25
+  agiMilestoneCrit: 2.5
+  maxHP: 2
+  maxMP: 2
+  magicResistance: 0.75
+  vitMilestoneHP: 10
+  vitMilestoneMP: 10
+  vitMilestoneMagicResistance: 1.25
+  magicPower: 1.5
+  manaCostReduction: 1.25
+  cooldownReduction: 1.25
+  magicPenetration: 0.75
+  wisMilestoneMagicPower: 2.5
+  wisMilestoneManaCostReduction: 5
+  wisMilestoneCooldownReduction: 5
+  wisMilestoneMagicPenetration: 1.25
+  accuracy: 1.5
+  armorPenetration: 0.75
+  perMilestoneArmorPenetration: 1.25
+  per15Vision: 1
+  per20WeaponRange: 1
+  per25Vision: 1
+  per30WeaponRange: 1
+  per20TrapDetection: 0
+  per25WeaponRange: 0
+  per30Vision: 0

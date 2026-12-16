@@ -1,0 +1,545 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b061cf0b8bf8143468aac8450c579bc0, type: 3}
+  m_Name: TownBlacksmith
+  m_EditorClassIdentifier: Assembly-CSharp::ShopData
+  shopTitle: BLACKSMITH
+  showEquipment: 1
+  showPotions: 0
+  showFood: 0
+  showAccessories: 0
+  goods:
+  - item: {fileID: 11400000, guid: 5b56b3cfe2a54fa3bcae963f0d040f3d, type: 2}
+    price: 40
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: e699ffa4d6f02d54d8e16697074674a2, type: 2}
+    price: 70
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: ebe7a39e9af7c2b41a6936ce6f32c482, type: 2}
+    price: 160
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: b80a97645a2c8cb4ca7b66d70dbc4b48, type: 2}
+    price: 295
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 2bfb8e28a439ec640b98298eff860023, type: 2}
+    price: 485
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 51de2bc585c1cb34c82565bfe33afbcb, type: 2}
+    price: 670
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 4c2abd41e4e148a4c9413c3c21269924, type: 2}
+    price: 960
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: d2c13f2cbebad9c4cb345a6f623584d5, type: 2}
+    price: 40
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 40c91928391b3d14b8b3ab962d7830e2, type: 2}
+    price: 70
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 9a96305f012798846a27cdc1aa569484, type: 2}
+    price: 160
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: ef2f6efb4bf0ef74dab9b24c8d123199, type: 2}
+    price: 295
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 1ead3bba570e81244b1b16be98ea8063, type: 2}
+    price: 485
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 5f0bd91ddac3a1446ac79f349d44a5ba, type: 2}
+    price: 670
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 4ea169c0abed23f409600de99627b026, type: 2}
+    price: 960
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 1b8b5845973376c409898dd803fc3681, type: 2}
+    price: 40
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 8a4704540970dc24caf2cd7254213a01, type: 2}
+    price: 75
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 01de75652c8d8e140b08489aa4625e32, type: 2}
+    price: 170
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 8294cb5f809f3aa428eca8bcb456c211, type: 2}
+    price: 310
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: f646d5bf89e52e148aefc9cbb1edf01f, type: 2}
+    price: 505
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 26259c8cea95a4543bd2c6957381f45e, type: 2}
+    price: 705
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: b75d71216a134824fa031880dfb21c11, type: 2}
+    price: 1010
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: a0650c6b523fd8c48b3eccb1a0a82332, type: 2}
+    price: 35
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: fe804baa245ef974b8ee819f5650531f, type: 2}
+    price: 65
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: b5832417e61e9744cb1a1cabe8e2e0b4, type: 2}
+    price: 145
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: a162a2e28217a6e45b7359f6de1e75c9, type: 2}
+    price: 265
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 85e34a6668ea04c43a3cffef27e1351c, type: 2}
+    price: 435
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 386f78a2ac02b4547b01a6d156877471, type: 2}
+    price: 605
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 0da043fd187638644b91812aa8366d45, type: 2}
+    price: 865
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 5c25734882d0676498ae1a5a55e56a53, type: 2}
+    price: 40
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 97155b7ceebae224fad58e9e70af6cb8, type: 2}
+    price: 70
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: f9e24c6bc44596246b22fd84fce65fe6, type: 2}
+    price: 160
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: a00605f5e4180ac4ea26f35ae953b182, type: 2}
+    price: 295
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: ce8716c921f61654094357cba3c0b812, type: 2}
+    price: 485
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: df217697c444ce54da82de2a9b82fe5b, type: 2}
+    price: 670
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: baa86a55b12063f47a2f6d42e8947a2e, type: 2}
+    price: 960
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 1427301a5a0e03e4fa8ad6050b175a13, type: 2}
+    price: 40
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 9d9c73a5bf01804498eed92efd1a5bef, type: 2}
+    price: 70
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 45b1e755f4b3e15449d7923e01d022f0, type: 2}
+    price: 160
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 6e56d22ef12eeb742bad7090e632c763, type: 2}
+    price: 295
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 626d301502b1eb94cb871ca43bd478af, type: 2}
+    price: 485
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: bfee85d22b1a52140a0b14fcf33b02d9, type: 2}
+    price: 670
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 85d9d06ef3b03d545910e7b2e12a2d92, type: 2}
+    price: 960
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 83cabbdce816ef843b045db80f85026e, type: 2}
+    price: 40
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 0520999edd5c71e49a4f2317c2f2bc80, type: 2}
+    price: 70
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: a783b309a5c362948bd4d7d837e58e6f, type: 2}
+    price: 160
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 6de055d3172922a429b8ad78a594f391, type: 2}
+    price: 295
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 4ba64f237646314439b0d590916f0365, type: 2}
+    price: 485
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 52ada786d0e7d814bb44918f0df82580, type: 2}
+    price: 670
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 323eca2ed01a3c3489056f19cf286696, type: 2}
+    price: 960
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: a44d2b272eba39a439d61ca00b27735e, type: 2}
+    price: 30
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 04f99e2d085b5be47965a5be8c719a70, type: 2}
+    price: 60
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 79dc65c3e19c2b7429250c9595d9d1c9, type: 2}
+    price: 130
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: fda71762016586b498cc5b2788f0cd0b, type: 2}
+    price: 235
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 6cd177aba90596e4ab40c7bbae060465, type: 2}
+    price: 385
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 70c9f6157eea15343bbdb1d6d41a5f6e, type: 2}
+    price: 535
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: e040a0808fea98e4285a959f21587377, type: 2}
+    price: 770
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: c4827dbe8ac848678a4f886be5c3e35a, type: 2}
+    price: 40
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 3c09c082be5acdf45a49bde02acb3bb8, type: 2}
+    price: 70
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 0d8ecc72c8de59f4ea8f57ba801ebe3d, type: 2}
+    price: 160
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 7ede7293028a2d5488612a67ea33ce97, type: 2}
+    price: 295
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: d256558964005a24e884bf63057bae70, type: 2}
+    price: 485
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: fca7d0a727fb39442af90a2215b52173, type: 2}
+    price: 670
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 3a49e70e6a5c2fc4787ffe99f13d422e, type: 2}
+    price: 960
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 0d98e818f48b24646a21e2e91fc7c535, type: 2}
+    price: 25
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: ad742a326263a7443a8d7399e7d1118b, type: 2}
+    price: 45
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 9bc1e33ac01853a40b0cd5dcf37d6381, type: 2}
+    price: 100
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 69e62b1f275831e4ea230d0e9fd7908f, type: 2}
+    price: 185
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 56a5a3c5d9375e545b45cb6118e00410, type: 2}
+    price: 305
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 19b1b6ba968dd18429b322284af5360e, type: 2}
+    price: 420
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 62896de42be5f8f47b6ba2e4a03890ae, type: 2}
+    price: 600
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: b5e47310c6ce9bc488bbfd3bb8d5aed7, type: 2}
+    price: 25
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: c9fdb98af71d52e4983b039aade8e2f5, type: 2}
+    price: 45
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 773fc311e3f9b044a8c5fc87f25881d5, type: 2}
+    price: 100
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 18d6f20677eb703409ece516befa9871, type: 2}
+    price: 185
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 1de4eff25d306734496fc8dc1af429b0, type: 2}
+    price: 305
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 5e9af69d8cc3e7748a1c63d88892ddee, type: 2}
+    price: 420
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: c639d0c519ae823409429b04f5ef714f, type: 2}
+    price: 600
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: c05daed0ec1db77459899c3a5564800b, type: 2}
+    price: 25
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: e1f63772592809848b6ca3f53a81861e, type: 2}
+    price: 45
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 7a75c4aa731eb0c4da9ca3be539625b2, type: 2}
+    price: 100
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 3eccc95ba44465b4e86b2fb0db832491, type: 2}
+    price: 185
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: c0be0d4f9fed3e54ca76d4dc3c5d5c61, type: 2}
+    price: 305
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 91e51a0785b6ce846a7eddfa821e9efe, type: 2}
+    price: 420
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 6ef763b16361f7147a731d0db4f2e18a, type: 2}
+    price: 600
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: afd21ee6d63509e42b112ca497c3840e, type: 2}
+    price: 25
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: bb3390ad1de6c6540be045f099de6433, type: 2}
+    price: 45
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 1acf93641ec3a544e9707fb5e2ba31aa, type: 2}
+    price: 100
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: df713a59d4e83ee4b90d74dc11ce7013, type: 2}
+    price: 185
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 308c604fd3addbc4f834b1cad7192186, type: 2}
+    price: 305
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 70e243c817af89146b73bcd7b439551b, type: 2}
+    price: 420
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: c800066b0410adf428e0b81e0e96397e, type: 2}
+    price: 600
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: c6eaa0cf96b03de44bcee51fcd0e6559, type: 2}
+    price: 40
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: b0ea6d7b86acc9b4681cc2744d8324b7, type: 2}
+    price: 70
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: ddae4b3f4afa6e740a8ad61d50c4a7a5, type: 2}
+    price: 160
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: ecffe48262ee8874d8156d38f9ae1d22, type: 2}
+    price: 295
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: f46405b235dbea14e8bff20610f877ef, type: 2}
+    price: 485
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: f8a751d9a9988364abd5fcd1538757ed, type: 2}
+    price: 670
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 9480f07e7af2715419a39f3b620c6305, type: 2}
+    price: 960
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: fcf20f06ea112ef409142b2ca034046b, type: 2}
+    price: 40
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 6f074f3e7149fae4991a6b9807ea5b1e, type: 2}
+    price: 70
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 8f616e513a4ff324599c4fd57b61a654, type: 2}
+    price: 160
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: d536425213ca0bb4a8eef918094ecbef, type: 2}
+    price: 295
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: ef6eb4d5bfb9f364596699f401ded240, type: 2}
+    price: 485
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: c0cd8cba6a4a3bf42bc4327990205a36, type: 2}
+    price: 670
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: a2cf8e6722a1a3e48ad3e6b1e7323176, type: 2}
+    price: 960
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: fa62f9a9abcc8c14a81f640bba2aa093, type: 2}
+    price: 40
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: b05947059c798494480396fb285de30a, type: 2}
+    price: 70
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 563459c8c3eef004882a0c55e5776238, type: 2}
+    price: 160
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: ede140ada56bf804c93f21a1f1d60676, type: 2}
+    price: 295
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: e6734b6de4a441742a589f8faf65b932, type: 2}
+    price: 485
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 2eaa6f2c2feda8444a198b55661a5666, type: 2}
+    price: 670
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 51613de1a5f5d9f49bec5f535b36582f, type: 2}
+    price: 960
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: a2a40ae92b4d19247afda011f93a1cc4, type: 2}
+    price: 40
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 4411ccd9b877a7c4eb521b4151d54962, type: 2}
+    price: 70
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 92e72add44c78ac4cb52b31157963345, type: 2}
+    price: 160
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: d63c852d5f8aa6b4da944c2a2b2d3cee, type: 2}
+    price: 295
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: a19185e499b670048bf20beb805c2025, type: 2}
+    price: 485
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: f3bcc7c3ee9c9e44cbb25886a792fef5, type: 2}
+    price: 670
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: dbe6611c48da99449a59a32dfb498397, type: 2}
+    price: 960
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 77f5e41b802456842bcefab61b823362, type: 2}
+    price: 20
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: e98e8f5d99ee2f741818ac892a4f42e8, type: 2}
+    price: 35
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 455cb10c4b2bab04da34654a987a7b29, type: 2}
+    price: 80
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: b6bf9b92c6e677f46af96b41caf40ec2, type: 2}
+    price: 145
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 13acdade77397ad4d865dfa34d69f2b0, type: 2}
+    price: 240
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 6e81e833c8e5b0b48984c70e1c401d98, type: 2}
+    price: 335
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 2308f651bc87b774db239673bc07d80b, type: 2}
+    price: 480
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: b2fbf3ca0b92acf49af778b43aca1d02, type: 2}
+    price: 20
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: c7f3ac0922810b148adf9939f9365ccd, type: 2}
+    price: 35
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 6f5e705e5d5a34f46abb0b666126da21, type: 2}
+    price: 80
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: c2245c3d1aa27734a93405e4dd3be556, type: 2}
+    price: 145
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 5cbe612ddbd55dd41840eeec8f917ca6, type: 2}
+    price: 240
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 5277f026562c87647a8ac9c4993944e9, type: 2}
+    price: 335
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: c4dfbe4aab38e05409c73a793377db19, type: 2}
+    price: 480
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: ba956e89a099d9646bec64119dd8b0b4, type: 2}
+    price: 20
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 01fa45eb51ed5484b87d2e3770cd0241, type: 2}
+    price: 35
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: c2a217c1a6fe9c54591d1dda964a6a70, type: 2}
+    price: 80
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 7bdfc45f5a372a846880912fe7788479, type: 2}
+    price: 145
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 27846224970b30a408f7c106a74d94f1, type: 2}
+    price: 240
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 1a4333432afb3cc43858711f16869589, type: 2}
+    price: 335
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 13b8c19829e0ab6448d3f725168deef7, type: 2}
+    price: 480
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 4560899b79f031243b9d3dbe6176cd7c, type: 2}
+    price: 20
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 99be5b4993bc40b4f9d540ed834cf6ae, type: 2}
+    price: 35
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 85e1900953b52d74f90cb92143370bfd, type: 2}
+    price: 80
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 3e4e7ed4d04119549b984d1d3c56250b, type: 2}
+    price: 145
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: e7f237c8557578044812d4f427c9b7df, type: 2}
+    price: 240
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 2871019b38395544cb4eed1b37cffb49, type: 2}
+    price: 335
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: ca46335ae616b204bb11e0ea53496ed3, type: 2}
+    price: 480
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 97b2f3dcf2ff8264ea98736d597d834a, type: 2}
+    price: 25
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 440d816e9b6544a4ca88494414f3d5c7, type: 2}
+    price: 45
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 4b36a75604514fe44945caab3c4bbd79, type: 2}
+    price: 100
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: f22b8caab828a6c4d8dad98318475488, type: 2}
+    price: 185
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 291f02b763ec2f84f9dc58f25c87db26, type: 2}
+    price: 305
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 24a662f951d6cae4c9db8fd2e82fb653, type: 2}
+    price: 420
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 93ab1910f89800b40bed581b12523319, type: 2}
+    price: 600
+    equipmentClass: 1
+  - item: {fileID: 11400000, guid: 555329990c26adf4392332acf93e43ec, type: 2}
+    price: 30
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: fd9b06c37f1758b4b88961154aef7b96, type: 2}
+    price: 55
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: f8876063415e9514c810b5d551248850, type: 2}
+    price: 120
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 4104b5178ec351448b48bf753a62d4d0, type: 2}
+    price: 220
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 984d9b26b70537d48bd0b846fa1c484d, type: 2}
+    price: 365
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: de80c63c724790a45b0e9b71c600dd7f, type: 2}
+    price: 505
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: 8cdac4536fe20aa4bb3a3c88b29ec415, type: 2}
+    price: 720
+    equipmentClass: 3
+  - item: {fileID: 11400000, guid: c1b5b5d925f5c354e960d3ad6348a152, type: 2}
+    price: 25
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: e083dea752354d8419fdb49d16110666, type: 2}
+    price: 45
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 27e0271f025d8f941be73d3bd728cccb, type: 2}
+    price: 100
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 4b11e69c03594c7448bf580251916434, type: 2}
+    price: 185
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: ffdce091240788146a980bac64274654, type: 2}
+    price: 305
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: f86e518fdb809f9428674ec1dc541f39, type: 2}
+    price: 420
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 59027d65da3400e4299265fb658bf952, type: 2}
+    price: 600
+    equipmentClass: 2
+  - item: {fileID: 11400000, guid: 233cbf061230bff4dae47c6d32f3f97c, type: 2}
+    price: 25
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: 1dcd2762780a076478d3103d857d3aa6, type: 2}
+    price: 45
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: eab2dfc5e634ec644aff1509ad7afdf3, type: 2}
+    price: 100
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: ec3a9ddd61c4b49459e516417e8d3de2, type: 2}
+    price: 185
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: f654fd2d2d3dc5847b188929b777454e, type: 2}
+    price: 305
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: bb5affa59cb76394b9258f3e5153c5f5, type: 2}
+    price: 420
+    equipmentClass: 4
+  - item: {fileID: 11400000, guid: c5cbf7652e51d074db6874ee92087d2f, type: 2}
+    price: 600
+    equipmentClass: 4

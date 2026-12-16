@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3dacdeac4da10468ccf41f3d292f2c, type: 3}
+  m_Name: GuardingSlash
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.UISkillData
+  skillId: warrior.guardingslash
+  displayName: Adrenaline
+  icon: {fileID: 21300000, guid: 19345a56dc3d2414cae8718596687832, type: 3}
+  description: Raise maximum HP by 30% and remove skill MP costs for 5 turns.
+  skillClass: 0
+  kind: 0
+  requiredLevel: 1
+  skillPointCost: 1
+  prerequisites:
+  - {fileID: 11400000, guid: 071724c7ce38feb489935718a52e925f, type: 2}
+  anyPrerequisites: []
+  treePointsRequired: 4
+  replaces: {fileID: 0}
+  anyWeapon: 0
+  effect: 7
+  power: 0
+  range: 1
+  manaCost: 25
+  cooldownTurns: 20
+  previewOnly: 0
+  previewEffect: {fileID: 0}
+  previewColor: {r: 0.78, g: 0.86, b: 1, a: 1}
+  areaRadius: 0
+  previewHits: 1
+  fireball: {fileID: 0}
+  frost: {fileID: 0}
+  weaponSkill:
+    warriorAction: 0
+    stunTurns: 0
+    buffTurns: 5
+    healthBonusPercent: 30
+    damageReductionPercent: 50
+    warriorSword: {fileID: 3248003690978382033, guid: caf00d6ab0d77ba4b85559d54a9b1b1e, type: 3}
+    warriorShield: {fileID: 21300000, guid: 337075cc19bed3b4d9bc7ae66d309100, type: 3}
+    buffFrames:
+    - {fileID: 6585665392854810874, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: 8022157540675880771, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: 2323523853990784070, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -6753936079022318677, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -6846208142128931565, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: 3085378336977334400, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -3884152799943280152, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -4858568725386023316, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -3067770044033552362, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: 7873101413671416814, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -7537318311163717256, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -5540000555491221921, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -841551467527397019, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -5298526735012496611, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: 991898521149090903, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: 3290635682055811058, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: -6173576576237048827, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    - {fileID: 7668992448343701049, guid: 1c20847910d24434d8da4b0535856d49, type: 3}
+    smokeFrames: []
+    smokeTurns: 2
+    smokeAccuracyPenalty: 30
+    warriorSequenceEffect: {fileID: 0}
+    warriorSequenceImpactTime: 0
+    shape: 0
+    hits: 1
+    requiredWeapon: 1
+    pushOnHit: 0
+    interruptWindUp: 0
+    manaRestoreOnHit: 0
+    primaryAttribute: 0
+    primaryPercentPerPoint: 1.2
+    swingEffect: {fileID: 0}
+    movementEffect: {fileID: 0}
+    swingAtTarget: 0
+    swingOffset: 0.6
+    projectileEffect: {fileID: 0}
+    projectileFromSky: 0
+    impactEffect: {fileID: 6690858014554809941, guid: 347a7f1e186d437d8120e7fe4582817d, type: 3}
+    alternatingImpactEffects: []
+    orientImpactToAttack: 0
+    impactAtTargetNeck: 0
+    guaranteedHit: 0
+    guaranteedCritical: 0
+    targetWindupEffect: {fileID: 0}
+    impactHoldExtra: 0
+    impactShakeDistance: 0
+    impactShakeDuration: 0
+    swingOnceAround: 1
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    impactDelay: 0.25
+    hitInterval: 0.2
+    recoveryDelay: 0.3
+    finisherMultiplier: 1
+    finisherSwingEffect: {fileID: 0}
+    finisherImpactEffect: {fileID: 0}
+    finisherImpactDelay: 0
+    combo:
+      enabled: 0
+      intervals:
+      - 0.06
+      - 0.05
+      - 0.04
+      - 0.1
+      slashColor: {r: 0.72, g: 0.55, b: 1, a: 1}
+      slashLength: 0.95
+      growToward: 1.35
+      slashTilt: 40
+      angleJitter: 12
+      slashHeight: 0.3
+      slashLife: 0.12
+      finisherLength: 1.7
+      finisherLife: 0.24
+      hitStop: 0
+      finisherHitStop: 0.05
+      finisherShake: 0.12
+      finisherShakeTime: 0.2
+      afterimageFromHit: 2
+      afterimageLife: 0.15
+      showTotal: 1
+      sparks: 0
+    flourish:
+      preStrikeGlint: 0
+      groundCrack: 0
+      afterimageTrail: 0
+      swapTrail: 0
+      color: {r: 1, g: 0.86, b: 0.45, a: 1}
+    extra: 0
+    fanPierces: 0
+    chainTargets: 4
+    chainJumpRange: 2
+    statusTurns: 0
+    accuracyBonus: 0
+    armorReductionPercent: 0
+    exposedBonusPercent: 0
+    lowHealthBonusPercent: 0
+    lowHealthThreshold: 0
+    venomBurstPercent: 0
+    moveSteps: 1
+    charges: 0
+    poisonDamage: 0
+    statusEffect: {fileID: 0}
+    armorIgnorePercent: 0
+    dodgeBonusPercent: 20
+    lifestealPercent: 20
+  element: 0
+  passive: 0
+  guardPercent: 0
+  armorBreakPercent: 0
+  armorBreakTurns: 0
+  isTestData: 1

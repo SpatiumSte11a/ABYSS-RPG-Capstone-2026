@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af13dfb3a4bc490c8b701fe8110970df, type: 3}
+  m_Name: RogueClass
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerClassDefinition
+  classId: 3
+  displayName: Rogue
+  role: SHADOW STRIKER
+  description: A masked blade of the underways who strikes from the shadows and slips away unseen.
+  playstyle: Find weak points fast, chain quick cuts and finish targets before they react.
+  portrait: {fileID: 7010972031697347255, guid: 443aac7842a301440872b0a84b3026da, type: 3}
+  previewFrames:
+  - {fileID: 4979363154352999712, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  - {fileID: 7921502813010559805, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  - {fileID: 500092995896763561, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  - {fileID: 7521268726740968743, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  - {fileID: -8450313840416949542, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  - {fileID: 7652387563259126412, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  - {fileID: 747537166349585552, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  - {fileID: 4904535553711869849, guid: 1998b518806d41a409cbcdc69e0385ce, type: 3}
+  appearance: {fileID: 11400000, guid: 64d6cc1eaf6b4a96afbd291a32c2d761, type: 2}
+  startingWeapon: {fileID: 11400000, guid: c4827dbe8ac848678a4f886be5c3e35a, type: 2}
+  mainAttribute: 1
+  strength: 11
+  agility: 11
+  vitality: 10
+  wisdom: 10
+  perception: 10
+  signatureSkills:
+  - {fileID: 11400000, guid: 53cad832281844c986246a77c5b522be, type: 2}
+  - {fileID: 11400000, guid: 1e283aadaceb075418babb54586071de, type: 2}
+  - {fileID: 11400000, guid: 7e2ce0d744a44be09035df2871b679a6, type: 2}

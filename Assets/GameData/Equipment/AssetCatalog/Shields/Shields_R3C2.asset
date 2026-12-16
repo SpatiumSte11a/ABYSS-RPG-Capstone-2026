@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a10c31133578f7f4390770ec7fd478fa, type: 3}
+  m_Name: Shields_R3C2
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentItemData
+  itemName: "\uAE08 \uD788\uD130 \uBC29\uD328"
+  slot: 1
+  bonusAttribute: 1
+  attributeBonus: 1
+  requiredAttribute: 0
+  requiredBaseAttribute: 12
+  requiredSecondaryAttribute: 2
+  requiredSecondaryBaseAttribute: 0
+  requiredLevel: 5
+  requiresEitherBaseAttribute: 0
+  requiresLevelOrBaseAttribute: 1
+  attackType: 0
+  weaponFamily: 0
+  baseDamage: 0
+  attackRange: 1
+  accuracyBonus: 0
+  critChanceBonus: 0
+  dodgeBonus: 1
+  armorPenetrationBonus: 0
+  magicPowerBonusPercent: 0
+  mageAttackManaCostModifier: 0
+  mageAttackCooldownModifier: 0
+  armor: 4
+  canBlock: 1
+  isShield: 1
+  blockChanceBonus: 15

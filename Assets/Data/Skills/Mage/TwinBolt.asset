@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3dacdeac4da10468ccf41f3d292f2c, type: 3}
+  m_Name: TwinBolt
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.UISkillData
+  skillId: mage.twinbolt
+  displayName: Twin Bolt
+  icon: {fileID: 21300000, guid: a3c9bdc1d057dba4799c1386d4a793fc, type: 3}
+  description: Fire two smaller magic missiles.
+  skillClass: 1
+  kind: 0
+  requiredLevel: 1
+  skillPointCost: 1
+  prerequisites:
+  - {fileID: 11400000, guid: 57e85fe3a9284a3993d4e87fcc207e68, type: 2}
+  anyPrerequisites: []
+  treePointsRequired: 3
+  replaces: {fileID: 11400000, guid: 57e85fe3a9284a3993d4e87fcc207e68, type: 2}
+  anyWeapon: 0
+  effect: 2
+  power: 55
+  range: 4
+  manaCost: 12
+  cooldownTurns: 2
+  previewOnly: 0
+  previewEffect: {fileID: 7255475567363831114, guid: 94bab9fb7cba7cf45a0f2227b03c3009, type: 3}
+  previewColor: {r: 0.8, g: 0.9, b: 1, a: 1}
+  areaRadius: 0
+  previewHits: 1
+  fireball: {fileID: 0}
+  frost: {fileID: 0}
+  weaponSkill:
+    warriorAction: 0
+    stunTurns: 0
+    buffTurns: 3
+    healthBonusPercent: 30
+    damageReductionPercent: 50
+    warriorSword: {fileID: 0}
+    warriorShield: {fileID: 0}
+    buffFrames: []
+    smokeFrames: []
+    smokeTurns: 2
+    smokeAccuracyPenalty: 30
+    warriorSequenceEffect: {fileID: 0}
+    warriorSequenceImpactTime: 0
+    shape: 1
+    hits: 2
+    requiredWeapon: 0
+    pushOnHit: 0
+    interruptWindUp: 0
+    manaRestoreOnHit: 0
+    primaryAttribute: 3
+    primaryPercentPerPoint: 1
+    swingEffect: {fileID: 0}
+    movementEffect: {fileID: 0}
+    swingAtTarget: 0
+    swingOffset: 0.6
+    projectileEffect: {fileID: 7958821497602183374, guid: f80dc1510cb48b14b9e67920908bb41f, type: 3}
+    projectileFromSky: 0
+    impactEffect: {fileID: 0}
+    alternatingImpactEffects: []
+    orientImpactToAttack: 0
+    impactAtTargetNeck: 0
+    guaranteedHit: 0
+    guaranteedCritical: 0
+    targetWindupEffect: {fileID: 0}
+    impactHoldExtra: 0
+    impactShakeDistance: 0
+    impactShakeDuration: 0
+    swingOnceAround: 0
+    tint: {r: 0.8, g: 0.9, b: 1, a: 1}
+    impactDelay: 0.18
+    hitInterval: 0.15
+    recoveryDelay: 0.35
+    finisherMultiplier: 1
+    finisherSwingEffect: {fileID: 0}
+    finisherImpactEffect: {fileID: 0}
+    finisherImpactDelay: 0
+    combo:
+      enabled: 1
+      intervals:
+      - 0.08
+      slashColor: {r: 0.55, g: 0.75, b: 1, a: 1}
+      slashLength: 0.95
+      growToward: 1.25
+      slashTilt: 40
+      angleJitter: 12
+      slashHeight: 0.3
+      slashLife: 0.12
+      finisherLength: 1.5
+      finisherLife: 0.22
+      hitStop: 0
+      finisherHitStop: 0
+      finisherShake: 0.08
+      finisherShakeTime: 0.14
+      afterimageFromHit: 9
+      afterimageLife: 0.15
+      showTotal: 1
+      sparks: 1
+    flourish:
+      preStrikeGlint: 0
+      groundCrack: 0
+      afterimageTrail: 0
+      swapTrail: 0
+      color: {r: 1, g: 0.86, b: 0.45, a: 1}
+    extra: 0
+    fanPierces: 0
+    chainTargets: 4
+    chainJumpRange: 2
+    statusTurns: 0
+    accuracyBonus: 0
+    armorReductionPercent: 0
+    exposedBonusPercent: 0
+    lowHealthBonusPercent: 0
+    lowHealthThreshold: 0
+    venomBurstPercent: 0
+    moveSteps: 0
+    charges: 0
+    poisonDamage: 0
+    statusEffect: {fileID: 0}
+    armorIgnorePercent: 0
+    dodgeBonusPercent: 20
+    lifestealPercent: 20
+  element: 1
+  passive: 0
+  guardPercent: 0
+  armorBreakPercent: 0
+  armorBreakTurns: 0
+  isTestData: 1

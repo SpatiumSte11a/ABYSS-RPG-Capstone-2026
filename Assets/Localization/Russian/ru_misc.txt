@@ -1,0 +1,40 @@
+# Сохранение и загрузка (в окне загрузки строки показываются заглавными)
+re:(Warrior|Archer|Mage|Rogue)   LV (\d+)   (\d+) G	$1   Ур. $2   $3 зол.
+re:LV (\d+)   (\d+) G	Ур. $1   $2 зол.
+re:(.+)  (Warrior|Archer|Mage|Rogue)   LV (\d+)	$1  $2   Ур. $3
+re:(.+)  LV (\d+)	$1  Ур. $2
+re:LV (\d+)	Ур. $1
+Could not read the save file.	Не удалось прочитать файл сохранения.
+The save file is damaged.	Файл сохранения повреждён.
+This is not an AbyssRPG save file.	Это не файл сохранения AbyssRPG.
+The save file has no scene.	В файле сохранения нет локации.
+Invalid save slot.	Неверная ячейка сохранения.
+There is no player data to save.	Нет данных персонажа для сохранения.
+This slot is empty.	Эта ячейка пуста.
+Save catalog is missing.	Нет каталога сохранений.
+Gold cannot be negative.	Золото не может быть меньше нуля.
+re:Unsupported save version (.+)	Неподдерживаемая версия сохранения ($1)
+re:Could not write the save file \((.+)\)\.?	Не удалось записать файл сохранения ($1)
+re:Saved scene '(.+)' is not in the build\.	Сохранённой сцены «$1» нет в сборке.
+
+# Отладочные клавиши (видны на экране, поэтому тоже переведены)
+re:DEBUG F10: Level (.+)	ОТЛАДКА F10: уровень $1
+re:DEBUG F11: HP (.+)	ОТЛАДКА F11: ОЗ $1
+re:DEBUG F8: Fog (.+)	ОТЛАДКА F8: туман $1
+re:DEBUG: Already level (.+)	ОТЛАДКА: уже уровень $1
+ON	ВКЛ.
+OFF	ВЫКЛ.
+
+# Прочее
+Stand next to the chest and click it.	Встаньте рядом с сундуком и щёлкните по нему.
+Empty	Пусто
+Status	Состояние
+re:\[Combat\] (.+)	[Бой] $1
+re:(.+) healed (\d+)\.	$1: восстановлено $2 ОЗ
+re:(.+) took (\d+) damage\.	$1: получено $2 урона
+# Floor 2 display name
+Mines of the Dead	Копи мёртвых
+
+# Кузнец (NPC)
+Blacksmith	Кузнец
+re:Go see (.+) first\. Come back to my forge after that\.	Сначала зайди сюда: $1. А потом приходи в мою кузницу.

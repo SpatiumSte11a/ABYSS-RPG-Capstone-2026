@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8de0ffd73b25b3f86dec27a1818e100, type: 3}
+  m_Name: Death_Rogue_Staff
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDeathSequence
+  frames:
+  - {fileID: 5752002317663336949, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  - {fileID: -8832802317156551214, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  - {fileID: -8036619578426048580, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  - {fileID: -4142895034828627189, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  - {fileID: 7654899528772893806, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  - {fileID: 3186444910127166401, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  - {fileID: -8759499106103117986, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  - {fileID: 5334941504610676438, guid: afeab1dd792e5129b6ed94ebb1c01ffc, type: 3}
+  framesPerSecond: 10

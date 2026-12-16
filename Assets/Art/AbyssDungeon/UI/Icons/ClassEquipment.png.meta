@@ -1,0 +1,1169 @@
+fileFormatVersion: 2
+guid: e996585184d35d046a7e830b6e80c73a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4923417337259299337
+    second: ClassEquipment_0
+  - first:
+      213: -1928428767259918797
+    second: ClassEquipment_1
+  - first:
+      213: 5356642061685871474
+    second: ClassEquipment_2
+  - first:
+      213: 1944839885287584312
+    second: ClassEquipment_3
+  - first:
+      213: 7828562057684386969
+    second: ClassEquipment_4
+  - first:
+      213: -1442789923420613238
+    second: ClassEquipment_5
+  - first:
+      213: 4042327575861150316
+    second: ClassEquipment_6
+  - first:
+      213: 7632651195290954641
+    second: ClassEquipment_7
+  - first:
+      213: -7726535900687045620
+    second: ClassEquipment_8
+  - first:
+      213: 352485555319872651
+    second: ClassEquipment_9
+  - first:
+      213: -25809701802546397
+    second: ClassEquipment_10
+  - first:
+      213: -6865328314488222748
+    second: ClassEquipment_11
+  - first:
+      213: -6729699651625458487
+    second: ClassEquipment_12
+  - first:
+      213: 8791085060574068434
+    second: ClassEquipment_13
+  - first:
+      213: 8901802857070730542
+    second: ClassEquipment_14
+  - first:
+      213: 667245085666499829
+    second: ClassEquipment_15
+  - first:
+      213: 3486899471059874703
+    second: ClassEquipment_16
+  - first:
+      213: 5776261491591581255
+    second: ClassEquipment_17
+  - first:
+      213: 5781558719195585811
+    second: ClassEquipment_18
+  - first:
+      213: 3348501150106335527
+    second: ClassEquipment_19
+  - first:
+      213: 8197992530009435701
+    second: ClassEquipment_20
+  - first:
+      213: 1915428327576756288
+    second: ClassEquipment_21
+  - first:
+      213: 6093975718691336479
+    second: ClassEquipment_22
+  - first:
+      213: 8841225881874768832
+    second: ClassEquipment_23
+  - first:
+      213: -4224053081300362692
+    second: ClassEquipment_24
+  - first:
+      213: -1401082149306891874
+    second: ClassEquipment_25
+  - first:
+      213: 520576652739611330
+    second: ClassEquipment_26
+  - first:
+      213: 7232110515576440377
+    second: ClassEquipment_27
+  - first:
+      213: 3048916972286873617
+    second: ClassEquipment_28
+  - first:
+      213: -5725457188488075054
+    second: ClassEquipment_29
+  - first:
+      213: -3336414026712071535
+    second: ClassEquipment_30
+  - first:
+      213: -8682362127968746364
+    second: ClassEquipment_31
+  - first:
+      213: -6629196831139268791
+    second: ClassEquipment_32
+  - first:
+      213: -5176998919403716909
+    second: ClassEquipment_33
+  - first:
+      213: -3433371964176803008
+    second: ClassEquipment_34
+  - first:
+      213: 8016031351168587074
+    second: ArcherHelmet_Bronze
+  - first:
+      213: 3230683660238799348
+    second: ArcherHelmet_Silver
+  - first:
+      213: 401975065448745012
+    second: ArcherHelmet_Gold
+  - first:
+      213: 4566058719711944735
+    second: ArcherHelmet_Emerald
+  - first:
+      213: -1534491441334495223
+    second: ArcherHelmet_Diamond
+  - first:
+      213: 6469400102491362778
+    second: ArcherHelmet_Adamantite
+  - first:
+      213: -5950186026837621702
+    second: ArcherHelmet_Arcanite
+  - first:
+      213: 5776838363451583513
+    second: MageRobe_Bronze
+  - first:
+      213: 7973833846261769229
+    second: MageRobe_Silver
+  - first:
+      213: -3475545270590487524
+    second: MageRobe_Gold
+  - first:
+      213: -8987797220719259557
+    second: MageRobe_Emerald
+  - first:
+      213: -6400550002958403266
+    second: MageRobe_Diamond
+  - first:
+      213: -7282508232653523814
+    second: MageRobe_Adamantite
+  - first:
+      213: 7599191333582550358
+    second: MageRobe_Arcanite
+  - first:
+      213: -3981792816097929168
+    second: ArcherArmor_Bronze
+  - first:
+      213: -2926594093272724290
+    second: ArcherArmor_Silver
+  - first:
+      213: -2808088575559261341
+    second: ArcherArmor_Gold
+  - first:
+      213: 4288378562002268765
+    second: ArcherArmor_Emerald
+  - first:
+      213: -1991776233425384541
+    second: ArcherArmor_Diamond
+  - first:
+      213: 527998067526383787
+    second: ArcherArmor_Adamantite
+  - first:
+      213: -8235170170874258820
+    second: ArcherArmor_Arcanite
+  - first:
+      213: -8895836275120550978
+    second: RogueBoots_Bronze
+  - first:
+      213: 1218401885558197135
+    second: RogueBoots_Silver
+  - first:
+      213: 4357269064496751108
+    second: RogueBoots_Gold
+  - first:
+      213: -8405539092734465042
+    second: RogueBoots_Emerald
+  - first:
+      213: -7861182693415580132
+    second: RogueBoots_Diamond
+  - first:
+      213: 3701575614694767987
+    second: RogueBoots_Adamantite
+  - first:
+      213: -2039125901897187580
+    second: RogueBoots_Arcanite
+  - first:
+      213: -4981846755598993230
+    second: ArcherBoots_Bronze
+  - first:
+      213: -6732313949793804264
+    second: ArcherBoots_Silver
+  - first:
+      213: 6159432786903340507
+    second: ArcherBoots_Gold
+  - first:
+      213: -3330231889292086588
+    second: ArcherBoots_Emerald
+  - first:
+      213: -8846031134369674648
+    second: ArcherBoots_Diamond
+  - first:
+      213: -7241302594861112128
+    second: ArcherBoots_Adamantite
+  - first:
+      213: 2858012212483739027
+    second: ArcherBoots_Arcanite
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ArcherHelmet_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2455cca0b0aae3f60800000000000000
+      internalID: 8016031351168587074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherHelmet_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1413e0ca1b5dc20800000000000000
+      internalID: 3230683660238799348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherHelmet_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43803a8313a149500800000000000000
+      internalID: 401975065448745012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherHelmet_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10610ca636ed5f30800000000000000
+      internalID: 4566058719711944735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherHelmet_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90851680a2464bae0800000000000000
+      internalID: -1534491441334495223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherHelmet_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad59fdaed1de7c950800000000000000
+      internalID: 6469400102491362778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherHelmet_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34c9d28551bc6da0800000000000000
+      internalID: -5950186026837621702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageRobe_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c616272e37b2050800000000000000
+      internalID: 5776838363451583513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageRobe_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d046b60d2afb8ae60800000000000000
+      internalID: 7973833846261769229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageRobe_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c144aa99df164cfc0800000000000000
+      internalID: -3475545270590487524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageRobe_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5019c11c0ee44380800000000000000
+      internalID: -8987797220719259557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageRobe_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39f9821fadac27a0800000000000000
+      internalID: -6400550002958403266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageRobe_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9434d6c8555fea90800000000000000
+      internalID: -7282508232653523814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MageRobe_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553a627140c57960800000000000000
+      internalID: 7599191333582550358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherArmor_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038d74bb784ddb8c0800000000000000
+      internalID: -3981792816097929168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherArmor_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc09bc8d26a267d0800000000000000
+      internalID: -2926594093272724290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherArmor_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36325f3815aa709d0800000000000000
+      internalID: -2808088575559261341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherArmor_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52bb82d491638b30800000000000000
+      internalID: 4288378562002268765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherArmor_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab4d9e811acb54e0800000000000000
+      internalID: -1991776233425384541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherArmor_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8b009e173d35700800000000000000
+      internalID: 527998067526383787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherArmor_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a95248c5cc6bd80800000000000000
+      internalID: -8235170170874258820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBoots_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbc7693a04ab8480800000000000000
+      internalID: -8895836275120550978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBoots_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bcc5e3f02a8e010800000000000000
+      internalID: 1218401885558197135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBoots_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402a02cd021287c30800000000000000
+      internalID: 4357269064496751108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBoots_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb27e7cab6895b80800000000000000
+      internalID: -8405539092734465042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBoots_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e048c9df777e290800000000000000
+      internalID: -7861182693415580132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBoots_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d3127e863ae5330800000000000000
+      internalID: 3701575614694767987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RogueBoots_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fbe15cbc193b3e0800000000000000
+      internalID: -2039125901897187580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherBoots_Bronze
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8f61f45ccecdab0800000000000000
+      internalID: -4981846755598993230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherBoots_Silver
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810222ac1240292a0800000000000000
+      internalID: -6732313949793804264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherBoots_Gold
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd594415c73ba7550800000000000000
+      internalID: 6159432786903340507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherBoots_Emerald
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c23113bdb3a8c1d0800000000000000
+      internalID: -3330231889292086588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherBoots_Diamond
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a89d33d859c3580800000000000000
+      internalID: -8846031134369674648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherBoots_Adamantite
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c46032f7a9b18b90800000000000000
+      internalID: -7241302594861112128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherBoots_Arcanite
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d42d007f2b9a720800000000000000
+      internalID: 2858012212483739027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ArcherArmor_Adamantite: 527998067526383787
+      ArcherArmor_Arcanite: -8235170170874258820
+      ArcherArmor_Bronze: -3981792816097929168
+      ArcherArmor_Diamond: -1991776233425384541
+      ArcherArmor_Emerald: 4288378562002268765
+      ArcherArmor_Gold: -2808088575559261341
+      ArcherArmor_Silver: -2926594093272724290
+      ArcherBoots_Adamantite: -7241302594861112128
+      ArcherBoots_Arcanite: 2858012212483739027
+      ArcherBoots_Bronze: -4981846755598993230
+      ArcherBoots_Diamond: -8846031134369674648
+      ArcherBoots_Emerald: -3330231889292086588
+      ArcherBoots_Gold: 6159432786903340507
+      ArcherBoots_Silver: -6732313949793804264
+      ArcherHelmet_Adamantite: 6469400102491362778
+      ArcherHelmet_Arcanite: -5950186026837621702
+      ArcherHelmet_Bronze: 8016031351168587074
+      ArcherHelmet_Diamond: -1534491441334495223
+      ArcherHelmet_Emerald: 4566058719711944735
+      ArcherHelmet_Gold: 401975065448745012
+      ArcherHelmet_Silver: 3230683660238799348
+      ClassEquipment_0: -4923417337259299337
+      ClassEquipment_1: -1928428767259918797
+      ClassEquipment_10: -25809701802546397
+      ClassEquipment_11: -6865328314488222748
+      ClassEquipment_12: -6729699651625458487
+      ClassEquipment_13: 8791085060574068434
+      ClassEquipment_14: 8901802857070730542
+      ClassEquipment_15: 667245085666499829
+      ClassEquipment_16: 3486899471059874703
+      ClassEquipment_17: 5776261491591581255
+      ClassEquipment_18: 5781558719195585811
+      ClassEquipment_19: 3348501150106335527
+      ClassEquipment_2: 5356642061685871474
+      ClassEquipment_20: 8197992530009435701
+      ClassEquipment_21: 1915428327576756288
+      ClassEquipment_22: 6093975718691336479
+      ClassEquipment_23: 8841225881874768832
+      ClassEquipment_24: -4224053081300362692
+      ClassEquipment_25: -1401082149306891874
+      ClassEquipment_26: 520576652739611330
+      ClassEquipment_27: 7232110515576440377
+      ClassEquipment_28: 3048916972286873617
+      ClassEquipment_29: -5725457188488075054
+      ClassEquipment_3: 1944839885287584312
+      ClassEquipment_30: -3336414026712071535
+      ClassEquipment_31: -8682362127968746364
+      ClassEquipment_32: -6629196831139268791
+      ClassEquipment_33: -5176998919403716909
+      ClassEquipment_34: -3433371964176803008
+      ClassEquipment_4: 7828562057684386969
+      ClassEquipment_5: -1442789923420613238
+      ClassEquipment_6: 4042327575861150316
+      ClassEquipment_7: 7632651195290954641
+      ClassEquipment_8: -7726535900687045620
+      ClassEquipment_9: 352485555319872651
+      MageRobe_Adamantite: -7282508232653523814
+      MageRobe_Arcanite: 7599191333582550358
+      MageRobe_Bronze: 5776838363451583513
+      MageRobe_Diamond: -6400550002958403266
+      MageRobe_Emerald: -8987797220719259557
+      MageRobe_Gold: -3475545270590487524
+      MageRobe_Silver: 7973833846261769229
+      RogueBoots_Adamantite: 3701575614694767987
+      RogueBoots_Arcanite: -2039125901897187580
+      RogueBoots_Bronze: -8895836275120550978
+      RogueBoots_Diamond: -7861182693415580132
+      RogueBoots_Emerald: -8405539092734465042
+      RogueBoots_Gold: 4357269064496751108
+      RogueBoots_Silver: 1218401885558197135
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

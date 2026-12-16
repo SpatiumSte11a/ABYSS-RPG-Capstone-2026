@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bda5d7dd445894240baf11b7a5601a71, type: 3}
+  m_Name: DungeonRoomLibrary
+  m_EditorClassIdentifier: Dungeon::RoomPresetLibrary
+  roomPrefabs:
+  - {fileID: 325427324602797767, guid: 9b64c979ac2771b429f1d07a245d8f42, type: 3}
+  - {fileID: 325427324602797767, guid: 74bfc42e8cd28654a881f83494022068, type: 3}
+  - {fileID: 325427324602797767, guid: fa128bc18804d2647bc9f0d46ea2f729, type: 3}
+  - {fileID: 325427324602797767, guid: 10a42698158159f4da95023aa661ade9, type: 3}
+  logSelectionDiagnostics: 1

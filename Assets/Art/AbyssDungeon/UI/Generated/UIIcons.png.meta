@@ -1,0 +1,751 @@
+fileFormatVersion: 2
+guid: 5f68052dbb5796d49b326b010613c15a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2364175295978695568
+    second: UIIcons_0
+  - first:
+      213: 4203800354458237952
+    second: UIIcons_1
+  - first:
+      213: -2087600672365536857
+    second: UIIcons_2
+  - first:
+      213: 3348504753944899761
+    second: UIIcons_3
+  - first:
+      213: 6657812553101276700
+    second: UIIcons_4
+  - first:
+      213: -8438255427374472468
+    second: UIIcons_5
+  - first:
+      213: 491898524318299003
+    second: UIIcons_6
+  - first:
+      213: -1780097797848123532
+    second: UIIcons_7
+  - first:
+      213: 5998916925971351198
+    second: UIIcons_8
+  - first:
+      213: -6243470720854746089
+    second: UIIcons_9
+  - first:
+      213: -1951921989709124723
+    second: UIIcons_10
+  - first:
+      213: -5520046502972198064
+    second: UIIcons_11
+  - first:
+      213: -2821187130960347676
+    second: UIIcons_12
+  - first:
+      213: -9138502099956824432
+    second: UIIcons_13
+  - first:
+      213: 8258309971714131339
+    second: UIIcons_14
+  - first:
+      213: -3866600083933914117
+    second: UIIcons_15
+  - first:
+      213: 2808825457826004364
+    second: UIIcons_16
+  - first:
+      213: 3481610411240359755
+    second: UIIcons_17
+  - first:
+      213: 1259317995710392930
+    second: UIIcons_18
+  - first:
+      213: 4990978334047338560
+    second: UIIcons_19
+  - first:
+      213: -4385888157479486704
+    second: UIIcons_20
+  - first:
+      213: -2140225775995283708
+    second: UIIcons_21
+  - first:
+      213: 3055264484725653703
+    second: UIIcons_22
+  - first:
+      213: -5650111645878105323
+    second: UIIcons_23
+  - first:
+      213: 4169839134991613859
+    second: UIIcons_24
+  - first:
+      213: 1746655328480580061
+    second: UIIcons_25
+  - first:
+      213: 5190472912122544666
+    second: UIIcons_26
+  - first:
+      213: 605922807507147844
+    second: UIIcons_27
+  - first:
+      213: 4786836358931449401
+    second: UIIcons_28
+  - first:
+      213: -653606154826219454
+    second: UIIcons_29
+  - first:
+      213: -1502949869417849839
+    second: UIIcons_30
+  - first:
+      213: -385338390376601757
+    second: UIIcons_31
+  - first:
+      213: -7867947804343660112
+    second: UIIcons_32
+  - first:
+      213: 6160321233505811454
+    second: UIIcons_33
+  - first:
+      213: 3173924169700956683
+    second: UIIcons_34
+  - first:
+      213: 4574662576859493044
+    second: UIIcons_35
+  - first:
+      213: -588340856496017611
+    second: UIIcons_36
+  - first:
+      213: -4961719414176450290
+    second: UIIcons_37
+  - first:
+      213: -2707485747937358284
+    second: UIIcons_38
+  - first:
+      213: -9050543808202723468
+    second: UIIcons_39
+  - first:
+      213: -3275817655572460419
+    second: UIIcons_40
+  - first:
+      213: 7838743365126102110
+    second: Icon_00
+  - first:
+      213: 5263022364654306228
+    second: Icon_01
+  - first:
+      213: 8263075385120433409
+    second: Icon_02
+  - first:
+      213: 300474428255877336
+    second: Icon_03
+  - first:
+      213: 1252680419163165684
+    second: Icon_04
+  - first:
+      213: 4029996356075111551
+    second: Icon_05
+  - first:
+      213: -3926787292623115364
+    second: Icon_06
+  - first:
+      213: -4942411181538429266
+    second: Icon_07
+  - first:
+      213: -1412899544558484312
+    second: Icon_08
+  - first:
+      213: -4497217819055486291
+    second: Icon_09
+  - first:
+      213: 5720878794063898385
+    second: Icon_10
+  - first:
+      213: -667032311606412684
+    second: Icon_11
+  - first:
+      213: 5255851575872405290
+    second: Icon_12
+  - first:
+      213: 74986948101558118
+    second: Icon_13
+  - first:
+      213: -6835140972088375299
+    second: Icon_14
+  - first:
+      213: 5734614603536292472
+    second: Icon_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Icon_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 940.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c9ac32f8fc8cc60800000000000000
+      internalID: 7838743365126102110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_01
+      rect:
+        serializedVersion: 2
+        x: 313.5
+        y: 940.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3082ab4f20a0940800000000000000
+      internalID: 5263022364654306228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_02
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 940.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105a06a78475ca270800000000000000
+      internalID: 8263075385120433409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_03
+      rect:
+        serializedVersion: 2
+        x: 940.5
+        y: 940.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8b74886ef7b2400800000000000000
+      internalID: 300474428255877336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3de49443a626110800000000000000
+      internalID: 1252680419163165684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_05
+      rect:
+        serializedVersion: 2
+        x: 313.5
+        y: 627
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74c9f1855c6de730800000000000000
+      internalID: 4029996356075111551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_06
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b6eaa23cf3189c0800000000000000
+      internalID: -3926787292623115364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_07
+      rect:
+        serializedVersion: 2
+        x: 940.5
+        y: 627
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6bb766737096bb0800000000000000
+      internalID: -4942411181538429266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 313.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4c74f995f546ce0800000000000000
+      internalID: -1412899544558484312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_09
+      rect:
+        serializedVersion: 2
+        x: 313.5
+        y: 313.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa04a9883ca691c0800000000000000
+      internalID: -4497217819055486291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 313.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1176e33e3f4a46f40800000000000000
+      internalID: 5720878794063898385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_11
+      rect:
+        serializedVersion: 2
+        x: 940.5
+        y: 313.5
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47afdfc85a93eb6f0800000000000000
+      internalID: -667032311606412684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f3d0c592980f840800000000000000
+      internalID: 5255851575872405290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_13
+      rect:
+        serializedVersion: 2
+        x: 313.5
+        y: 0
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f42646b386a0100800000000000000
+      internalID: 74986948101558118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df744f00083b421a0800000000000000
+      internalID: -6835140972088375299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_15
+      rect:
+        serializedVersion: 2
+        x: 940.5
+        y: 0
+        width: 313.5
+        height: 313.5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a5c8f3991759f40800000000000000
+      internalID: 5734614603536292472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icon_00: 7838743365126102110
+      Icon_01: 5263022364654306228
+      Icon_02: 8263075385120433409
+      Icon_03: 300474428255877336
+      Icon_04: 1252680419163165684
+      Icon_05: 4029996356075111551
+      Icon_06: -3926787292623115364
+      Icon_07: -4942411181538429266
+      Icon_08: -1412899544558484312
+      Icon_09: -4497217819055486291
+      Icon_10: 5720878794063898385
+      Icon_11: -667032311606412684
+      Icon_12: 5255851575872405290
+      Icon_13: 74986948101558118
+      Icon_14: -6835140972088375299
+      Icon_15: 5734614603536292472
+      UIIcons_0: -2364175295978695568
+      UIIcons_1: 4203800354458237952
+      UIIcons_10: -1951921989709124723
+      UIIcons_11: -5520046502972198064
+      UIIcons_12: -2821187130960347676
+      UIIcons_13: -9138502099956824432
+      UIIcons_14: 8258309971714131339
+      UIIcons_15: -3866600083933914117
+      UIIcons_16: 2808825457826004364
+      UIIcons_17: 3481610411240359755
+      UIIcons_18: 1259317995710392930
+      UIIcons_19: 4990978334047338560
+      UIIcons_2: -2087600672365536857
+      UIIcons_20: -4385888157479486704
+      UIIcons_21: -2140225775995283708
+      UIIcons_22: 3055264484725653703
+      UIIcons_23: -5650111645878105323
+      UIIcons_24: 4169839134991613859
+      UIIcons_25: 1746655328480580061
+      UIIcons_26: 5190472912122544666
+      UIIcons_27: 605922807507147844
+      UIIcons_28: 4786836358931449401
+      UIIcons_29: -653606154826219454
+      UIIcons_3: 3348504753944899761
+      UIIcons_30: -1502949869417849839
+      UIIcons_31: -385338390376601757
+      UIIcons_32: -7867947804343660112
+      UIIcons_33: 6160321233505811454
+      UIIcons_34: 3173924169700956683
+      UIIcons_35: 4574662576859493044
+      UIIcons_36: -588340856496017611
+      UIIcons_37: -4961719414176450290
+      UIIcons_38: -2707485747937358284
+      UIIcons_39: -9050543808202723468
+      UIIcons_4: 6657812553101276700
+      UIIcons_40: -3275817655572460419
+      UIIcons_5: -8438255427374472468
+      UIIcons_6: 491898524318299003
+      UIIcons_7: -1780097797848123532
+      UIIcons_8: 5998916925971351198
+      UIIcons_9: -6243470720854746089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

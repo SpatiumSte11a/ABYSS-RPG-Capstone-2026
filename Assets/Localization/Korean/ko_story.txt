@@ -1,0 +1,498 @@
+# ABYSS reviewed narrative localization
+Slime Cleanup	슬라임 소탕
+Defeat 5 slimes in the Slime Forest beyond the north gate.	북쪽 문 너머 슬라임 숲에서 슬라임 5마리를 처치하세요.
+Defeat slimes	슬라임 처치
+Slimes from the northern forest have been creeping into our fields. We used to see a few, but their numbers have grown lately. Could you clear out five? I'll have your reward ready.	북쪽 숲의 슬라임들이 우리 밭까지 기어오고 있다네. 예전에는 몇 마리뿐이었지만 요즘 부쩍 늘었어. 다섯 마리만 처치해 주겠나? 보상은 준비해 두겠네.
+The Slime Forest lies beyond the north gate. Be careful out there.	슬라임 숲은 북쪽 문 너머에 있다네. 조심하게.
+You've given the farmers some breathing room. Here is what I promised.	덕분에 농부들이 한숨 돌리게 됐네. 약속한 보상이라네.
+More animals have been coming down from the forest, too. Something must be happening up there. I'll see what I can find out.	숲에서 내려오는 짐승들도 늘었네. 그곳에서 무슨 일이 벌어지고 있는 모양이야. 알아보겠네.
+Goblin Boss Hunt	고블린 주술사 토벌
+Defeat the goblin boss in the first dungeon floor and report to Village Chief DEV Hyeongwoo.	던전 1층의 고블린 우두머리를 처치하고 촌장 DEV 형우에게 보고하세요.
+Defeat the goblin boss	고블린 우두머리 처치
+While you rested, the guards brought news. Goblins are gathering at the dungeon entrance. A shaman is calling the scattered bands together.	자네가 쉬는 동안 경비병들이 소식을 전해 왔네. 던전 입구에 고블린들이 모이고 있어. 주술사가 흩어진 무리를 불러 모으고 있다더군.
+They've begun stealing food. Defeat the shaman on the first floor before the warband grows any larger.	녀석들이 식량을 훔치기 시작했네. 무리가 더 커지기 전에 1층의 주술사를 쓰러뜨려 주게.
+Find the goblin shaman on the first dungeon floor, then return to me.	던전 1층의 고블린 주술사를 찾아 쓰러뜨리고 내게 돌아오게.
+You've scattered the warband. Well done. They were blocking the stairs below, you say?	고블린 무리를 흩어 놓았군. 잘했네. 아래로 내려가는 계단을 막고 있었다고?
+Skeletons were coming up the stairs as well? Then the goblins may have been driven out of the lower floor.	스켈레톤도 계단을 올라오고 있었다고? 그렇다면 고블린들이 아래층에서 쫓겨났을지도 모르겠군.
+Skeleton Boss Hunt	네크로맨서 토벌
+Defeat the necromancer leading the skeletons on the second dungeon floor and report to Village Chief DEV Hyeongwoo.	던전 2층에서 스켈레톤을 이끄는 네크로맨서를 처치하고 촌장 DEV 형우에게 보고하세요.
+Defeat the skeleton boss	네크로맨서 처치
+After your report, I searched the old expedition records. The lower floor was once a burial ground. Someone there is raising the dead.	자네의 보고를 듣고 옛 탐험 기록을 찾아봤네. 아래층은 한때 묘지였더군. 누군가 그곳에서 죽은 자들을 일으키고 있어.
+Find the necromancer on the second floor and stop the ritual. See what they are doing down there, if you can.	2층의 네크로맨서를 찾아 의식을 막아 주게. 가능하다면 그곳에서 무슨 일을 꾸미고 있는지도 알아봐 주게.
+Defeat the necromancer on the second dungeon floor, then return to me.	던전 2층의 네크로맨서를 쓰러뜨리고 내게 돌아오게.
+The necromancer was using the dead to break open a door in the ruins? I'm glad you stopped them.	네크로맨서가 죽은 자들을 부려 유적의 문을 열려 했다고? 자네가 막아서 다행이군.
+But you heard stone moving beyond the door? Then something may already have awakened.	그런데 문 너머에서 돌이 움직이는 소리가 들렸다고? 이미 무언가 깨어났을지도 모르겠군.
+Golem Boss Hunt	골렘 수호자 토벌
+Defeat the stone golem guarding the Golem Ruins on the third dungeon floor and report to Village Chief DEV Hyeongwoo.	던전 3층의 골렘 유적을 지키는 석상 골렘을 처치하고 촌장 DEV 형우에게 보고하세요.
+Defeat the golem boss	골렘 수호자 처치
+I found that door in the old records. It leads into icy ruins guarded by stone sentinels. They began moving after the necromancer broke through.	옛 기록에서 그 문에 관한 내용을 찾았네. 석상 수호자들이 지키는 얼음 유적으로 이어지더군. 네크로맨서가 문을 뚫은 뒤부터 녀석들이 움직이기 시작했어.
+The golems are bringing down the passages. Stop the great guardian on the third floor before the damage spreads upward. Look for the cause inside.	골렘들이 통로를 무너뜨리고 있네. 피해가 위층까지 번지기 전에 3층의 거대한 수호자를 막아 주게. 유적 안에서 원인도 찾아보게.
+Defeat the golem boss on the third dungeon floor, then return to me.	던전 3층의 골렘 수호자를 쓰러뜨리고 내게 돌아오게.
+The guardian is down. But a seal deeper in the ruins was already broken?	수호자를 쓰러뜨렸군. 그런데 유적 깊은 곳의 봉인이 이미 깨져 있었다고?
+And hot wind was coming through the crack... Whatever the guardians protected lay below them.	갈라진 틈에서 뜨거운 바람까지 불어 나왔다고... 수호자들이 지키던 것은 더 아래에 있었던 모양이군.
+Dragon Boss Hunt	봉인 아래의 드래곤
+Defeat the great dragon ruling the Lizard & Dragon Desert on the fourth dungeon floor and report to Village Chief DEV Hyeongwoo.	던전 4층의 리자드와 드래곤 사막을 지배하는 거대 드래곤을 처치하고 촌장 DEV 형우에게 보고하세요.
+Defeat the dragon boss	거대 드래곤 처치
+The guards heard a dragon calling from below. It must be connected to the broken seal you found. Now we know why the monsters were moving upward.	경비병들이 아래에서 드래곤의 울음소리를 들었다네. 자네가 발견한 깨진 봉인과 관련이 있을 거야. 이제 몬스터들이 위층으로 올라온 이유를 알겠군.
+A dragon has awakened beneath the seal. If we retreat now, we leave it a path to the surface. Defeat it on the fourth floor. I know what I am asking of you.	봉인 아래에서 드래곤이 깨어났네. 지금 물러서면 지상으로 올라올 길을 내주는 셈이야. 4층에서 그 녀석을 쓰러뜨려 주게. 내가 얼마나 어려운 부탁을 하는지 알고 있네.
+Defeat the great dragon on the fourth dungeon floor, then return to me.	던전 4층의 거대 드래곤을 쓰러뜨리고 내게 돌아오게.
+You're back. The dragon has fallen? Then it really is over. The guards at the entrance say the terrible noises have stopped. Take the reward I promised.	돌아왔군. 드래곤을 쓰러뜨렸다고? 이제 정말 끝났구나. 입구의 경비병들도 끔찍한 소리가 멎었다고 하더군. 약속한 보상을 받게.
+The roads are opening again, and the village is getting back to work. Whether you stay or leave, you will have a place here.	길이 다시 열리고 마을 사람들도 일상으로 돌아가고 있네. 자네가 머물든 떠나든 이곳에는 언제나 자네의 자리가 있을 걸세.
+Oh, a letter arrived for you while you were below. It came a long way over rough roads, so I kept it safe. Here, take it.	아, 자네가 아래에 있는 동안 편지가 도착했네. 험한 길을 멀리 돌아온 편지라 잘 보관해 두었지. 여기, 받게.
+Read the letter	편지 읽기
+A letter from home	고향에서 온 편지
+Aldric, the well is running again. Your old comrades filled their cups yesterday. They read the name on the ledger before I could tell them who paid for it.	알드릭, 우물에 다시 물이 흐른다. 어제 옛 전우들이 잔을 채웠지. 누가 비용을 댔는지 내가 말하기도 전에 장부에서 네 이름을 읽었더군.
+I put aside a cup for you. Come back when you can and tell us how a soldier from this dry old garrison brought down a dragon.	네 잔도 따로 챙겨 두었다. 시간이 되면 돌아와서 메마른 이 낡은 주둔지의 병사가 어떻게 드래곤을 쓰러뜨렸는지 들려다오.
+You always said you were leaving to earn your pay. It seems you have earned a place at our table, too. — Gorrak	넌 늘 돈을 벌러 떠난다고 했지. 이제 우리 식탁의 자리까지 얻었구나. — 고락
+Gareth, the food wagon reached the forest settlement safely. The children followed it all the way to the storehouse. No one went hungry that evening.	가레스, 식량 마차가 숲속 마을에 무사히 도착했단다. 아이들은 창고까지 마차를 따라갔어. 그날 저녁에는 아무도 굶지 않았지.
+We have saved seed and supplies for the coming season. When you return, I would like to walk the old hunting trail with you again.	다가오는 계절을 위해 씨앗과 물자를 마련해 두었단다. 돌아오면 예전 사냥길을 너와 다시 걷고 싶구나.
+You left with an empty pack. Look how much you have brought home. There will always be a place for you by our fire. — Sylwen	빈 배낭으로 떠난 네가 이렇게 많은 것을 고향에 가져다주었구나. 우리 모닥불 곁에는 언제나 네 자리가 있단다. — 실웬
+Elias, the monastery library has reopened. Your gold paid for the lamps, the repairs and the first winter's fuel. The reading room is warm again.	엘리아스, 수도원 도서관이 다시 문을 열었다. 네가 보낸 골드로 등불과 수리 비용, 첫겨울을 날 연료까지 마련했지. 열람실에 다시 온기가 돈단다.
+Your notes arrived with the donation. The librarians placed them beside the expedition journals. They asked me whether all those scorch marks were part of the research.	기부금과 함께 네 연구 기록도 도착했다. 사서들은 탐험 일지 옆에 그것을 두었지. 그 많은 그을린 자국도 연구의 일부였냐고 묻더구나.
+I left a fresh notebook on your desk. Come back and fill it with what you saw in the depths. Your work has only just begun. — Hollis	네 책상에 새 공책을 두었다. 돌아와 심연에서 본 것들을 채워 다오. 네 연구는 이제 막 시작되었으니. — 홀리스
+Raven, every overdue wage is paid. I checked the ledger twice. The old crew came to collect their share, and most of them stayed to talk.	레이븐, 밀린 임금은 모두 지급했다. 장부를 두 번 확인했지. 옛 동료들이 자기 몫을 받으러 왔고, 대부분은 남아서 이야기를 나누더군.
+They wanted to know whether the guild would send out another expedition. So I opened a fresh page. By morning, it already held a dozen names.	길드가 다시 탐험대를 보낼 계획이 있냐고 묻더군. 그래서 장부의 새 장을 펼쳤다. 아침이 되자 벌써 열두 명의 이름이 적혀 있었지.
+I saved the first line for you. If there is another seam worth finding, let us find it together this time. — Vesk	첫 줄은 네 몫으로 남겨 뒀다. 찾아낼 만한 광맥이 또 있다면 이번에는 함께 찾아보자. — 베스크
+The forest can wait a little. There are people here who need a hunter.	숲은 조금 더 기다려도 되겠지. 이곳에는 사냥꾼이 필요한 사람들이 있으니까.
+The wagon made it home. Good. I wonder how the old forest trail looks now.	마차가 고향에 도착했구나. 다행이야. 옛 숲길은 지금 어떤 모습일까.
+There is still more to learn here. I'll send another notebook when it is full.	이곳에는 아직 배울 것이 많아. 공책을 다 채우면 한 권 더 보내야지.
+A new notebook on my desk... I have rather a lot to put in it.	내 책상 위의 새 공책이라... 적어 넣을 것이 꽤 많겠는걸.
+Keep that first line for me, Vesk. I'll find something worth another expedition.	첫 줄은 내 몫으로 남겨 둬, 베스크. 새 탐험을 떠날 만한 것을 찾아내겠어.
+The wages are paid, and they are planning again. That sounds like my old guild.	밀린 임금도 갚고 벌써 새 계획을 세우고 있다니. 역시 내가 알던 길드답군.
+Water in the well again... Good. They had better save me a cup.	우물에 다시 물이 흐르는군... 잘됐어. 내 잔도 꼭 남겨 둬야 할 텐데.
+E  -  Next paragraph	E — 다음 문단
+E  -  Finish paragraph	E — 문단 끝까지 보기
+E  -  Continue	E — 계속
+Quest complete	퀘스트 완료
+WIN	승리
+Thank you for playing!	플레이해 주셔서 감사합니다!
+DEVELOPMENT	개발
+ADVISOR	지도 교수
+SPECIAL THANKS TO OUR TESTERS	테스트에 도움을 주신 분들
+Thank you to everyone who helped make this game.	이 게임을 만드는 데 도움을 주신 모든 분께 감사드립니다.
+Press any key	아무 키나 누르세요
+Press any key to continue	아무 키나 눌러 계속하세요
+Hold any key to speed up  ▲	아무 키나 누르고 있으면 빨라져요 ▲
+PLAY LOG	플레이 기록
+Play time	플레이 시간
+Monsters defeated	처치한 몬스터
+Bosses defeated	처치한 보스
+Times fallen	사망 횟수
+Gold earned	획득한 골드
+Quests completed	완료한 퀘스트
+Final level	최종 레벨
+Stay in the village	마을에 남기
+End the journey	여정 끝내기
+Reward received	보상 획득
+Henrik	헨리크
+DEV Hyeongwoo (Village Chief)	DEV 형우 (촌장)
+DEV Taehoon (Merchant)	DEV 태훈 (상인)
+Drillmaster Gorrak	교관 고락
+Ranger Sylwen	레인저 실웬
+Archmage Hollis	대마법사 홀리스
+Guildmaster Vesk	길드장 베스크
+Slime Forest	슬라임 숲
+Welcome, traveler! Take a look at my goods.	어서 오세요, 여행자님! 물건을 둘러보세요.
+Need a sharper blade or sturdier armor? Have a look at my forge.	더 날카로운 무기나 튼튼한 방어구가 필요한가? 내 대장간을 둘러보게.
+Welcome to ABYSS! I helped build this place. Please ignore the bugs.	어비스에 온 걸 환영해! 내가 이곳을 만드는 걸 도왔지. 버그는 못 본 척해 줘.
+Go through the north gate to the Slime Forest and defeat 5 slimes.	북쪽 문을 지나 슬라임 숲으로 가서 슬라임 5마리를 처치하세요.
+The game has fled these woods, little hunter. Slimes crawl out of the ground faster than we can shoot them.	어린 사냥꾼아, 숲의 짐승들이 떠나 버렸단다. 슬라임들이 우리가 활을 쏘는 것보다 더 빠르게 땅속에서 기어 나오고 있어.
+Far beneath the frontier lies the Abyss: an endless dungeon that has swallowed kingdoms, armies and fortunes alike. Those who return bring back gold... and weapons no living smith could forge.	변경 지대 깊은 지하에는 왕국과 군대, 막대한 재물을 삼킨 끝없는 던전, 어비스가 있다. 살아 돌아온 자들은 골드와... 살아 있는 어떤 대장장이도 만들 수 없는 무기를 가져온다.
+re:In the sun-baked Sandstone Garrison, you trained for years as a (\w+)\. But the wells dried up, the soldiers' pay stopped, and your sword grew dull with nothing left to guard\.	햇볕에 달궈진 사암 요새에서 오랫동안 병사의 훈련을 받았다. 하지만 우물이 마르고 급료가 끊겼으며, 지킬 것이 사라지자 검마저 무뎌졌다.
+You need gold to live, and a blade worthy of your strength. The rumors all agree: both wait in the Abyss for anyone strong enough to take them.	살아가기 위한 골드와 힘에 걸맞은 검이 필요하다. 소문에 따르면 둘 다 어비스에 있다. 그것을 손에 넣을 만큼 강한 자를 기다리고 있다.
+re:In the green depths of Hunter's Hollow, you grew up as an? (\w+), living by the bow\. But slimes crept out of the earth, and the game fled the woods\.	푸른 사냥꾼의 숲 깊은 곳에서 자라 활로 생계를 꾸렸다. 그러나 땅속에서 슬라임이 기어 나오자 짐승들은 숲을 떠났다.
+With an empty quiver and an empty purse, there is only one place left to hunt: the Abyss, where gold glitters and legendary bows await.	화살통도 주머니도 텅 비었다. 사냥할 곳은 이제 하나뿐이다. 골드가 빛나고 전설의 활이 기다리는 어비스다.
+re:At the Frostspire Retreat, you studied the arcane as a young (\w+)\. But the Retreat ran out of coin, and its great library was sealed in ice\.	서리 첨탑의 수도원에서 어린 시절부터 마법을 공부했다. 하지만 수도원의 자금이 바닥나고 거대한 도서관은 얼음 속에 봉인되었다.
+Lost spellbooks and staves of the old age are said to lie in the Abyss, along with gold enough to fund a lifetime of study.	어비스에는 잃어버린 고대의 마법서와 지팡이, 평생 연구를 이어 갈 만큼 많은 골드가 잠들어 있다고 한다.
+re:In the crystal tunnels of the Shadowvein Mine, you learned the (\w+)'s trade: quiet steps and quick hands\. But the vein ran dry, and so did the Guild's purse\.	그림자 광맥의 수정 갱도에서 도적의 기술인 조용한 발걸음과 재빠른 손놀림을 익혔다. 그러나 광맥이 고갈되고 길드의 금고도 텅 비었다.
+Every thief knows the greatest prize is never in a pocket. It sleeps in the Abyss: heaps of gold, and blades sharp enough to cut a shadow.	도적이라면 누구나 안다. 가장 값진 보물은 남의 주머니 속에 있지 않다. 그것은 어비스에 잠들어 있다. 산더미 같은 골드와 그림자마저 베어 낼 날카로운 칼날이다.
+re:So the (\w+) set out on the old road to the frontier town at the edge of the Abyss\. To earn gold\. To find a weapon worth the risk\. The adventure begins now\.	그렇게 어비스의 가장자리에 있는 변경 마을을 향해 오래된 길을 나섰다. 골드를 얻기 위해. 위험을 감수할 가치가 있는 무기를 찾기 위해. 이제 모험이 시작된다.
+re:So, you're finally leaving the garrison, (\w+)\. The pay stopped when the wells dried up\. I don't blame you\.	결국 주둔지를 떠나는군. 우물이 마르자 급료도 끊겼지. 네 선택을 탓하지 않겠다.
+They say the Abyss beneath the frontier town is full of gold and the blades of dead kings. A warrior could make a name down there.	변경 마을 아래의 어비스에는 골드와 죽은 왕들의 검이 가득하다고 한다. 전사라면 그곳에서 이름을 떨칠 수 있겠지.
+re:You won't go empty-handed\. Here's your (.+) and some potions\. Now show me you still remember your drills!	빈손으로 보낼 수는 없지. 네 무기인 $1와 물약을 챙겨라. 이제 훈련받은 것을 잊지 않았는지 보여 다오!
+Equip that blade, then follow the road east. The town is waiting.	검을 장착하고 동쪽 길을 따라가라. 마을이 기다리고 있다.
+There's no living left to make in the Hollow. But down in the Abyss... gold, and bows strung with dragon sinew. Or so the stories go.	이 숲에서는 더 이상 생계를 이어 가기 어렵단다. 하지만 어비스에는... 골드와 용의 힘줄로 만든 활시위가 있다지. 적어도 전설은 그렇단다.
+re:Take your (.+) and these potions\. Show me your aim one last time before you leave\.	네 무기인 $1와 이 물약을 가져가렴. 떠나기 전에 마지막으로 네 명중 솜씨를 보여 다오.
+Keep your bow ready. The road east leads to town.	활을 준비해 두렴. 동쪽 길을 따라가면 마을에 닿을 거야.
+The Retreat's coffers are as frozen as the lake, my apprentice. We can no longer pay for reagents, let alone your studies.	제자야, 수도원의 금고는 이 호수처럼 얼어붙었단다. 이제 네 연구는커녕 시약을 살 돈도 없구나.
+Yet the Abyss holds treasures of the old arcane age: staves that hum with power, and gold enough to fund a lifetime of research.	하지만 어비스에는 고대 마법 시대의 보물이 잠들어 있지. 힘이 울려 퍼지는 지팡이와 평생 연구할 만큼의 골드가 말이다.
+re:Take your (.+) and these potions\. Before you go, prove the frost has not dulled your spells\.	네 무기인 $1와 이 물약을 가져가거라. 떠나기 전에 추위가 네 마법을 무디게 하지 않았음을 보여 주렴.
+Mind the frozen lake. The bridge to the east leads toward town.	얼어붙은 호수를 조심하거라. 동쪽 다리를 건너면 마을로 향할 수 있단다.
+The vein's run dry, and the Guild's purse with it. Nobody pays a thief when there's nothing left to steal.	광맥이 고갈됐고 길드의 금고도 바닥났어. 훔칠 게 없는데 도둑에게 돈을 줄 사람은 없지.
+But the Abyss... that's where the real loot sleeps. Gold, gems, and blades sharp enough to cut a shadow.	하지만 어비스... 진짜 보물은 그곳에 잠들어 있어. 골드와 보석, 그림자도 벨 수 있는 칼날 말이야.
+re:Here\. Your (.+) and a few potions\. Don't make me regret it\. Show me you still move like a shadow\.	여기, 네 무기인 $1와 물약 몇 개다. 후회하게 만들지 마라. 아직 그림자처럼 움직일 수 있는지 보여 줘.
+Follow the rails east. They lead out of the mine and on to town.	동쪽으로 선로를 따라가. 광산을 벗어나 마을에 도착할 거야.
+Go on. The road to town won't walk itself.	어서 가. 길이 저절로 널 마을까지 데려다주진 않아.
+Well now, a new face! You must be the one who came down the old road.	이런, 새로운 얼굴이군! 옛길을 따라 온 여행자가 자네로군.
+Everyone who comes to this town is chasing the same thing: gold, and a weapon worth dying for. The Abyss has both.	이 마을에 오는 사람들은 모두 같은 것을 찾지. 골드와 목숨을 걸 만한 무기. 어비스에는 둘 다 있다네.
+But the Abyss eats the unprepared. Before you go down there, let me see what you can do.	하지만 어비스는 준비되지 않은 자를 삼켜 버리지. 아래로 내려가기 전에 자네의 실력을 보여 주게.
+You earn it from quests and from monsters you defeat. You spend it on better weapons, armor and potions.	퀘스트를 완료하거나 몬스터를 처치하면 골드를 얻는다네. 더 좋은 무기와 방어구, 물약을 사는 데 쓰면 되지.
+re:That's (\d+) gold in your purse now\. Gold is what keeps adventurers alive here\.	이제 주머니에 골드가 $1 있군. 이곳에서는 골드가 모험가의 생명을 지켜 준다네.
+re:(.+) runs the shop just over there\. Go and see what your coin can buy!	저쪽 가게는 $1가 운영하고 있다네. 골드로 무엇을 살 수 있는지 둘러보게!
+Browse goods	상품 보기
+Reforge equipment	장비 재설정
+Accept	수락
+Not now	나중에
+Claim reward	보상 받기
+Leave	나가기
+Next	다음
+Okay	알겠어요
+Take the gear	장비 받기
+Raven	레이븐
+# 스토리·튜토리얼·NPC 대사 (영어<TAB>한국어)
+# 말투: 스토리 내레이션은 "~다", 튜토리얼·안내는 "~해요/~하세요", NPC는 캐릭터마다 다르게.
+
+# 스토리 트레일러 ({class} 자리는 직업 이름이 들어간 뒤 번역된다)
+SPACE / CLICK  NEXT       ESC  SKIP	SPACE / 클릭  다음       ESC  건너뛰기
+
+# 프롤로그 튜토리얼
+re:STEP (\d+) / (\d+)	튜토리얼 $1 / $2
+re:Talk to (.+)	$1에게 말 걸기
+re:Move with W A S D, or left-click a tile to walk there\.	WASD로 움직이거나, 가고 싶은 칸을 클릭하세요.
+re:Stand next to (.+) and press E \(or click them\) to talk\.	$1 옆으로 가서 E를 누르거나 클릭하면 대화할 수 있어요.
+re:Equip your (.+)	$1 장착하기
+re:Press I to open your Bag\. Right-click the (.+) and choose EQUIP\.	I를 눌러 가방을 열고, $1에 오른쪽 클릭한 뒤 [장착]을 고르세요.
+Press I again (or ESC) to close the Bag.	가방은 I나 ESC로 닫을 수 있어요.
+Learn a skill	스킬 배우기
+You have skill points! Press K to open the Skill Tree and learn a skill.	스킬 포인트가 생겼어요! K를 눌러 스킬 트리에서 스킬을 하나 배워 보세요.
+Then drag it onto the hotbar at the bottom of the screen.	배운 스킬은 화면 아래 단축바로 끌어다 놓으세요.
+Defeat the monster	몬스터 물리치기
+Combat is turn-based. Right-click an enemy within your weapon's range to attack.	전투는 턴제예요. 무기 사거리 안에 있는 적을 오른쪽 클릭하면 공격해요.
+Skills: press 1-9 (or click the hotbar slot), then LEFT-click a target in the highlighted range. Right-click or ESC cancels.	스킬: 1~9 키(또는 단축바 칸 클릭)로 고른 뒤, 표시된 범위 안의 대상을 왼쪽 클릭하면 나가요. 오른쪽 클릭이나 ESC로 취소.
+SPACE skips a turn. Hold Left Alt to see enemy info.	SPACE로 턴 넘기기. 왼쪽 Alt를 누르고 있으면 적 정보가 보여요.
+Heal up	체력 회복하기
+Hurt? Press I, right-click a potion and choose USE.	다쳤다면 I를 눌러 물약에 오른쪽 클릭하고 [사용]을 고르세요.
+Tip: drag a potion onto the hotbar to drink it with a number key. Then keep exploring!	팁: 물약을 단축바에 올려 두면 숫자 키로 바로 마실 수 있어요. 이제 계속 나아가 볼까요?
+Clear the way	길 열기
+More monsters block the road to town. Use your skills and potions wisely!	몬스터들이 마을로 가는 길을 막고 있어요. 스킬과 물약을 아끼지 마세요!
+Defeated monsters drop gold and give you experience.	몬스터를 쓰러뜨리면 골드와 경험치를 얻어요.
+Head to town	마을로 가기
+The road is clear! Follow the arrow to the town at the edge of the Abyss.	길이 열렸어요! 화살표를 따라 어비스 끝자락의 마을로 가세요.
+Hidden paths may hold treasure. Press C to spend new stat points.	숨겨진 길에는 보물이 있을지도 몰라요. 새로 얻은 능력치 포인트는 C에서 올릴 수 있어요.
+
+# 스승 대사 ({class}, {weapon} 자리는 이름이 들어간 뒤 번역된다. 무기는 스승마다 정해져 있어서 조사도 맞춰 두었다)
+# 교관 고락 (무뚝뚝한 교관)
+# 레인저 실웬 (다정한 선배 사냥꾼)
+# 대마법사 홀리스 (나이 든 스승)
+# 길드장 베스크 (거친 도둑 두목)
+
+# 마을 안내 (마렌 장로: 푸근한 할머니 말투)
+TOWN GUIDE	마을 안내
+Accept the quest	퀘스트 받기
+re:Stand next to (.+) and press E \(or click them\) to talk, then choose Accept\.	$1 옆에서 E를 누르거나 클릭해 대화한 뒤, [수락]을 고르세요.
+re:Quest: (.+)	퀘스트: $1
+Your progress is shown at the top right. Press J for quest details.	진행 상황은 오른쪽 위에 표시돼요. 자세한 내용은 J에서 볼 수 있어요.
+Report back	보고하러 가기
+re:Quest complete! Return to (.+) and press E to claim your reward\.	퀘스트 완료! $1에게 돌아가 E를 눌러 보상을 받으세요.
+Spend your gold	골드 써 보기
+re:You have (\d+) G\. Your gold is shown at the bottom of the Bag \(I\)\.	지금 $1골드가 있어요. 가진 골드는 가방(I) 아래쪽에서 볼 수 있어요.
+re:Walk to (.+) and press E, then choose Browse goods\.	$1에게 가서 E를 누르고 [물건 보기]를 고르세요.
+How to buy	물건 사는 법
+1. Pick a tab at the top (weapons, armor, potions...).	1. 위쪽 탭에서 종류를 고르세요 (장비, 물약, 음식).
+2. Click an item to see its stats and PRICE.	2. 아이템을 누르면 능력치와 가격이 나와요.
+3. Press BUY. Items you buy go into your Bag.	3. [구매]를 누르면 가방으로 들어가요.
+Use what you bought	산 물건 써 보기
+Close the shop with ESC. Open the Bag (I) and right-click the item:	ESC로 상점을 닫고, 가방(I)에서 아이템에 오른쪽 클릭하세요.
+EQUIP for weapons and armor, USE for potions. Tip: drag potions onto the hotbar.	무기와 방어구는 [장착], 물약은 [사용]. 물약은 단축바에 올려 두면 편해요.
+Meet the Blacksmith	대장장이 만나기
+re:(.+) sells weapons and armor too\.	$1도 무기와 방어구를 팔아요.
+re:Press E next to (.+): Browse goods to buy gear,	$1 옆에서 E를 누르세요. [물건 보기]로 장비를 사고,
+Reforge equipment to reroll your gear's bonus stats for gold.	[장비 재설정]으로 골드를 내고 장비의 추가 능력치를 다시 뽑을 수 있어요.
+Tutorial complete!	튜토리얼 완료!
+You're ready for the Abyss. The dungeon entrance is marked on the map.	이제 어비스로 내려갈 준비가 됐어요. 던전 입구는 화살표로 표시해 뒀어요.
+Earn gold, buy better gear, and dive deeper. Good luck!	골드를 모아 장비를 바꾸고, 더 깊이 내려가 보세요. 행운을 빌어요!
+
+# 퀘스트
+Slimes from the northern forest keep creeping into our fields. Could you thin their numbers for us?	북쪽 숲 슬라임들이 자꾸 밭까지 기어 들어오지 뭔가. 수를 좀 줄여 주겠나?
+You did it! The village can breathe again. Please, take this.	해냈구먼! 이제 마을 사람들도 한시름 놓겠어. 자, 이거 받게.
+Thanks to you, our fields are safe. Rest well, traveler.	자네 덕에 밭이 무사하다네. 푹 쉬게나.
+# 목표 진행도("Defeat slimes 0/5")는 Defeat 줄보다 먼저 찾아야 숫자가 $1 안에 섞이지 않는다
+re:(.+) (\d+)/(\d+)	$1 $2/$3
+re:Defeat (.+)	$1 처치
+re:Collect (.+)	$1 모으기
+re:Reach (.+)	$1 도착
+
+# 직업 소개
+FRONTLINE FIGHTER	최전방 전사
+RANGED HUNTER	원거리 사냥꾼
+ARCANE CASTER	비전 마법사
+SHADOW STRIKER	그림자 암살자
+A knight of the old guard who meets the abyss blade first. Sturdy, simple and hard to put down.	어비스의 칼날을 누구보다 먼저 받아 내는 옛 수비대의 기사. 단단하고 우직해서 좀처럼 쓰러지지 않는다.
+A hooded ranger who reads the dark from afar and never lets a target close the distance.	멀리서 어둠을 꿰뚫어 보고, 적이 다가올 틈을 주지 않는 두건 쓴 레인저.
+A scholar of forbidden arcana who bends fire, frost and raw magic at will.	불과 얼음, 순수한 마력을 자유자재로 다루는 금단의 마법 학자.
+A masked blade of the underways who strikes from the shadows and slips away unseen.	그림자 속에서 덮치고 흔적 없이 사라지는, 지하 세계의 가면 쓴 암살자.
+Close in, hold the line and break enemies with heavy sword strikes.	적에게 바짝 붙어 전선을 버티고, 묵직한 검으로 적을 쓰러뜨린다.
+Keep your distance and pick enemies off with precise shots before they reach you.	거리를 벌린 채, 적이 다가오기 전에 정확한 사격으로 하나씩 처리한다.
+Stay behind the line and control the field with bolts, flames and ice.	후방에서 마법 화살과 불꽃, 얼음으로 전장을 휘어잡는다.
+Find weak points fast, chain quick cuts and finish targets before they react.	약점을 재빨리 찾아 연달아 베고, 적이 반응하기도 전에 끝낸다.
+
+# 레벨 업 후 능력치 올리기 단계
+Level up! Raise a stat	레벨 업! 능력치 올리기
+re:Every level-up gives you 1 stat point \(and 1 skill point\)\. You have (\d+) now\.	레벨이 오를 때마다 능력치 포인트와 스킬 포인트가 1개씩 생겨요. 지금 능력치 포인트는 $1개예요.
+Press C, click + next to a stat, then press APPLY.	C를 눌러 올리고 싶은 능력치 옆 [+]를 누르고 [적용]을 누르세요.
+re:Training complete! \+(\d+) XP	훈련 완료! 경험치 +$1
+
+# 퀘스트: 보스 사냥 (마렌 장로)
+The slimes are no longer a threat, but a goblin shaman is gathering a warband beneath the village. Defeat their leader.	슬라임은 이제 걱정 없지만, 마을 아래에서 고블린 주술사가 무리를 모으고 있다네. 그 우두머리를 쓰러뜨려 주게.
+Their leader has fallen. You have spared our village a terrible raid.	우두머리가 쓰러졌구먼! 자네 덕에 마을이 끔찍한 습격을 면했어.
+The goblin warband has scattered. But a greater threat waits below.	고블린 무리는 흩어졌다네. 하지만 저 아래엔 더 큰 위협이 기다리고 있어.
+A necromancer is raising skeletons in the deeper dungeon. Put an end to their dark ritual.	더 깊은 던전에서 네크로맨서가 해골들을 일으키고 있다네. 그 사악한 의식을 끝내 주게.
+The dead can finally rest. Your courage has brought peace to the village.	이제야 죽은 이들이 편히 잠들겠구먼. 자네의 용기가 마을에 평화를 가져다주었어.
+Both dungeon leaders have fallen. Thank you, traveler.	던전의 두 우두머리가 모두 쓰러졌다네. 고맙네, 나그네.
+Beneath the crypt lies a scorching desert ruled by lizards and dragons. Slay the great dragon before its flames reach our village.	지하 묘지 아래엔 리자드와 드래곤이 다스리는 뜨거운 사막이 있다네. 그 불길이 마을에 닿기 전에 거대한 드래곤을 쓰러뜨려 주게.
+The great dragon has fallen! Even the abyss will remember your name.	거대한 드래곤이 쓰러졌구먼! 심연조차 자네 이름을 기억할 걸세.
+All three dungeon rulers have fallen. The village owes you everything, hero.	던전의 세 우두머리가 모두 쓰러졌다네. 마을은 자네에게 큰 빚을 졌어, 영웅이여.
+The necromancer is gone. But something even hotter stirs on the floor below.	네크로맨서는 사라졌다네. 하지만 그 아래층에서 더 뜨거운 무언가가 꿈틀거리고 있어.
+The necromancer is gone. But something colder stirs on the floor below.	네크로맨서는 사라졌다네. 하지만 그 아래층에서 차가운 무언가가 꿈틀거리고 있어.
+Below the crypt lies an icy ruin where stone golems never sleep. Their massive guardian must be stopped before it wakes the whole dungeon.	지하 묘지 아래엔 돌 골렘들이 잠들지 않는 얼음 유적이 있다네. 거대한 수호자가 던전 전체를 깨우기 전에 막아 주게.
+The guardian has crumbled! The ruins fall silent at last.	수호자가 무너졌구먼! 이제야 유적이 조용해졌어.
+The golem is gone. But a scorching heat rises from the floor below.	골렘은 사라졌다네. 하지만 그 아래층에서 타는 듯한 열기가 올라오고 있어.
+All four dungeon rulers have fallen. The village owes you everything, hero.	던전의 네 우두머리가 모두 쓰러졌다네. 마을은 자네에게 큰 빚을 졌어, 영웅이여.
+
+# 프롤로그 튜토리얼 (2026-11-21 단계 나눔) + 강조 표시(TutorialCallout) 글
+Open your Bag	가방 열기
+Press I (or click the glowing Bag button).	I를 누르세요. (반짝이는 가방 버튼을 클릭해도 돼요)
+re:Drag the (.+) onto the glowing weapon slot\.	$1: 반짝이는 무기 칸으로 끌어다 놓으세요.
+Right-click > EQUIP or double-click also works. Drag items to rearrange your Bag.	오른쪽 클릭 > [장착]이나 더블 클릭도 돼요. 아이템을 끌어서 가방 안 위치도 바꿀 수 있어요.
+Open the Skill Tree	스킬 트리 열기
+You have a skill point! Press K to open the Skill Tree.	스킬 포인트가 생겼어요! K를 눌러 스킬 트리를 여세요.
+Click a skill you can learn, then press LEARN.	배울 수 있는 스킬을 클릭한 뒤 [배우기]를 누르세요.
+Put it on the hotbar	단축바에 올리기
+Drag your new skill from the Skill Tree onto the glowing hotbar slot.	배운 스킬을 스킬 트리에서 반짝이는 단축바 칸으로 끌어다 놓으세요.
+F1-F3 switch between 3 hotbar sets.	F1~F3으로 단축바 3세트를 바꿔 쓸 수 있어요.
+Basic attack: RIGHT-CLICK	기본 공격: 오른쪽 클릭
+Get within your weapon's range, then RIGHT-CLICK the monster.	무기 사거리 안으로 다가가서 몬스터를 오른쪽 클릭하세요.
+Combat is turn-based: monsters act after you.	전투는 턴제예요. 내가 행동하면 그다음에 몬스터가 움직여요.
+Skill attack: key + LEFT-CLICK	스킬 공격: 숫자 키 + 왼쪽 클릭
+re:Press (\d) to ready your skill, then LEFT-CLICK the monster\.	$1 키로 스킬을 준비하고, 몬스터를 왼쪽 클릭하세요.
+Right-click or ESC cancels.	오른쪽 클릭이나 ESC로 취소할 수 있어요.
+Finish it off	마무리하기
+Keep attacking until the monster falls.	몬스터가 쓰러질 때까지 공격하세요.
+Hurt? Open the Bag (I), right-click a potion > USE.	다쳤다면 가방(I)을 열고 물약을 오른쪽 클릭 > [사용]을 고르세요.
+Tip: drag potions onto the hotbar to drink them with a number key.	팁: 물약을 단축바에 끌어다 놓으면 숫자 키로 바로 마실 수 있어요.
+Press I	I 키
+Press K	K 키
+Press C	C 키
+re:Press (\d)	$1 키
+Drag your weapon here	무기를 여기로 끌어 놓기
+Pick a skill, then LEARN	스킬 고르고 [배우기]
+Drag your skill here	스킬을 여기로 끌어 놓기
+RIGHT-CLICK to attack	오른쪽 클릭으로 공격
+LEFT-CLICK the monster	몬스터를 왼쪽 클릭
+# 마을 안내 추가 줄
+SELL (70%)	판매 (70%)
+Press M to open the big map.	M을 누르면 큰 지도를 볼 수 있어요.
+4. To sell, press SELL (70%) and pick items from your Bag.	4. 팔 때는 [판매 (70%)]를 누르고 가방에서 아이템을 고르세요.
+Or drag gear onto its slot. R swaps in the weapon from the slot next to it.	장비를 장비 칸으로 끌어다 놓아도 돼요. R을 누르면 옆 칸의 예비 무기로 바꿔 들어요.
+
+# 마을 튜토리얼 끝: 저장·불러오기 안내
+Save your game	게임 저장하기
+Press ESC and choose SAVE GAME, then pick a slot.	ESC를 누르고 [저장하기]를 고른 뒤, 저장할 슬롯을 고르세요.
+You can save anytime outside of combat.	전투 중이 아니면 언제든 저장할 수 있어요.
+To continue later, choose LOAD GAME in the main menu (or ESC > LOAD GAME).	나중에 이어서 하려면 메인 메뉴에서 [불러오기]를 고르세요. (게임 중에는 ESC > [불러오기])
+The dungeon entrance is marked on the map. Good luck in the Abyss!	던전 입구는 지도에 표시돼 있어요. 어비스에서 행운을 빌어요!
+Press ESC	ESC 키
+You can reread every tutorial anytime in ESC > SETTINGS > TUTORIAL.	지금까지 배운 튜토리얼은 ESC > 설정 > 튜토리얼에서 언제든 다시 볼 수 있어요.
+You learned the basics!	기본은 모두 배웠어요!
+Continue the story	이야기 이어 가기
+re:(.+) has a new quest for you\. Press E next to (.+) to accept it\.	$1에게 새 의뢰가 있어요. $2 옆에서 E를 눌러 받으세요.
+Each quest leads you one floor deeper into the Abyss.	의뢰를 하나씩 해낼 때마다 어비스 한 층씩 더 깊이 내려가게 돼요.
+
+# Ending credits V2
+A game by	제작
+DEVELOPMENT TEAM	개발팀
+ADVISORS	지도 및 멘토링
+PLAYTESTERS	플레이테스터
+SPECIAL THANKS	특별 감사
+A heartfelt thank you to everyone who supported us throughout development.	개발 과정에서 저희를 응원하고 도와주신 모든 분께 진심으로 감사드립니다.
+Pak Denis	박데니스
+Cho Hyeongwoo	조형우
+Heo Jongin	허종인
+Yoon Taehoon	윤태훈
+Song Minseok — Professor	송민석 교수님
+Lee Sunwoo — Mentor	이선우 멘토님
+
+# ABYSS STORY TRAILER V2 BEGIN
+Several years ago, strange rifts appeared across the world. They drew in magical energy, growing slowly and without warning. No one understood their origin. People began to call them the Abysses.	몇 년 전, 세계 곳곳에 기이한 균열이 나타났다. 균열은 마력을 빨아들이며 서서히 커져 갔다. 그 기원을 아는 이는 없었다. 사람들은 그것을 어비스라 부르기 시작했다.
+As the Abysses grew, they swallowed forests, mines, ruins and even stretches of desert. Monsters began to emerge, first slimes, then far more dangerous creatures. Trade routes vanished, and the world struggled to adapt.	어비스가 커지면서 숲과 광산, 유적, 사막의 일부까지 삼켜 버렸다. 처음에는 슬라임이, 그 뒤에는 훨씬 위험한 괴물들이 모습을 드러냈다. 교역로가 사라지고 세계는 혼란에 빠졌다.
+Aldric has served in the Sandstone Garrison for years, protecting desert settlements and the caravans that connect them. Experience has taught him to stand his ground even when surrounded by enemies.	알드릭은 오랫동안 사암 요새에서 복무하며 사막의 정착지와 그 사이를 오가는 대상들을 지켜 왔다. 수많은 전투를 거치며 적에게 포위되어도 물러서지 않는 법을 배웠다.
+After the Abysses appeared, caravans stopped arriving and supplies dwindled. The army could not risk entire companies in unstable dungeons while the remaining settlements still needed protection.	어비스가 나타난 뒤 대상의 왕래가 끊기고 물자가 부족해졌다. 남은 정착지를 지켜야 하는 군대는 불안정한 던전에 부대 전체를 투입할 수 없었다.
+A call for volunteers reached the garrison. Aldric stepped forward, and Drillmaster Gorrak approved his mission: explore the Abyss near the frontier town, learn what lies within, and bring back resources to help his comrades.	요새에 자원병을 모집한다는 명령이 내려왔다. 알드릭이 지원하자 교관 고락은 임무를 승인했다. 변경 마을 근처의 어비스를 조사하고, 그 안의 실체를 파악하며, 전우들을 도울 자원을 확보하는 것이었다.
+Gareth grew up in Hunter's Hollow, a woodland settlement sustained by hunting, farming and trade. Years of reading tracks and studying wildlife made him one of its most experienced trackers.	가레스는 사냥과 농사, 교역으로 살아가는 숲속 정착지인 사냥꾼의 숲에서 자랐다. 오랫동안 발자국을 읽고 동물의 습성을 연구하며 뛰어난 추적자가 되었다.
+When the Abysses appeared, familiar trails vanished and wild animals fled. Slimes spread from the forest into the fields, followed by unfamiliar dangers. Hunting grew perilous, and food supplies began to run low.	어비스가 나타나자 익숙한 길이 사라지고 야생 동물들은 달아났다. 슬라임은 숲을 넘어 밭까지 퍼졌고 낯선 위험이 뒤따랐다. 사냥은 위험해지고 식량은 점차 부족해졌다.
+News of explorers at the frontier reached Gareth. With Ranger Sylwen's guidance, he decided to learn how the new monsters behave, discover their weaknesses and gather supplies to protect his home.	변경에 탐험가들이 모인다는 소식이 가레스에게 전해졌다. 레인저 실웬의 조언을 받아 그는 새로운 괴물들의 습성과 약점을 알아내고 고향을 지킬 물자를 구하기로 했다.
+Elias studied magic from his youth at Frostspire Retreat, an old center of learning in the north. Its library preserved the discoveries of generations, and he devoted himself to understanding magical phenomena.	엘리아스는 어린 시절부터 북부의 오래된 학술 중심지인 서리 첨탑에서 마법을 연구했다. 도서관에는 수많은 세대의 발견이 기록되어 있었고 그는 마법 현상을 이해하는 데 힘썼다.
+The Abysses changed the behavior of magic itself. Spells became unstable in affected regions, artifacts lost power, and familiar theories failed. With trade disrupted, the Retreat also struggled to fund its research.	어비스는 마력의 성질까지 바꾸어 놓았다. 영향을 받은 지역에서는 주문이 불안정해지고 마법 유물이 힘을 잃었으며 기존 이론도 통하지 않았다. 교역의 단절로 연구비까지 부족해졌다.
+Archmage Hollis encouraged Elias to study an Abyss firsthand. He would collect samples, record the anomalies and seek a way to resist their spread, bringing knowledge and resources back to the Retreat.	대마법사 홀리스는 엘리아스에게 어비스를 직접 조사하라고 권했다. 표본을 모으고 이상 현상을 기록하며 어비스의 확산을 막을 방법을 찾아 지식과 자원을 첨탑에 전하는 것이 그의 목표였다.
+Raven grew up near the Shadowvein Mine, home to an independent guild of treasure hunters. Under Guildmaster Vesk, he learned to navigate ruins, evade danger and recognize valuable minerals and artifacts.	레이븐은 독립적인 보물 탐사 길드가 자리 잡은 그림자 광맥 근처에서 자랐다. 길드장 베스크에게 유적을 탐색하고 위험을 피하며 귀한 광물과 유물을 알아보는 법을 배웠다.
+The Abysses swallowed familiar mines and ruins. Routes vanished, expeditions failed to return, and the guild could no longer afford another venture. Yet Raven saw opportunity in places others had learned to fear.	어비스는 익숙한 광산과 유적을 삼켰다. 길이 사라지고 원정대가 돌아오지 않자 길드는 새 원정을 감당할 수 없게 되었다. 그러나 레이븐은 모두가 두려워하는 곳에서 새로운 기회를 보았다.
+Raven chose to explore the Abyss near the frontier town on his own. Unknown ruins and rare minerals promised new discoveries, a chance to restore the guild, and the kind of adventure he had always loved.	레이븐은 홀로 변경 마을 근처의 어비스를 탐사하기로 했다. 미지의 유적과 희귀 광물은 새로운 발견과 길드를 재건할 기회, 그리고 그가 늘 사랑하던 모험을 약속했다.
+Near a frontier town, one of the Abysses has become a destination for explorers. Its passages shift, and no expedition can map it for long. With a purpose of your own, you prepare to take the old road there. Your adventure begins.	변경 마을 근처의 어비스에는 탐험가들이 모여들고 있다. 통로는 끊임없이 변해 오래 쓸 수 있는 지도조차 없다. 저마다의 목적을 품고, 이제 그곳으로 이어지는 옛길을 떠날 준비를 한다. 모험이 시작된다.
+# ABYSS STORY TRAILER V2 END
+
+# ABYSS NARRATIVE FINAL V3 BEGIN
+Aldric, you can see for yourself what has happened to the garrison. Caravans have all but stopped arriving, and our supplies will not last forever.	알드릭, 요새가 어떤 처지인지 너도 잘 알겠지. 대상들의 왕래는 거의 끊겼고, 우리 물자도 무한하지 않다.
+We have received word of an Abyss near the frontier town. Some explorers are said to return with bags full of gold and valuable ore.	변경 마을 근처에 어비스가 있다는 소식이 들어왔다. 탐험가 중에는 골드와 귀한 광석을 가방 가득 담아 돌아온 자들도 있다고 한다.
+I cannot send an entire squad there, but I know I can count on you.	부대 전체를 보낼 수는 없지만, 너라면 믿고 맡길 수 있다.
+Find out what is happening in those dungeons. If you can recover anything valuable, it will be a great help to our people.	그 던전에서 무슨 일이 벌어지고 있는지 알아내라. 값진 물자를 확보할 수 있다면 우리 사람들에게 큰 도움이 될 거다.
+Above all, come back alive. That is an order.	그리고 무엇보다 살아서 돌아와라. 명령이다.
+Take this equipment and these potions. Show me what you have learned before you leave.	이 장비와 물약을 가져가라. 떠나기 전에 배운 것을 보여 다오.
+Aldric, your latest shipment reached the garrison. We have replenished our food supplies, restored our equipment and organized patrols along the trade routes again.	알드릭, 네가 마지막으로 보낸 물자가 요새에 도착했다. 식량을 보충하고 장비를 정비했으며 교역로 경비도 다시 시작할 수 있었다.
+Word has reached us that you even managed to defeat a dragon. I admit, when I sent you on reconnaissance, I was expecting somewhat less impressive results.	네가 드래곤까지 쓰러뜨렸다는 소문이 들려왔다. 솔직히 정찰을 보낼 때는 그보다 조금 덜 대단한 성과를 예상했는데 말이지.
+Your comrades are waiting for your return. I have already set aside a cup for you. I think you will have plenty to tell us at our table.	전우들이 네가 돌아오기를 기다리고 있다. 네 잔도 미리 남겨 두었다. 우리 식탁에서 들려줄 이야기가 많겠군.
+Good work, soldier. — Gorrak	수고했다, 병사. — 고락
+Rumors do travel faster than caravans. I hope nobody has taken my cup yet.	역시 소문은 대상보다 빠르군. 아직 아무도 내 잔을 가져가지 않았으면 좋겠어.
+Keep my cup safe a little longer. There is still work for me here.	내 잔을 조금만 더 맡아 줘. 이곳에서 아직 할 일이 남았어.
+Once, I could tell from tracks what animal had passed here, even days before. Now creatures leave marks in these woods that I have never seen before.	예전에는 며칠 전에 지나간 짐승도 발자국만 보고 알아낼 수 있었단다. 이제 숲에는 한 번도 본 적 없는 흔적을 남기는 생물들이 나타나고 있어.
+We know how to hunt wild animals, Gareth. But these monsters are a different matter entirely.	우리는 짐승을 사냥하는 법을 알고 있지, 가레스. 하지만 이 괴물들은 전혀 다른 문제란다.
+They say people willing to explore the Abyss are gathering in the frontier town. Perhaps there you will learn more about these creatures than we can here.	변경 마을에 어비스를 탐사하려는 사람들이 모인다고 한다. 그곳이라면 우리가 여기서 아는 것보다 새로운 생물에 대해 더 많이 배울 수 있겠지.
+If you can help our settlement with supplies, that would be a great help as well.	우리 마을에 물자까지 보낼 수 있다면 큰 도움이 될 거야.
+Stay alert. Even an unfamiliar creature leaves tracks. You only need to learn to notice them.	주의 깊게 살펴라. 낯선 생물도 흔적은 남긴단다. 그 흔적을 알아보는 법을 배우면 돼.
+Gareth, your latest supplies reached Hunter's Hollow safely. We have enough food for the coming season, and the hunters can prepare for the next expedition.	가레스, 네가 마지막으로 보낸 물자가 사냥꾼의 숲에 무사히 도착했다. 다가올 계절을 날 식량을 마련했고, 사냥꾼들도 다시 숲으로 나갈 준비를 하고 있단다.
+Your accounts of the monsters and their weaknesses have proved invaluable. Our hunters are already learning to recognize their tracks and avoid the most dangerous places.	괴물과 그 약점에 관한 네 기록은 큰 도움이 되었단다. 사냥꾼들은 벌써 그 흔적을 알아보고 위험한 곳을 피하는 법을 배우고 있어.
+We heard that you even defeated a dragon. I never imagined our little hunter would go quite that far.	네가 드래곤까지 쓰러뜨렸다는 소식도 들었다. 우리 어린 사냥꾼이 그렇게 멀리까지 갈 줄은 몰랐구나.
+When you return, let us walk the old hunting trail again. There will always be a place for you by our fire. — Sylwen	돌아오면 다시 옛 사냥길을 함께 걷자꾸나. 우리 모닥불 곁에는 언제나 네 자리가 있단다. — 실웬
+They are learning to read the new tracks. Good. I wonder how the old forest trail looks now.	새로운 흔적을 읽는 법을 배우고 있군. 잘됐어. 옛 숲길은 지금 어떤 모습일까.
+The forest can wait a little. There are still creatures here I need to understand.	숲은 조금 더 기다려 줄 거야. 이곳에는 아직 알아봐야 할 생물들이 있어.
+For centuries we have studied the laws of magic, Elias. And yet something has appeared that none of our predecessors could foresee.	수 세기 동안 우리는 마법의 법칙을 연구해 왔다, 엘리아스. 그런데 선대의 그 누구도 예측하지 못한 것이 나타났지.
+The Abyss absorbs magical energy, distorts space and connects territories thousands of miles apart. Not a single book in our library explains it.	어비스는 마력을 흡수하고 공간을 왜곡하며 수천 마일 떨어진 지역을 연결한다. 우리 도서관의 그 어떤 책도 이를 설명하지 못한다.
+They say an entrance to one of these Abysses has been discovered near the frontier town. Explorers have already begun investigating its depths.	변경 마을 근처에서 그런 어비스로 들어가는 입구가 발견되었다고 한다. 탐험가들은 이미 그 깊은 곳을 조사하기 시작했지.
+Go there. Study everything you see, collect samples and record your observations. Even the smallest discovery may be worth more than a hundred old books.	그곳으로 가거라. 보이는 모든 것을 연구하고 표본을 모으며 관찰 내용을 기록해라. 아주 작은 발견도 오래된 책 백 권보다 중요할 수 있다.
+Remember: curiosity is a researcher's virtue, but recklessness has never made anyone a great mage.	기억하거라. 호기심은 연구자의 미덕이지만, 무모함으로 위대한 마법사가 된 사람은 없다.
+Elias, we have received your latest notes and samples. I must admit that some of your observations have provoked rather lively debates among our researchers.	엘리아스, 네가 마지막으로 보낸 기록과 표본을 받았다. 몇몇 관찰 결과는 연구자들 사이에서 꽤 열띤 논쟁을 일으켰단다.
+Thanks to the gold you sent, we have restored some of our laboratories, purchased the materials we need and resumed our research.	네가 보낸 골드 덕분에 연구실 일부를 복구하고 필요한 재료를 구해 연구를 재개할 수 있었다.
+Your notes have already found a place in our library. Several young students have even asked for permission to continue working on your theories.	네 기록은 이미 우리 도서관에 자리를 잡았다. 몇몇 젊은 학생들은 네 이론을 이어 연구해도 되겠냐고 묻더구나.
+We have also heard news of the defeated dragon. I hope the many scorch marks on the pages of your journal really do have a scientific explanation.	드래곤을 쓰러뜨렸다는 소식도 들었다. 네 일지 곳곳의 그을린 자국에는 정말 과학적인 설명이 있기를 바란다.
+I left a new research journal on your desk. Return when you are ready. I am afraid we now have far more questions than answers.	네 책상에 새 연구 일지를 두었다. 준비되면 돌아오너라. 이제 답보다 질문이 훨씬 많아진 듯하구나.
+Your research has only just begun. — Hollis	네 연구는 이제 막 시작되었다. — 홀리스
+More questions than answers... Then the journey was not in vain.	답보다 질문이 많다니... 그렇다면 헛된 여정은 아니었군.
+As long as the Abyss exists, I have more to investigate. I will send another research journal when I fill it.	어비스가 존재하는 한 연구할 것이 남아 있어. 다음 연구 일지를 다 채우면 보내야겠어.
+You know, Raven, the greatest dangers to our expeditions used to be collapsed tunnels, old traps and rivals who reached the treasure before us.	레이븐, 예전 우리 탐험대의 가장 큰 위험은 무너진 갱도와 오래된 함정, 그리고 보물에 먼저 도착한 경쟁자들이었지.
+Now an entire mine can vanish along with everything inside. Who knows where it will turn up the next day?	이제는 광산 전체가 그 안의 모든 것과 함께 사라질 수 있어. 다음 날 어디에 나타날지 누가 알겠냐고.
+The guild cannot afford another expedition for now. But I know perfectly well that will not stop you.	길드는 당분간 새 탐험대를 꾸릴 형편이 못 된다. 하지만 그게 너를 막지 못한다는 건 잘 알고 있지.
+They say explorers return from the Abyss near the frontier town with minerals that no one has ever seen before.	변경 마을 근처의 어비스에서 돌아온 탐험가들이 누구도 본 적 없는 광물을 가져온다고 하더군.
+If you have decided to go, keep your eyes open. A true treasure hunter notices what everyone else walks past.	정 가기로 했다면 눈을 크게 뜨고 다녀라. 진정한 보물 탐사가는 남들이 지나치는 것도 알아보는 법이니까.
+And try to come back. A living guild member is worth more than any treasure vault.	그리고 살아서 돌아오도록 해. 살아 있는 길드원은 어떤 보물 창고보다도 귀하니까.
+Raven, thanks to your latest shipments we have finally paid off the guild's debts. Our old comrades are gathering in the hall again, and some are already asking for equipment for new expeditions.	레이븐, 네가 마지막으로 보낸 물자 덕분에 드디어 길드의 빚을 모두 갚았다. 옛 동료들이 다시 회관에 모이고, 벌써 새로운 탐험을 위한 장비를 요구하는 녀석들도 있어.
+The minerals you sent have attracted considerable interest from local merchants. It seems the Abyss really does hold more riches than we could have imagined.	네가 보낸 광물에 현지 상인들이 큰 관심을 보이더군. 어비스에는 우리가 상상했던 것보다 훨씬 많은 보물이 숨겨져 있는 모양이야.
+By the way, we have heard rumors about the dragon. I always said a good treasure hunter should know how to avoid trouble. I see you chose to interpret my words in your own way.	그런데 드래곤에 대한 소문도 들렸다. 훌륭한 보물 탐사가는 위험을 피할 줄 알아야 한다고 늘 말했었지. 너는 내 말을 네 나름대로 해석한 모양이군.
+Yesterday I opened a new expedition journal. By morning, it already held twelve names.	어제 새 탐험 일지를 펼쳤다. 아침이 되니 벌써 열두 명의 이름이 적혀 있더군.
+I saved the first line for you. Return when you are ready. I think there is still plenty of interest for us to discover. — Vesk	첫 줄은 네 몫으로 남겨 뒀다. 준비되면 돌아와. 앞으로도 우리가 발견할 흥미로운 것들이 많을 테니까. — 베스크
+Twelve names? I hope they at least left me the right to choose the route.	열두 명이라고? 적어도 경로를 정할 권한은 내게 남겨 뒀겠지.
+Keep the first line for me, Vesk. I have not finished searching for treasures yet.	첫 줄은 내 몫으로 남겨 둬, 베스크. 아직 보물 찾기는 끝나지 않았어.
+People come here for different reasons: to protect their homes, study the Abyss or seek valuable discoveries. We all face the dangers it brings.	사람들은 저마다 다른 이유로 이곳에 오네. 고향을 지키거나 어비스를 연구하거나 값진 것을 찾기 위해서지. 하지만 모두 어비스가 가져온 위험에 맞서야 한다네.
+You're back. The dragon has fallen? Then our village is safe from that threat. The guards at the entrance say the terrible noises have stopped. Take the reward I promised.	돌아왔군. 드래곤을 쓰러뜨렸나? 그렇다면 우리 마을을 위협하던 위험 하나는 사라졌겠군. 입구의 경비병들도 끔찍한 소리가 멎었다고 하네. 약속한 보상을 받게.
+The roads are opening again, and the village is getting back to work. The Abyss remains, but our village can breathe a little easier. Whether you stay or leave, you will have a place here.	길이 다시 열리고 주민들도 일상으로 돌아가고 있네. 어비스는 여전히 남아 있지만, 우리 마을은 한숨 돌릴 수 있게 되었지. 남든 떠나든 이곳에는 언제나 자네 자리가 있다네.
+# ABYSS NARRATIVE FINAL V3 END
+
+# Shopkeeper Talk button and DEV Taehoon lines
+Talk	대화
+End conversation	대화 종료
+Hi, I'm Taehoon! I built most of the menus and windows you see in this game. If a button looks a little off, please pretend you didn't notice.	안녕, 난 태훈이야! 이 게임에서 보이는 메뉴와 창은 대부분 내가 만들었어. 버튼이 조금 어긋나 보여도 못 본 척해 줘.
+The main menu went through more versions than I can count. Every one of them was 'the final version'.	메인 메뉴는 셀 수 없을 만큼 다시 만들었어. 그때마다 '이게 진짜 최종'이었지.
+Merchant by day, UI programmer by night. Honestly, both jobs are about getting people to click the right button.	낮에는 상인, 밤에는 UI 프로그래머. 솔직히 둘 다 사람들이 맞는 버튼을 누르게 만드는 일이야.
+Fun fact: this dialogue box was one of the very first windows I made. It has met a lot of NPCs since then.	재밌는 사실: 이 대화창은 내가 제일 처음 만든 창 중 하나야. 그 뒤로 정말 많은 NPC를 만났지.
+Try changing the language in Settings. Every line in this game was translated, including the one you're reading now.	설정에서 언어를 바꿔 봐. 지금 읽고 있는 이 대사까지 게임의 모든 문장을 번역해 뒀어.
+My favorite part of the game? The pixel fonts. They make every menu look ten times cooler.	게임에서 제일 좋아하는 부분? 픽셀 폰트! 어떤 메뉴든 열 배는 멋있어 보이게 해 주거든.
+I've moved every button on the character select screen by one pixel at least three times.	캐릭터 선택 화면의 버튼은 전부 최소 세 번씩 1픽셀씩 옮겨 봤어.
+Did you finish your class prologue? Each class got its own map and its own mentor.	직업 프롤로그는 끝냈어? 직업마다 맵이랑 스승을 따로 만들었어.
+Compare your gear before you buy. Shiny doesn't always mean stronger.	사기 전에 지금 장비랑 비교해 봐. 반짝인다고 다 강한 건 아니야.
+Gold comes and goes, but good gear stays. At least until you find better gear.	골드는 왔다가 가지만 좋은 장비는 남아. 더 좋은 장비를 찾기 전까지는 말이야.
+Bugs in my UI? No, no. Those are features with unfortunate timing.	내 UI에 버그가 있다고? 아니, 아니. 그건 타이밍이 안 좋은 기능이야.
+If the game runs smoothly, thank the team. If something breaks, it was probably a merge conflict.	게임이 매끄럽게 돌아간다면 팀원들 덕분이야. 뭔가 고장 났다면 아마 병합 충돌 탓일 거야.
+Pak Denis talks a lot, doesn't he? I tried to keep up, but he has a hundred lines and I have a shop to run.	박데니스는 말이 정말 많지? 따라가 보려고 했는데, 걔는 대사가 백 개고 나는 가게를 봐야 해서.
+Our team had about a thousand ideas. A few of them actually made it into the game.	우리 팀 아이디어는 천 개쯤 됐어. 그중 몇 개는 진짜로 게임에 들어갔지.
+Lost? Press ESC to open the menu. Everything in there works. Probably.	길을 잃었어? ESC를 누르면 메뉴가 열려. 안에 있는 건 다 작동해. 아마도.
+Running a shop is easy. Making the shop window took me a whole week.	가게를 운영하는 건 쉬워. 상점 창을 만드는 데는 일주일이 걸렸지만.
+Before you head into a dungeon, check your potions. Trust me on this one.	던전에 들어가기 전에 물약을 확인해. 이건 내 말 믿어.
+This is our capstone project. Thank you for playing it. Really, it means a lot to us.	이건 우리 캡스톤 프로젝트야. 플레이해 줘서 고마워. 진심으로, 우리한테 정말 큰 의미야.
+Buy something or don't. Either way, you made my day by talking to me.	뭘 사도 좋고 안 사도 좋아. 어쨌든 말 걸어 준 것만으로 오늘 하루가 즐거워졌어.
+That's everything I've got for now. Talk to me again and I'll start from the top!	지금 할 수 있는 얘기는 여기까지야. 다시 말 걸면 처음부터 들려줄게!
+
+# DEV Hyeongwoo (Village Chief) talk lines
+Welcome to our village. I'm Hyeongwoo, and I serve as the village chief. Thank you for playing our capstone design project.	저희 마을에 어서 오세요. 저는 촌장 형우입니다. 저희 캡스톤 프로젝트를 즐겨 주셔서 감사합니다.
+I built the dungeons. They're generated differently every time, so memorizing the way won't help.	던전은 제가 만들었어요. 매번 다르게 생성되니 길을 외워도 소용없어요.
+You can't see around wall corners. If you can't see the monsters, they can't see you either. Make good use of corners.	벽 모서리 너머는 보이지 않아요. 여러분이 못 보면 몬스터도 여러분을 못 봐요. 모퉁이를 잘 이용해 보세요.
+Even when there are many monsters, the ones that only walk all move at once. We used to wait for them to walk one by one.	몬스터가 많아도 걷는 녀석들은 동시에 움직여요. 예전에는 한 마리씩 기다려야 했거든요.
+Some goblins charge at you. Take a direct hit and you'll be stunned for a turn.	돌진하는 고블린도 있어요. 정통으로 맞으면 한 턴 동안 기절해요.
+The skeletons on Floor 2 are led by a necromancer. Some carry bows, so don't let your guard down just because you're keeping your distance.	2층 스켈레톤은 네크로맨서가 이끌어요. 활을 쏘는 녀석도 있으니 멀리 있어도 방심하지 마세요.
+The Golem Ruins on Floor 3 are the floor I put the most work into. Hide behind pillars to avoid attacks from afar.	3층 골렘 유적은 특히 공들인 층이에요. 기둥 뒤에 숨으면 원거리 공격을 피할 수 있어요.
+When a golem with spikes on its back shows a warning, get out of that spot right away. Spikes rain down on the 3×3 area around it.	가시 골렘이 공격을 예고하면 바로 벗어나세요. 주변 3×3 범위에 가시가 쏟아져요.
+Some golems raise stone blades from the ground. The blades spread in three lines, so don't stand in front of them.	돌칼날을 솟게 하는 골렘도 있어요. 세 갈래로 퍼지니 정면에 서지 마세요.
+I made the Floor 3 boss golem chase you relentlessly. Its charge is wide, so dodge far to the side.	3층 보스 골렘은 끈질기게 따라붙도록 만들었어요. 돌진은 폭이 넓으니 옆으로 크게 피하세요.
+If the boss golem crashes head-on into a wall, it staggers for a moment. That's your chance to strike back.	보스 골렘이 벽에 정면으로 부딪히면 잠깐 휘청여요. 그때가 반격할 기회예요.
+When the boss golem drops below half health, the statues in the room awaken. Be ready for it.	보스 골렘의 체력이 절반 아래로 떨어지면 석상이 깨어나요. 대비하세요.
+Floor 4's desert is the land of the lizards. Beyond it, a giant dragon is waiting.	4층 사막은 리자드들의 땅이에요. 그 너머에는 거대한 드래곤이 기다리고 있어요.
+I lost to my own monsters quite a lot while testing. Don't be too discouraged.	저도 테스트하면서 제 몬스터들에게 많이 졌어요. 처음부터 잘 안돼도 너무 낙담하지 마세요.
+
+# DEV Hyeongwoo (Village Chief) town talk lines
+Welcome. I'm Hyeongwoo, the chief of this village. Stop by before heading down to a new floor or when the monsters give you trouble. Even the stories I've heard may help.	어서 오게. 나는 이 마을의 촌장 형우일세. 새 층에 가기 전이나 몬스터에게 고전할 때 들르게. 내 이야기가 도움이 될 걸세.
+The dungeon changes shape every time you enter. Trying to memorize the way is no use, so give it up.	던전은 들어갈 때마다 모양이 바뀐다네. 길을 외우려 해도 소용없으니 포기하게.
+When a monster marks red tiles on the floor, it means it will strike there next turn. Dodge or endure, the choice is yours.	몬스터가 바닥에 빨간 칸을 띄우면, 다음 턴에 그곳을 친다는 뜻이라네. 피하든 버티든 자네 선택이지.
+Be careful when you see "!!" over a monster's head. It means it is preparing a big attack.	머리 위에 "!!"가 뜬 몬스터를 보거든 조심하게. 큰 공격을 준비하고 있다는 신호라네.
+Watch out for spike traps and poison gas. I hear monsters get caught in them too, so used well, they can be on your side.	가시 함정과 독가스를 조심하게. 몬스터도 당하니 잘 이용해 보게.
+You can't see past the corner of a wall. If you can't see the monsters, they can't see you either, so make good use of corners.	벽 모서리 너머는 보이지 않는다네. 자네가 못 보면 몬스터도 자네를 못 보니, 모퉁이를 잘 이용하게.
+They say you shouldn't underestimate the slimes in the Slime Forest just because they're small. A giant slime is said to live deep in that forest.	슬라임 숲의 슬라임들은 작다고 얕보면 안 된다더군. 숲 깊은 곳에는 커다란 슬라임이 산다고 하네.
+Some goblins charge at you. They say a direct hit leaves you frozen stiff for a while.	고블린 중에는 돌진하는 녀석이 있네. 정통으로 맞으면 한동안 몸이 굳어 버린다더군.
+The skeletons on the second floor are led by a necromancer. Some of them shoot arrows, so don't feel safe just because you keep your distance.	2층 스켈레톤들은 네크로맨서가 이끈다네. 활을 쏘는 녀석도 있으니 거리를 벌린다고 안심하지 말게.
+They say the floor of the Golem Ruins on the third floor is frozen. Hide behind a pillar and you can avoid attacks from afar.	3층 골렘 유적은 바닥이 얼어 있다더군. 기둥 뒤에 숨으면 원거리 공격을 피할 수 있다네.
+If you meet a golem with spikes on its back, get out of the warned spot at once. Spikes rain down all around it.	등에 가시가 돋은 골렘을 만나거든 예고가 뜬 자리에서 바로 벗어나게. 그 주변으로 가시가 쏟아진다네.
+I hear some golems raise stone blades from the ground. The blades spread out in three lines, so don't stand in front of them.	돌칼날을 솟게 하는 골렘도 있다더군. 세 갈래로 뻗으니 정면에 서지 말게.
+I've also heard of a golem that shoots beams of light from its eyes. Best not to stand in a straight line with it.	눈에서 빛줄기를 쏘는 골렘도 있다네. 일직선으로 서지 않는 게 좋겠지.
+The stone golem, master of the ruins, follows you relentlessly. Its charge is wide, so dodge far to the side.	유적의 주인인 석상 골렘은 끈질기게 따라붙는다네. 돌진은 폭이 넓으니 옆으로 크게 피하게.
+If that golem crashes head-on into a wall, it staggers for a moment. That's your chance to strike back.	그 골렘이 벽에 정면으로 부딪히면 잠깐 휘청인다네. 그때가 반격할 기회일세.
+They say that when the stone golem falls below half its health, the statues in the boss room awaken.	석상 골렘의 체력이 절반 아래로 떨어지면 석상들이 깨어난다고 하더군.
+The desert on the fourth floor is the land of the lizards. They say they roam in packs, armed with spears, swords and tridents.	4층 사막은 리자드들의 땅이라네. 창, 칼, 삼지창을 든 녀석들이 무리 지어 다닌다더군.
+There's a rumor that a giant dragon lives beyond the desert. If you could defeat it, the village could finally breathe easy.	사막 너머 거대한 드래곤이 산다는 소문이 있네. 쓰러뜨리면 마을도 한숨 돌릴 수 있겠지.
+The stories from returning adventurers always differ a little. Natural enough, since the dungeon changes every time.	다녀온 모험가들의 이야기는 조금씩 다르더군. 던전이 매번 바뀌니 당연하겠지.
+
+# Showcase blacksmith talk
+I opened a chest in the dungeon and it was empty. I closed it again. The next person deserves to get their hopes up too.	던전에서 상자를 열었더니 빈 상자더라. 닫아 뒀어. 다음 사람도 설레야지.
+I asked Taehoon to knock just one gold off the price. He kicked me out of the shop.	태훈한테 1골드만 깎아 달라고 했다가 상점에서 쫓겨났어.
+If the elder asks whether you have a minute, say no. One minute for him means one boss.	촌장님이 잠깐 시간 있냐고 물으면 없다고 해. 그분 잠깐은 보스 한 마리야.
+Slime Lord Hunt	슬라임 로드 토벌
+Defeat the Slime Lord in the Slime Forest, then report to the village chief.	슬라임 숲의 슬라임 로드를 쓰러뜨리고 촌장에게 보고하세요.
+Defeat the Slime Lord	슬라임 로드 처치
+Monsters have different sight ranges and may see you first. Use walls and corners to hide.	몬스터마다 시야 범위가 달라 먼저 발견할 수도 있어요. 벽과 모퉁이를 이용해 숨으세요.
+The Floor 3 boss golem pursues you relentlessly. Its charge is three tiles wide, so move well to the side.	3층 보스 골렘은 끈질기게 따라와요. 돌진 폭이 세 칸이니 옆으로 크게 피하세요.
+If the boss golem crashes into a wall during its charge, it loses one turn. Use that chance to strike.	보스 골렘이 돌진하다 벽에 부딪히면 한 턴을 쉬어요. 그때 공격하세요.
+Red tiles warn you of an upcoming attack. Move away from the marked area.	빨간 칸은 곧 공격이 들어온다는 경고예요. 표시된 곳에서 벗어나세요.
+Press J outside combat to check your quests and progress.	전투 중이 아닐 때 J를 눌러 퀘스트와 진행도를 확인하세요.
+Goblins try to surround the player. I designed them that way on purpose.	고블린은 플레이어를 포위하려고 해요. 일부러 그렇게 만들었어요.
+Early on, our generator sometimes created rooms with no way out.	초기에는 던전 생성기가 나갈 수 없는 방을 만들기도 했어요.
+Before engaging, find a route to retreat. Some enemies wait for the right moment to attack.	전투 전에 퇴로를 확보하세요. 공격할 때를 노리는 적도 있거든요.
+Be careful with reforging. We're making an RPG, not a casino. We don't need trouble with Korean law.	재련할 때 조심해. 우리는 카지노가 아니라 RPG를 만드는 거야. 한국 법까지 건드리면 곤란하잖아.
+I built the reforging system and then spent all my gold on it.	재련 시스템을 만든 뒤 내 골드를 전부 거기에 썼어.
+Perfect quality has a 5% chance. Don't ask how much gold I spent to get it.	완벽 품질이 나올 확률은 5%야. 거기에 골드를 얼마나 썼는지는 묻지 마.
+Cursed Perfection also has a 5% chance. Maximum bonuses and maximum penalties: perfectly balanced suffering.	저주받은 완벽함도 5%야. 최대 보너스와 최대 페널티, 완벽하게 균형 잡힌 고통이지.
+Fully Cursed quality has a 2% chance. Sometimes getting nothing is better.	완전한 저주 확률은 2%야. 가끔은 아무것도 없는 게 낫지.
+Bonus stats depend on the item type. Block chance and block reduction are only found on shields.	추가 능력치는 장비 종류에 따라 달라. 막기 확률과 막기 피해 감소는 방패에만 붙어.
+Equipment material affects its bonus stats.	장비 재질에 따라 추가 능력치도 달라져.
+An expensive item is not necessarily better. Always compare its stats.	비싼 장비가 무조건 좋은 건 아니야. 능력치를 비교해 봐.
+Reforging changes bonus stats, not the item's base properties.	재련은 추가 능력치를 바꾸는 거야. 기본 능력치는 그대로지.
+A good shield sometimes saves more health than a whole stock of potions.	좋은 방패 하나가 물약 한 가방보다 체력을 더 아껴 줄 때도 있어.
+You can switch weapons during an adventure. You don't need to use one sword all the way to the dragon.	모험 중에도 무기를 바꿀 수 있어. 드래곤까지 검 하나만 들고 갈 필요는 없어.
+Sometimes the hardest part is realizing you already have enough damage.	가끔은 공격력이 이미 충분하다는 걸 깨닫는 게 가장 어렵더라.
+Monsters sometimes drop ore. The chance is usually higher in more dangerous dungeons.	몬스터가 가끔 광석을 떨어뜨려. 위험한 던전일수록 보통 확률이 높아.
+Raven has a 25% higher chance of finding ore. He knows how to make money.	레이븐은 광석 획득 확률이 25% 더 높아. 돈 버는 법을 아는 녀석이지.
+Bring me your ore. Just don't expect me to work for free.	광석은 나한테 가져와. 공짜로 일할 거라고 기대하진 말고.
+Red tiles warn of an upcoming attack. Get out of the marked area.	빨간 칸은 곧 공격이 들어온다는 경고라네. 표시된 곳에서 벗어나게.
+Monsters have different sight ranges. They may spot you before you see them, so hide behind walls and corners.	몬스터마다 시야가 다르다네. 자네를 먼저 볼 수도 있으니 벽과 모퉁이를 이용하게.
+Some goblins charge at you. A direct hit stuns you for one turn.	돌진하는 고블린도 있다네. 정통으로 맞으면 한 턴 동안 기절하지.
+If you meet a spiked golem, leave the marked area. Its spikes cover a 3 by 3 area.	가시 골렘이 예고하면 벗어나게. 주변 3×3에 가시가 쏟아진다네.
+The stone golem follows you relentlessly. Its charge is three tiles wide, so move well to the side.	석상 골렘은 끈질기게 따라온다네. 돌진 폭이 세 칸이니 옆으로 크게 피하게.
+If that golem crashes into a wall during its charge, it loses one turn. That's your chance to strike.	그 골렘이 돌진하다 벽에 부딪히면 한 턴을 쉰다네. 그때가 반격할 기회일세.
+Press J when you're out of combat to check your quests.	전투 중이 아닐 때 J를 눌러 퀘스트를 확인하게.
+I have five quests for you. Complete them in any order. Accept them before you enter a dungeon.	퀘스트가 다섯 개 있어요. 순서는 자유입니다. 던전에 가기 전에 먼저 받으세요.
+All five quests are complete. Thank you for your help!	다섯 퀘스트를 모두 완료했군요. 도와주셔서 감사합니다!
+Well done! Here is your reward.	잘하셨어요! 보상을 받아 가세요.
+Accept quests	퀘스트 받기
+Complete this quest and return to me.	퀘스트를 완료하고 돌아오세요.
+All done!	완료!
+Unable to accept this quest.	퀘스트를 받을 수 없어요.
+Open map	지도 열기
+Village	마을
+Village Chief	촌장
+Goblin Shaman	고블린 주술사
+Quest	퀘스트
+Quest Journal	퀘스트 창

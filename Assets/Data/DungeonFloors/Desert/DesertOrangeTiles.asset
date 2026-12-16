@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa8d0d8a14f5ebc4f99ba2d605c2d3ec, type: 3}
+  m_Name: DesertOrangeTiles
+  m_EditorClassIdentifier: Dungeon::DungeonTileSet
+  floor: {fileID: 11400000, guid: 728d77c87869fe44fa58de39c15edec1, type: 2}
+  wall:
+    blank: {fileID: 11400000, guid: a1a37b2176a1bba47ac6918017ee6a62, type: 2}
+    top: {fileID: 11400000, guid: 5e7d9a839f885564591168641adc2333, type: 2}
+    left: {fileID: 11400000, guid: da23991e783799149889f444948b6aae, type: 2}
+    right: {fileID: 11400000, guid: a536134d9af48a542b749f3741d21783, type: 2}
+    topLeft: {fileID: 11400000, guid: 3989cf91c6771414f9a048c6881bd264, type: 2}
+    topRight: {fileID: 11400000, guid: 45d15b739e7e1da409a5888b535a6975, type: 2}
+    face: {fileID: 11400000, guid: 518ce456c27d280458fa8d1fb6f76f80, type: 2}
+    faceLeft: {fileID: 11400000, guid: 0f348d12969b3f148be0b77add2fecbd, type: 2}
+    faceRight: {fileID: 11400000, guid: a96ce292d6528c348b43c852640d0c1c, type: 2}
+    faceSingle: {fileID: 11400000, guid: 518ce456c27d280458fa8d1fb6f76f80, type: 2}
+    topSingle: {fileID: 11400000, guid: 3989cf91c6771414f9a048c6881bd264, type: 2}
+    leftRight: {fileID: 11400000, guid: da23991e783799149889f444948b6aae, type: 2}
+  pillar:
+    blank: {fileID: 11400000, guid: a1a37b2176a1bba47ac6918017ee6a62, type: 2}
+    top: {fileID: 11400000, guid: 5e7d9a839f885564591168641adc2333, type: 2}
+    left: {fileID: 11400000, guid: da23991e783799149889f444948b6aae, type: 2}
+    right: {fileID: 11400000, guid: a536134d9af48a542b749f3741d21783, type: 2}
+    topLeft: {fileID: 11400000, guid: 3989cf91c6771414f9a048c6881bd264, type: 2}
+    topRight: {fileID: 11400000, guid: 45d15b739e7e1da409a5888b535a6975, type: 2}
+    face: {fileID: 11400000, guid: 518ce456c27d280458fa8d1fb6f76f80, type: 2}
+    faceLeft: {fileID: 11400000, guid: 0f348d12969b3f148be0b77add2fecbd, type: 2}
+    faceRight: {fileID: 11400000, guid: a96ce292d6528c348b43c852640d0c1c, type: 2}
+    faceSingle: {fileID: 11400000, guid: 518ce456c27d280458fa8d1fb6f76f80, type: 2}
+    topSingle: {fileID: 11400000, guid: 3989cf91c6771414f9a048c6881bd264, type: 2}
+    leftRight: {fileID: 11400000, guid: da23991e783799149889f444948b6aae, type: 2}
+  fillEmptySpace: 1

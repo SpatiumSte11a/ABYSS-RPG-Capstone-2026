@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Spears_R0C4
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uB2E8\uCC3D"
+  icon: {fileID: -6247179533824237507, guid: afb8dc00d19ed394fa470088b398b92d, type: 3}
+  description: "\uB2E4\uC774\uC544\uBAAC\uB4DC \uC7AC\uC9C8\uC758 \uB2E8\uCC3D. \uC804\uC0AC \uC2A4\uD0AC\uC5D0 \uC4F8 \uC218 \uC788\uB294 \uCC3D. \uACF5\uACA9 \uC0AC\uAC70\uB9AC 2."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: a2d30939a0d608e4287cbf5322fff7d9, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Armor_R2C3
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uC5D0\uBA54\uB784\uB4DC \uBE44\uB298 \uAC11\uC637"
+  icon: {fileID: 714426312288904525, guid: b36fe3279d6c4f1408deea76e0132c48, type: 3}
+  description: "\uC5D0\uBA54\uB784\uB4DC \uC7AC\uC9C8\uC758 \uBE44\uB298 \uAC11\uC637. \uBAB8\uC5D0 \uC785\uB294 \uBC29\uC5B4\uAD6C."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 6f71e35eeda19354887a00817bede2cf, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

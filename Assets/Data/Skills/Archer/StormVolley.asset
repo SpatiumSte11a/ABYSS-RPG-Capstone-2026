@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3dacdeac4da10468ccf41f3d292f2c, type: 3}
+  m_Name: StormVolley
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.UI.UISkillData
+  skillId: archer.stormvolley
+  displayName: Ricochet Shot
+  icon: {fileID: 21300000, guid: 75d0c36b99dd32a4a8219cca46726c2e, type: 3}
+  description: Bounce an arrow between up to four enemies.
+  skillClass: 2
+  kind: 0
+  requiredLevel: 1
+  skillPointCost: 1
+  prerequisites:
+  - {fileID: 11400000, guid: f7b78dd5dbb2bc94cbea3590bf42425e, type: 2}
+  anyPrerequisites: []
+  treePointsRequired: 6
+  replaces: {fileID: 0}
+  anyWeapon: 0
+  effect: 1
+  power: 85
+  range: 5
+  manaCost: 26
+  cooldownTurns: 12
+  previewOnly: 0
+  previewEffect: {fileID: 3011328989191876747, guid: e7522d503eb87c34d990e8befafa8d64, type: 3}
+  previewColor: {r: 1, g: 0.96, b: 0.82, a: 1}
+  areaRadius: 0
+  previewHits: 1
+  fireball: {fileID: 0}
+  frost: {fileID: 0}
+  weaponSkill:
+    warriorAction: 0
+    stunTurns: 0
+    buffTurns: 3
+    healthBonusPercent: 30
+    damageReductionPercent: 50
+    warriorSword: {fileID: 0}
+    warriorShield: {fileID: 0}
+    buffFrames: []
+    smokeFrames: []
+    smokeTurns: 2
+    smokeAccuracyPenalty: 30
+    warriorSequenceEffect: {fileID: 0}
+    warriorSequenceImpactTime: 0
+    shape: 7
+    hits: 1
+    requiredWeapon: 2
+    pushOnHit: 0
+    interruptWindUp: 0
+    manaRestoreOnHit: 0
+    primaryAttribute: 4
+    primaryPercentPerPoint: 1
+    swingEffect: {fileID: 0}
+    movementEffect: {fileID: 0}
+    swingAtTarget: 0
+    swingOffset: 0.6
+    projectileEffect: {fileID: 849063808768985816, guid: 7427657b7a524369b74bea8590a22e5e, type: 3}
+    projectileFromSky: 0
+    impactEffect: {fileID: 5044865553839532314, guid: bbffc0c86a204b8087204ec2e0a8a8e1, type: 3}
+    alternatingImpactEffects: []
+    orientImpactToAttack: 0
+    impactAtTargetNeck: 0
+    guaranteedHit: 0
+    guaranteedCritical: 0
+    targetWindupEffect: {fileID: 0}
+    impactHoldExtra: 0
+    impactShakeDistance: 0
+    impactShakeDuration: 0
+    swingOnceAround: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    impactDelay: 0.18
+    hitInterval: 0.2
+    recoveryDelay: 0.25
+    finisherMultiplier: 1
+    finisherSwingEffect: {fileID: 0}
+    finisherImpactEffect: {fileID: 0}
+    finisherImpactDelay: 0
+    combo:
+      enabled: 0
+      intervals:
+      - 0.06
+      - 0.05
+      - 0.04
+      - 0.1
+      slashColor: {r: 0.72, g: 0.55, b: 1, a: 1}
+      slashLength: 0.95
+      growToward: 1.35
+      slashTilt: 40
+      angleJitter: 12
+      slashHeight: 0.3
+      slashLife: 0.12
+      finisherLength: 1.7
+      finisherLife: 0.24
+      hitStop: 0
+      finisherHitStop: 0.05
+      finisherShake: 0.12
+      finisherShakeTime: 0.2
+      afterimageFromHit: 2
+      afterimageLife: 0.15
+      showTotal: 1
+      sparks: 0
+    flourish:
+      preStrikeGlint: 0
+      groundCrack: 0
+      afterimageTrail: 0
+      swapTrail: 0
+      color: {r: 1, g: 0.86, b: 0.45, a: 1}
+    extra: 0
+    fanPierces: 0
+    chainTargets: 4
+    chainJumpRange: 2
+    statusTurns: 0
+    accuracyBonus: 0
+    armorReductionPercent: 0
+    exposedBonusPercent: 0
+    lowHealthBonusPercent: 0
+    lowHealthThreshold: 0
+    venomBurstPercent: 0
+    moveSteps: 0
+    charges: 0
+    poisonDamage: 0
+    statusEffect: {fileID: 0}
+    armorIgnorePercent: 0
+    dodgeBonusPercent: 20
+    lifestealPercent: 20
+  element: 0
+  passive: 0
+  guardPercent: 0
+  armorBreakPercent: 0
+  armorBreakTurns: 0
+  isTestData: 1

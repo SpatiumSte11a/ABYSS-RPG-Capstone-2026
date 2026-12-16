@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: Orbs_R6C1
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uC740 \uBD09\uC778 \uC624\uBE0C"
+  icon: {fileID: 7071625597875917134, guid: 75000d5b66c46db4f96ca60e2d039521, type: 3}
+  description: "\uB9C8\uBC95\uC0AC \uBCF4\uC870\uBB34\uAE30. \uBCF4\uC870 \uC190\uC5D0 \uB4DC\uB294 \uBCF4\uC8FC\uB85C, \uB9C8\uBC95 \uC704\uB825\uC744 \uB192\uC785\uB2C8\uB2E4."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: d88edb8239d800e43b6e0940d3a4f71a, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0

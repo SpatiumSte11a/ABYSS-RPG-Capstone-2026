@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a83be03e3ca07d04faf9e7ad18f79231, type: 3}
+  m_Name: LocalizationSettings
+  m_EditorClassIdentifier: Assembly-CSharp::Abyss.LocalizationSettings
+  koreanTables:
+  - {fileID: 4900000, guid: 44780220a17892f4cab93e5ad9718da7, type: 3}
+  - {fileID: 4900000, guid: 89291133a0510d24e9d7759550cf4b31, type: 3}
+  - {fileID: 4900000, guid: 2dcb0fb981941974e94b97cf982b0b6a, type: 3}
+  - {fileID: 4900000, guid: 9533eb946ae6f4e45b59fc233fc4fe26, type: 3}
+  - {fileID: 4900000, guid: 6ef685973d1b73343a05303797ffacbe, type: 3}
+  russianTables:
+  - {fileID: 4900000, guid: 1c99fed75cede184986e6f486733e017, type: 3}
+  - {fileID: 4900000, guid: bc38fd48bbfbd1f4c9514796e4598a90, type: 3}
+  - {fileID: 4900000, guid: 63fe01175f4ef044fa43653c6b0f8167, type: 3}
+  - {fileID: 4900000, guid: ef96d13cc72cfaf43b8bc5ef9f8d4cca, type: 3}
+  - {fileID: 4900000, guid: 650ed8ad82e7d96438e6d75152f4e82c, type: 3}
+  uiFont: {fileID: 12800000, guid: 3e931a77186dc1a47bc70c1ad012e4c7, type: 3}
+  fontSizeScale: 0.9
+  lineSpacingScale: 1
+  scanInterval: 0.2

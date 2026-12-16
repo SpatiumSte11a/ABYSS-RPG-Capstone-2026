@@ -1,0 +1,40 @@
+# 저장·불러오기 (불러오기 창에서는 대문자로 바뀌어 보인다)
+re:(Warrior|Archer|Mage|Rogue)   LV (\d+)   (\d+) G	$1   Lv $2   $3 G
+re:LV (\d+)   (\d+) G	Lv $1   $2 G
+re:(.+)  (Warrior|Archer|Mage|Rogue)   LV (\d+)	$1  $2   Lv $3
+re:(.+)  LV (\d+)	$1  Lv $2
+re:LV (\d+)	Lv $1
+Could not read the save file.	저장 파일을 읽을 수 없어요.
+The save file is damaged.	저장 파일이 손상됐어요.
+This is not an AbyssRPG save file.	AbyssRPG 저장 파일이 아니에요.
+The save file has no scene.	저장 파일에 장소 정보가 없어요.
+Invalid save slot.	잘못된 저장 칸이에요.
+There is no player data to save.	저장할 플레이어 정보가 없어요.
+This slot is empty.	빈 칸이에요.
+Save catalog is missing.	저장 목록 에셋이 없어요.
+Gold cannot be negative.	골드는 0보다 작을 수 없어요.
+re:Unsupported save version (.+)	지원하지 않는 저장 버전이에요 ($1)
+re:Could not write the save file \((.+)\)\.?	저장 파일을 쓰지 못했어요 ($1)
+re:Saved scene '(.+)' is not in the build\.	저장된 장소 '$1' 씬이 빌드에 없어요.
+
+# 디버그 단축키 알림 (개발용이지만 화면에 보이므로 번역)
+re:DEBUG F10: Level (.+)	디버그 F10: 레벨 $1
+re:DEBUG F11: HP (.+)	디버그 F11: HP $1
+re:DEBUG F8: Fog (.+)	디버그 F8: 안개 $1
+re:DEBUG: Already level (.+)	디버그: 이미 레벨 $1
+ON	켜짐
+OFF	꺼짐
+
+# 기타
+Stand next to the chest and click it.	보물상자 옆에 서서 클릭하세요.
+Empty	비어 있음
+Status	상태
+re:\[Combat\] (.+)	[전투] $1
+re:(.+) healed (\d+)\.	$1: HP $2 회복
+re:(.+) took (\d+) damage\.	$1: 피해 $2
+# Floor 2 display name
+Mines of the Dead	망자의 광산
+# 대장장이 (장비 상점)
+BLACKSMITH	대장간
+Blacksmith	대장장이
+re:Go see (.+) first\. Come back to my forge after that\.	$1에게 먼저 가 보게나. 그다음에 내 대장간에 들르게.

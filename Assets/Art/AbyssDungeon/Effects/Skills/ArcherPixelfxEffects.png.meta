@@ -1,0 +1,6881 @@
+fileFormatVersion: 2
+guid: 0eb8a4752fc24f448785bf42339a35f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3000000000000000
+    second: ArcherShoot_flight_0
+  - first:
+      213: 3000000000000001
+    second: ArcherShoot_flight_1
+  - first:
+      213: 3000000000000002
+    second: ArcherShoot_flight_2
+  - first:
+      213: 3000000000000003
+    second: ArcherShoot_flight_3
+  - first:
+      213: 3000000000000004
+    second: ArcherShoot_flight_4
+  - first:
+      213: 3000000000000005
+    second: ArcherShoot_flight_5
+  - first:
+      213: 3000000000000006
+    second: ArcherShoot_flight_6
+  - first:
+      213: 3000000000000007
+    second: ArcherShoot_flight_7
+  - first:
+      213: 3000000000000008
+    second: ArcherShoot_flight_8
+  - first:
+      213: 3000000000000009
+    second: ArcherShoot_flight_9
+  - first:
+      213: 3000000000000010
+    second: ArcherShoot_flight_10
+  - first:
+      213: 3000000000000011
+    second: ArcherShoot_flight_11
+  - first:
+      213: 3000000000000100
+    second: ArcherShoot_impact_0
+  - first:
+      213: 3000000000000101
+    second: ArcherShoot_impact_1
+  - first:
+      213: 3000000000000102
+    second: ArcherShoot_impact_2
+  - first:
+      213: 3000000000000103
+    second: ArcherShoot_impact_3
+  - first:
+      213: 3000000000000104
+    second: ArcherShoot_impact_4
+  - first:
+      213: 3000000000000105
+    second: ArcherShoot_impact_5
+  - first:
+      213: 3000000000000106
+    second: ArcherShoot_impact_6
+  - first:
+      213: 3000000000000107
+    second: ArcherShoot_impact_7
+  - first:
+      213: 3000000000000108
+    second: ArcherShoot_impact_8
+  - first:
+      213: 3000000000000109
+    second: ArcherShoot_impact_9
+  - first:
+      213: 3000000000000110
+    second: ArcherShoot_impact_10
+  - first:
+      213: 3000000000000111
+    second: ArcherShoot_impact_11
+  - first:
+      213: 3000000000000200
+    second: ArcherDoubleShot_flight_0
+  - first:
+      213: 3000000000000201
+    second: ArcherDoubleShot_flight_1
+  - first:
+      213: 3000000000000202
+    second: ArcherDoubleShot_flight_2
+  - first:
+      213: 3000000000000203
+    second: ArcherDoubleShot_flight_3
+  - first:
+      213: 3000000000000204
+    second: ArcherDoubleShot_flight_4
+  - first:
+      213: 3000000000000205
+    second: ArcherDoubleShot_flight_5
+  - first:
+      213: 3000000000000206
+    second: ArcherDoubleShot_flight_6
+  - first:
+      213: 3000000000000207
+    second: ArcherDoubleShot_flight_7
+  - first:
+      213: 3000000000000208
+    second: ArcherDoubleShot_flight_8
+  - first:
+      213: 3000000000000209
+    second: ArcherDoubleShot_flight_9
+  - first:
+      213: 3000000000000210
+    second: ArcherDoubleShot_flight_10
+  - first:
+      213: 3000000000000211
+    second: ArcherDoubleShot_flight_11
+  - first:
+      213: 3000000000000300
+    second: ArcherDoubleShot_impact_0
+  - first:
+      213: 3000000000000301
+    second: ArcherDoubleShot_impact_1
+  - first:
+      213: 3000000000000302
+    second: ArcherDoubleShot_impact_2
+  - first:
+      213: 3000000000000303
+    second: ArcherDoubleShot_impact_3
+  - first:
+      213: 3000000000000304
+    second: ArcherDoubleShot_impact_4
+  - first:
+      213: 3000000000000305
+    second: ArcherDoubleShot_impact_5
+  - first:
+      213: 3000000000000306
+    second: ArcherDoubleShot_impact_6
+  - first:
+      213: 3000000000000307
+    second: ArcherDoubleShot_impact_7
+  - first:
+      213: 3000000000000400
+    second: ArcherFocusedShot_flight_0
+  - first:
+      213: 3000000000000401
+    second: ArcherFocusedShot_flight_1
+  - first:
+      213: 3000000000000402
+    second: ArcherFocusedShot_flight_2
+  - first:
+      213: 3000000000000403
+    second: ArcherFocusedShot_flight_3
+  - first:
+      213: 3000000000000404
+    second: ArcherFocusedShot_flight_4
+  - first:
+      213: 3000000000000405
+    second: ArcherFocusedShot_flight_5
+  - first:
+      213: 3000000000000406
+    second: ArcherFocusedShot_flight_6
+  - first:
+      213: 3000000000000407
+    second: ArcherFocusedShot_flight_7
+  - first:
+      213: 3000000000000408
+    second: ArcherFocusedShot_flight_8
+  - first:
+      213: 3000000000000409
+    second: ArcherFocusedShot_flight_9
+  - first:
+      213: 3000000000000410
+    second: ArcherFocusedShot_flight_10
+  - first:
+      213: 3000000000000411
+    second: ArcherFocusedShot_flight_11
+  - first:
+      213: 3000000000000500
+    second: ArcherFocusedShot_impact_0
+  - first:
+      213: 3000000000000501
+    second: ArcherFocusedShot_impact_1
+  - first:
+      213: 3000000000000502
+    second: ArcherFocusedShot_impact_2
+  - first:
+      213: 3000000000000503
+    second: ArcherFocusedShot_impact_3
+  - first:
+      213: 3000000000000504
+    second: ArcherFocusedShot_impact_4
+  - first:
+      213: 3000000000000505
+    second: ArcherFocusedShot_impact_5
+  - first:
+      213: 3000000000000506
+    second: ArcherFocusedShot_impact_6
+  - first:
+      213: 3000000000000507
+    second: ArcherFocusedShot_impact_7
+  - first:
+      213: 3000000000000508
+    second: ArcherFocusedShot_impact_8
+  - first:
+      213: 3000000000000509
+    second: ArcherFocusedShot_impact_9
+  - first:
+      213: 3000000000000510
+    second: ArcherFocusedShot_impact_10
+  - first:
+      213: 3000000000000511
+    second: ArcherFocusedShot_impact_11
+  - first:
+      213: 3000000000000600
+    second: ArcherMultishot_flight_0
+  - first:
+      213: 3000000000000601
+    second: ArcherMultishot_flight_1
+  - first:
+      213: 3000000000000602
+    second: ArcherMultishot_flight_2
+  - first:
+      213: 3000000000000603
+    second: ArcherMultishot_flight_3
+  - first:
+      213: 3000000000000604
+    second: ArcherMultishot_flight_4
+  - first:
+      213: 3000000000000605
+    second: ArcherMultishot_flight_5
+  - first:
+      213: 3000000000000606
+    second: ArcherMultishot_flight_6
+  - first:
+      213: 3000000000000607
+    second: ArcherMultishot_flight_7
+  - first:
+      213: 3000000000000608
+    second: ArcherMultishot_flight_8
+  - first:
+      213: 3000000000000609
+    second: ArcherMultishot_flight_9
+  - first:
+      213: 3000000000000610
+    second: ArcherMultishot_flight_10
+  - first:
+      213: 3000000000000611
+    second: ArcherMultishot_flight_11
+  - first:
+      213: 3000000000000700
+    second: ArcherMultishot_impact_0
+  - first:
+      213: 3000000000000701
+    second: ArcherMultishot_impact_1
+  - first:
+      213: 3000000000000702
+    second: ArcherMultishot_impact_2
+  - first:
+      213: 3000000000000703
+    second: ArcherMultishot_impact_3
+  - first:
+      213: 3000000000000704
+    second: ArcherMultishot_impact_4
+  - first:
+      213: 3000000000000705
+    second: ArcherMultishot_impact_5
+  - first:
+      213: 3000000000000706
+    second: ArcherMultishot_impact_6
+  - first:
+      213: 3000000000000707
+    second: ArcherMultishot_impact_7
+  - first:
+      213: 3000000000000708
+    second: ArcherMultishot_impact_8
+  - first:
+      213: 3000000000000709
+    second: ArcherMultishot_impact_9
+  - first:
+      213: 3000000000000710
+    second: ArcherMultishot_impact_10
+  - first:
+      213: 3000000000000711
+    second: ArcherMultishot_impact_11
+  - first:
+      213: 3000000000000800
+    second: ArcherPiercingShot_flight_0
+  - first:
+      213: 3000000000000801
+    second: ArcherPiercingShot_flight_1
+  - first:
+      213: 3000000000000802
+    second: ArcherPiercingShot_flight_2
+  - first:
+      213: 3000000000000803
+    second: ArcherPiercingShot_flight_3
+  - first:
+      213: 3000000000000804
+    second: ArcherPiercingShot_flight_4
+  - first:
+      213: 3000000000000805
+    second: ArcherPiercingShot_flight_5
+  - first:
+      213: 3000000000000806
+    second: ArcherPiercingShot_flight_6
+  - first:
+      213: 3000000000000807
+    second: ArcherPiercingShot_flight_7
+  - first:
+      213: 3000000000000808
+    second: ArcherPiercingShot_flight_8
+  - first:
+      213: 3000000000000809
+    second: ArcherPiercingShot_flight_9
+  - first:
+      213: 3000000000000810
+    second: ArcherPiercingShot_flight_10
+  - first:
+      213: 3000000000000811
+    second: ArcherPiercingShot_flight_11
+  - first:
+      213: 3000000000000900
+    second: ArcherPiercingShot_impact_0
+  - first:
+      213: 3000000000000901
+    second: ArcherPiercingShot_impact_1
+  - first:
+      213: 3000000000000902
+    second: ArcherPiercingShot_impact_2
+  - first:
+      213: 3000000000000903
+    second: ArcherPiercingShot_impact_3
+  - first:
+      213: 3000000000000904
+    second: ArcherPiercingShot_impact_4
+  - first:
+      213: 3000000000000905
+    second: ArcherPiercingShot_impact_5
+  - first:
+      213: 3000000000000906
+    second: ArcherPiercingShot_impact_6
+  - first:
+      213: 3000000000000907
+    second: ArcherPiercingShot_impact_7
+  - first:
+      213: 3000000000000908
+    second: ArcherPiercingShot_impact_8
+  - first:
+      213: 3000000000000909
+    second: ArcherPiercingShot_impact_9
+  - first:
+      213: 3000000000000910
+    second: ArcherPiercingShot_impact_10
+  - first:
+      213: 3000000000000911
+    second: ArcherPiercingShot_impact_11
+  - first:
+      213: 3000000000001000
+    second: ArcherPinningShot_flight_0
+  - first:
+      213: 3000000000001001
+    second: ArcherPinningShot_flight_1
+  - first:
+      213: 3000000000001002
+    second: ArcherPinningShot_flight_2
+  - first:
+      213: 3000000000001003
+    second: ArcherPinningShot_flight_3
+  - first:
+      213: 3000000000001004
+    second: ArcherPinningShot_flight_4
+  - first:
+      213: 3000000000001005
+    second: ArcherPinningShot_flight_5
+  - first:
+      213: 3000000000001006
+    second: ArcherPinningShot_flight_6
+  - first:
+      213: 3000000000001007
+    second: ArcherPinningShot_flight_7
+  - first:
+      213: 3000000000001008
+    second: ArcherPinningShot_flight_8
+  - first:
+      213: 3000000000001009
+    second: ArcherPinningShot_flight_9
+  - first:
+      213: 3000000000001010
+    second: ArcherPinningShot_flight_10
+  - first:
+      213: 3000000000001011
+    second: ArcherPinningShot_flight_11
+  - first:
+      213: 3000000000001100
+    second: ArcherPinningShot_impact_0
+  - first:
+      213: 3000000000001101
+    second: ArcherPinningShot_impact_1
+  - first:
+      213: 3000000000001102
+    second: ArcherPinningShot_impact_2
+  - first:
+      213: 3000000000001103
+    second: ArcherPinningShot_impact_3
+  - first:
+      213: 3000000000001104
+    second: ArcherPinningShot_impact_4
+  - first:
+      213: 3000000000001105
+    second: ArcherPinningShot_impact_5
+  - first:
+      213: 3000000000001106
+    second: ArcherPinningShot_impact_6
+  - first:
+      213: 3000000000001107
+    second: ArcherPinningShot_impact_7
+  - first:
+      213: 3000000000001108
+    second: ArcherPinningShot_impact_8
+  - first:
+      213: 3000000000001109
+    second: ArcherPinningShot_impact_9
+  - first:
+      213: 3000000000001110
+    second: ArcherPinningShot_impact_10
+  - first:
+      213: 3000000000001111
+    second: ArcherPinningShot_impact_11
+  - first:
+      213: 3000000000001200
+    second: ArcherRepellingShot_flight_0
+  - first:
+      213: 3000000000001201
+    second: ArcherRepellingShot_flight_1
+  - first:
+      213: 3000000000001202
+    second: ArcherRepellingShot_flight_2
+  - first:
+      213: 3000000000001203
+    second: ArcherRepellingShot_flight_3
+  - first:
+      213: 3000000000001204
+    second: ArcherRepellingShot_flight_4
+  - first:
+      213: 3000000000001205
+    second: ArcherRepellingShot_flight_5
+  - first:
+      213: 3000000000001206
+    second: ArcherRepellingShot_flight_6
+  - first:
+      213: 3000000000001207
+    second: ArcherRepellingShot_flight_7
+  - first:
+      213: 3000000000001208
+    second: ArcherRepellingShot_flight_8
+  - first:
+      213: 3000000000001209
+    second: ArcherRepellingShot_flight_9
+  - first:
+      213: 3000000000001210
+    second: ArcherRepellingShot_flight_10
+  - first:
+      213: 3000000000001211
+    second: ArcherRepellingShot_flight_11
+  - first:
+      213: 3000000000001300
+    second: ArcherRepellingShot_impact_0
+  - first:
+      213: 3000000000001301
+    second: ArcherRepellingShot_impact_1
+  - first:
+      213: 3000000000001302
+    second: ArcherRepellingShot_impact_2
+  - first:
+      213: 3000000000001303
+    second: ArcherRepellingShot_impact_3
+  - first:
+      213: 3000000000001304
+    second: ArcherRepellingShot_impact_4
+  - first:
+      213: 3000000000001305
+    second: ArcherRepellingShot_impact_5
+  - first:
+      213: 3000000000001306
+    second: ArcherRepellingShot_impact_6
+  - first:
+      213: 3000000000001307
+    second: ArcherRepellingShot_impact_7
+  - first:
+      213: 3000000000001308
+    second: ArcherRepellingShot_impact_8
+  - first:
+      213: 3000000000001309
+    second: ArcherRepellingShot_impact_9
+  - first:
+      213: 3000000000001310
+    second: ArcherRepellingShot_impact_10
+  - first:
+      213: 3000000000001311
+    second: ArcherRepellingShot_impact_11
+  - first:
+      213: 3000000000001400
+    second: ArcherRetreatingShot_flight_0
+  - first:
+      213: 3000000000001401
+    second: ArcherRetreatingShot_flight_1
+  - first:
+      213: 3000000000001402
+    second: ArcherRetreatingShot_flight_2
+  - first:
+      213: 3000000000001403
+    second: ArcherRetreatingShot_flight_3
+  - first:
+      213: 3000000000001404
+    second: ArcherRetreatingShot_flight_4
+  - first:
+      213: 3000000000001405
+    second: ArcherRetreatingShot_flight_5
+  - first:
+      213: 3000000000001406
+    second: ArcherRetreatingShot_flight_6
+  - first:
+      213: 3000000000001407
+    second: ArcherRetreatingShot_flight_7
+  - first:
+      213: 3000000000001408
+    second: ArcherRetreatingShot_flight_8
+  - first:
+      213: 3000000000001409
+    second: ArcherRetreatingShot_flight_9
+  - first:
+      213: 3000000000001410
+    second: ArcherRetreatingShot_flight_10
+  - first:
+      213: 3000000000001411
+    second: ArcherRetreatingShot_flight_11
+  - first:
+      213: 3000000000001500
+    second: ArcherRetreatingShot_impact_0
+  - first:
+      213: 3000000000001501
+    second: ArcherRetreatingShot_impact_1
+  - first:
+      213: 3000000000001502
+    second: ArcherRetreatingShot_impact_2
+  - first:
+      213: 3000000000001503
+    second: ArcherRetreatingShot_impact_3
+  - first:
+      213: 3000000000001504
+    second: ArcherRetreatingShot_impact_4
+  - first:
+      213: 3000000000001505
+    second: ArcherRetreatingShot_impact_5
+  - first:
+      213: 3000000000001506
+    second: ArcherRetreatingShot_impact_6
+  - first:
+      213: 3000000000001507
+    second: ArcherRetreatingShot_impact_7
+  - first:
+      213: 3000000000001508
+    second: ArcherRetreatingShot_impact_8
+  - first:
+      213: 3000000000001509
+    second: ArcherRetreatingShot_impact_9
+  - first:
+      213: 3000000000001510
+    second: ArcherRetreatingShot_impact_10
+  - first:
+      213: 3000000000001511
+    second: ArcherRetreatingShot_impact_11
+  - first:
+      213: 3000000000001600
+    second: ArcherScatterShot_flight_0
+  - first:
+      213: 3000000000001601
+    second: ArcherScatterShot_flight_1
+  - first:
+      213: 3000000000001602
+    second: ArcherScatterShot_flight_2
+  - first:
+      213: 3000000000001603
+    second: ArcherScatterShot_flight_3
+  - first:
+      213: 3000000000001604
+    second: ArcherScatterShot_flight_4
+  - first:
+      213: 3000000000001605
+    second: ArcherScatterShot_flight_5
+  - first:
+      213: 3000000000001606
+    second: ArcherScatterShot_flight_6
+  - first:
+      213: 3000000000001607
+    second: ArcherScatterShot_flight_7
+  - first:
+      213: 3000000000001608
+    second: ArcherScatterShot_flight_8
+  - first:
+      213: 3000000000001609
+    second: ArcherScatterShot_flight_9
+  - first:
+      213: 3000000000001610
+    second: ArcherScatterShot_flight_10
+  - first:
+      213: 3000000000001611
+    second: ArcherScatterShot_flight_11
+  - first:
+      213: 3000000000001700
+    second: ArcherScatterShot_impact_0
+  - first:
+      213: 3000000000001701
+    second: ArcherScatterShot_impact_1
+  - first:
+      213: 3000000000001702
+    second: ArcherScatterShot_impact_2
+  - first:
+      213: 3000000000001703
+    second: ArcherScatterShot_impact_3
+  - first:
+      213: 3000000000001704
+    second: ArcherScatterShot_impact_4
+  - first:
+      213: 3000000000001705
+    second: ArcherScatterShot_impact_5
+  - first:
+      213: 3000000000001706
+    second: ArcherScatterShot_impact_6
+  - first:
+      213: 3000000000001707
+    second: ArcherScatterShot_impact_7
+  - first:
+      213: 3000000000001708
+    second: ArcherScatterShot_impact_8
+  - first:
+      213: 3000000000001709
+    second: ArcherScatterShot_impact_9
+  - first:
+      213: 3000000000001710
+    second: ArcherScatterShot_impact_10
+  - first:
+      213: 3000000000001711
+    second: ArcherScatterShot_impact_11
+  - first:
+      213: 3000000000001800
+    second: ArcherStormVolley_flight_0
+  - first:
+      213: 3000000000001801
+    second: ArcherStormVolley_flight_1
+  - first:
+      213: 3000000000001802
+    second: ArcherStormVolley_flight_2
+  - first:
+      213: 3000000000001803
+    second: ArcherStormVolley_flight_3
+  - first:
+      213: 3000000000001804
+    second: ArcherStormVolley_flight_4
+  - first:
+      213: 3000000000001805
+    second: ArcherStormVolley_flight_5
+  - first:
+      213: 3000000000001806
+    second: ArcherStormVolley_flight_6
+  - first:
+      213: 3000000000001807
+    second: ArcherStormVolley_flight_7
+  - first:
+      213: 3000000000001808
+    second: ArcherStormVolley_flight_8
+  - first:
+      213: 3000000000001809
+    second: ArcherStormVolley_flight_9
+  - first:
+      213: 3000000000001810
+    second: ArcherStormVolley_flight_10
+  - first:
+      213: 3000000000001811
+    second: ArcherStormVolley_flight_11
+  - first:
+      213: 3000000000001900
+    second: ArcherStormVolley_impact_0
+  - first:
+      213: 3000000000001901
+    second: ArcherStormVolley_impact_1
+  - first:
+      213: 3000000000001902
+    second: ArcherStormVolley_impact_2
+  - first:
+      213: 3000000000001903
+    second: ArcherStormVolley_impact_3
+  - first:
+      213: 3000000000001904
+    second: ArcherStormVolley_impact_4
+  - first:
+      213: 3000000000001905
+    second: ArcherStormVolley_impact_5
+  - first:
+      213: 3000000000001906
+    second: ArcherStormVolley_impact_6
+  - first:
+      213: 3000000000001907
+    second: ArcherStormVolley_impact_7
+  - first:
+      213: 3000000000001908
+    second: ArcherStormVolley_impact_8
+  - first:
+      213: 3000000000001909
+    second: ArcherStormVolley_impact_9
+  - first:
+      213: 3000000000001910
+    second: ArcherStormVolley_impact_10
+  - first:
+      213: 3000000000001911
+    second: ArcherStormVolley_impact_11
+  - first:
+      213: 3000000000002000
+    second: ArcherMarkTarget_flight_0
+  - first:
+      213: 3000000000002001
+    second: ArcherMarkTarget_flight_1
+  - first:
+      213: 3000000000002002
+    second: ArcherMarkTarget_flight_2
+  - first:
+      213: 3000000000002003
+    second: ArcherMarkTarget_flight_3
+  - first:
+      213: 3000000000002004
+    second: ArcherMarkTarget_flight_4
+  - first:
+      213: 3000000000002005
+    second: ArcherMarkTarget_flight_5
+  - first:
+      213: 3000000000002006
+    second: ArcherMarkTarget_flight_6
+  - first:
+      213: 3000000000002007
+    second: ArcherMarkTarget_flight_7
+  - first:
+      213: 3000000000002008
+    second: ArcherMarkTarget_flight_8
+  - first:
+      213: 3000000000002009
+    second: ArcherMarkTarget_flight_9
+  - first:
+      213: 3000000000002010
+    second: ArcherMarkTarget_flight_10
+  - first:
+      213: 3000000000002011
+    second: ArcherMarkTarget_flight_11
+  - first:
+      213: 3000000000002100
+    second: ArcherFocus_self_0
+  - first:
+      213: 3000000000002101
+    second: ArcherFocus_self_1
+  - first:
+      213: 3000000000002102
+    second: ArcherFocus_self_2
+  - first:
+      213: 3000000000002103
+    second: ArcherFocus_self_3
+  - first:
+      213: 3000000000002104
+    second: ArcherFocus_self_4
+  - first:
+      213: 3000000000002105
+    second: ArcherFocus_self_5
+  - first:
+      213: 3000000000002106
+    second: ArcherFocus_self_6
+  - first:
+      213: 3000000000002107
+    second: ArcherFocus_self_7
+  - first:
+      213: 3000000000002108
+    second: ArcherFocus_self_8
+  - first:
+      213: 3000000000002109
+    second: ArcherFocus_self_9
+  - first:
+      213: 3000000000002110
+    second: ArcherFocus_self_10
+  - first:
+      213: 3000000000002111
+    second: ArcherFocus_self_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ArcherShoot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f4f5ef2b114f278f01a1d078cd589e
+      internalID: 3000000000000000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb27a338802f46b8925bf8e0fa48eda0
+      internalID: 3000000000000001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d08ab2c7a54edc804cf8b24b8359c5
+      internalID: 3000000000000002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1353d32a34a45439a80f78966ebf141
+      internalID: 3000000000000003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7abfa41c5549648dd789d7ac4dba6b
+      internalID: 3000000000000004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f842eb760164ebb9a2efaafc1230016
+      internalID: 3000000000000005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6997ee2ae14ba5a380f8d686b7faa9
+      internalID: 3000000000000006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5529d54756c84ebb8174803fdf81b617
+      internalID: 3000000000000007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3118ea8e669499b90158d7767de11ea
+      internalID: 3000000000000008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8313a71aa7844141aafbee34a7bad70e
+      internalID: 3000000000000009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575f45a051da4543a64d6a31849cdf35
+      internalID: 3000000000000010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1344
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78066d7d1374bab80872acb71119e9d
+      internalID: 3000000000000011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d41485655d475b9ebc103c9a0f7cca
+      internalID: 3000000000000100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555475f30b234d0c87c11548100a8f94
+      internalID: 3000000000000101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d99e6229b53477b8c6bf03cab2aac6f
+      internalID: 3000000000000102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4391a96c87a240fc8c56d994ab0ea1f8
+      internalID: 3000000000000103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d2cc265e514a409634afa75b830cef
+      internalID: 3000000000000104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64284b17edf648e39cf4b75672bb8eca
+      internalID: 3000000000000105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d4e3dcdffc4c328a5e5cdc58341cad
+      internalID: 3000000000000106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394614a2ceb94fc491abbc410a1ef36e
+      internalID: 3000000000000107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c326362b4634411bdbef1ceb3e9674e
+      internalID: 3000000000000108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3825254e324a78bee1e0f40edc2854
+      internalID: 3000000000000109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75619cd314af450e8ae628a7abe26f1e
+      internalID: 3000000000000110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherShoot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895c9bccce9d4273939575bf0b92cecb
+      internalID: 3000000000000111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e0db152dfb41da8c7316acfde2bf19
+      internalID: 3000000000000200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522feb57d84843f3a17f34daae764418
+      internalID: 3000000000000201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4f3cbc0161470cbe73519740a9fb97
+      internalID: 3000000000000202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4086018b2c64488c8478337937e347ec
+      internalID: 3000000000000203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8189540091b640c69fcac4b78c958edc
+      internalID: 3000000000000204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300bfb0771dc4eb1ba5c1e35d797fdc5
+      internalID: 3000000000000205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84fda175f95440d80ac773382f4930a
+      internalID: 3000000000000206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049ed1bd141540c1b577373f3d1e2851
+      internalID: 3000000000000207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b701444ff4942ccb6b192b74b48cdd0
+      internalID: 3000000000000208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d0c56e770f402ebd4fd55410cd817d
+      internalID: 3000000000000209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6090b99e43e24a2389e688607202e6b1
+      internalID: 3000000000000210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1216
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3356a4f6fa464a8a27718297c76979
+      internalID: 3000000000000211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2adde68665f4005b2951cdb3ce1628e
+      internalID: 3000000000000300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2106d395f47b4d0f9b26722f8d8a51c8
+      internalID: 3000000000000301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f501e78e0648178020b463cfccb6cb
+      internalID: 3000000000000302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50beae4ca8604ae9b94ae407b9584011
+      internalID: 3000000000000303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd45f98caa0a48939871527e9a2a45ef
+      internalID: 3000000000000304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cce0821b39c4239ab4d57c2c24b5c7d
+      internalID: 3000000000000305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54dffd7961244390b53b520ee5b0fdbf
+      internalID: 3000000000000306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherDoubleShot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1152
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ce7a28ece7453a810803da020ba834
+      internalID: 3000000000000307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe93836c5e2c435484f6b2eb52ba7abd
+      internalID: 3000000000000400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd716030e1674d7fb0c8f900a67b8347
+      internalID: 3000000000000401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104d3b022c8f445c91960a22f16f30d5
+      internalID: 3000000000000402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad2b657bd3d4250811813c174c97a6f
+      internalID: 3000000000000403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f904666fbb6e47df9ef64467a378acd5
+      internalID: 3000000000000404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b81de81f1864efea6e1c7ef549eb898
+      internalID: 3000000000000405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d410fb50554ab998b5ad3c80341b87
+      internalID: 3000000000000406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deee744d46854531bc3a6cd56743c400
+      internalID: 3000000000000407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734889be54964cc9927c677a2c2b4a06
+      internalID: 3000000000000408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9453a7bb0d904f0f89cbb90fc6d3c7bf
+      internalID: 3000000000000409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366b39006aff4d2d906fa0d3fbaf2685
+      internalID: 3000000000000410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344487b7473c435d98cea391fdfa3582
+      internalID: 3000000000000411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540cf7ca5f3a443c922a34b60e44b1c7
+      internalID: 3000000000000500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addf7d76422d403eb435a4f856e26da6
+      internalID: 3000000000000501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b813cdedb34f7c9d02932671a4392b
+      internalID: 3000000000000502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194a4e740ca341e18161e8f1cc0571d0
+      internalID: 3000000000000503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a0f567df4540398faa67be6c476223
+      internalID: 3000000000000504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e906cb4bef24fea9c205651fb3aa4ec
+      internalID: 3000000000000505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955115e2f0054056b31c12671f0e7407
+      internalID: 3000000000000506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa27fb1a05684dafb3407e705d4a5bd6
+      internalID: 3000000000000507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1a240e0e2b4d9a9f97a4dd1b824de1
+      internalID: 3000000000000508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae65fa1c5811460e875fb236e64f8d76
+      internalID: 3000000000000509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ce175f7cb841bbb807b81ae78af24f
+      internalID: 3000000000000510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocusedShot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17857d2c454d450092b7610cb3b0447a
+      internalID: 3000000000000511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754dd42ffcc34f618d73ea909c52e4c1
+      internalID: 3000000000000600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61053df8a9b41deb99217c9fc49ab3e
+      internalID: 3000000000000601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eaa4b38d9c741649bdd31983a274226
+      internalID: 3000000000000602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66238e28dd9436685dcec6bb516d488
+      internalID: 3000000000000603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fbb74bc3f4487a91e0d019c190fd1c
+      internalID: 3000000000000604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce0c4b6791a4efcad6b24cd3c4ebf66
+      internalID: 3000000000000605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7744b1283564cf2af3eeafa2c65231e
+      internalID: 3000000000000606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62532692aeae4d578be513138f0069e2
+      internalID: 3000000000000607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891b76869a00419eb1f13e2dcc8b87e9
+      internalID: 3000000000000608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f523c533f1450db61f527fa8bc8fd8
+      internalID: 3000000000000609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4dd2b85f1b4ca5a21f98885123c7a9
+      internalID: 3000000000000610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8ea9badf4b438a87989b1ef23f4b99
+      internalID: 3000000000000611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df6760e63f346e88be4b91ab38b67f6
+      internalID: 3000000000000700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb8f1450d0e41e3baef04f114c5b772
+      internalID: 3000000000000701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6af9e536d24365b7bec066f74ecbda
+      internalID: 3000000000000702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d326f6cfd843bcabb0f93f88dcd418
+      internalID: 3000000000000703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78d268aef6447389c9c1c538a737d8d
+      internalID: 3000000000000704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db85c9d2bb7455c820690b96f604cbb
+      internalID: 3000000000000705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0d73dab78444c887405da197be2bc6
+      internalID: 3000000000000706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d940bcc9666c4fefb75622bf9b26fc22
+      internalID: 3000000000000707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57bbb29e9a2e482fb56bb74253a6f910
+      internalID: 3000000000000708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2f301f197d4951a89f1c9758bc2df6
+      internalID: 3000000000000709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7b57f541814f35944a3870d59273b5
+      internalID: 3000000000000710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMultishot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 896
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8404c358a0b649cda09d855fa1d76c3d
+      internalID: 3000000000000711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8005ffd01c414f14a492a424432feecf
+      internalID: 3000000000000800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97494432efa24af89586d1e13594b481
+      internalID: 3000000000000801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7debb4a2ea4469980d0cbb43fd0d5f8
+      internalID: 3000000000000802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1e20d6cd7443f5bd18fdb72cd5a1e9
+      internalID: 3000000000000803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b3e513dcb0420cb2b1a2b90d62bb0e
+      internalID: 3000000000000804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760e4b6b2b50400086991fdb752b9c85
+      internalID: 3000000000000805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9eac975c4b4be3b5b17b4ba2acdcee
+      internalID: 3000000000000806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad49232b96c4d179b519e85a6529bb1
+      internalID: 3000000000000807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63345fd8e40546c793a5a07b4c51b5e6
+      internalID: 3000000000000808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267557e1a3a24e63b8cb2c81ff38e9f4
+      internalID: 3000000000000809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85da970627df47f6a5ed3ad1873d6687
+      internalID: 3000000000000810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 832
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dee02fa94d4c52b5babccf32b9ff40
+      internalID: 3000000000000811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ca9252ab12425a940eae88d037c349
+      internalID: 3000000000000900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75420445494046a184edfbbe4b2d186e
+      internalID: 3000000000000901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d046a38a65944ae9c47bfe5f84ba2cd
+      internalID: 3000000000000902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc680b490a741d892a81978000674e2
+      internalID: 3000000000000903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a54983c2044bdd9047738eb6e5e5c8
+      internalID: 3000000000000904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcce886fa67d4785a95216011e52e99a
+      internalID: 3000000000000905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a383e3127b406097527ba063e24ffb
+      internalID: 3000000000000906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7532ded8e6fe4c278aae4db2e37758b7
+      internalID: 3000000000000907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ff84c4e95748bc85831af6faa7b4f3
+      internalID: 3000000000000908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b4661044c847f89f1a7718b18f266d
+      internalID: 3000000000000909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1eaad9b06fb4c35ac84e7d0b868c06b
+      internalID: 3000000000000910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPiercingShot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 768
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5893a4de5ced47afa05ed46f396bbc8b
+      internalID: 3000000000000911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3108919cb6f7425f9404f6e3a4581a94
+      internalID: 3000000000001000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907ebc3df677495188a223e65d360c02
+      internalID: 3000000000001001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a7fecea16f4e00b8a2410865e9958e
+      internalID: 3000000000001002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e912f8ba114e8c980857a0f7f0508d
+      internalID: 3000000000001003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4440f5d80414c1db80613b9ff5946f3
+      internalID: 3000000000001004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd25c36f11d34267b2e61fd32fdc69c6
+      internalID: 3000000000001005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b5e8330e2a4a9988ed81c41ec541a8
+      internalID: 3000000000001006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817539ca392d438aadcf77a0a0fd77a6
+      internalID: 3000000000001007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5b2f0b627a47f1beac15674fdfe6fc
+      internalID: 3000000000001008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287aa47265c14866bb06e91dbd0f5c1d
+      internalID: 3000000000001009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c023cf9abb0649d189738c00fd845705
+      internalID: 3000000000001010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 704
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f577a12c4a48473ba99329b77631a29b
+      internalID: 3000000000001011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8339699ddf94ce188d760e6048bbbd3
+      internalID: 3000000000001100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66ecb7c2a9e41c1a81432b6d5f54c3e
+      internalID: 3000000000001101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50cbed821fe4649bf799dcd8acfdf53
+      internalID: 3000000000001102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5053936aa641738ca283bb23b71154
+      internalID: 3000000000001103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3301c8815c4a5a8820214deebb4b3f
+      internalID: 3000000000001104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e8c8c94e594ddb86db11c72a63cf4e
+      internalID: 3000000000001105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93634755a97b430ab15a41a2adc1ec63
+      internalID: 3000000000001106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765c8c3a1f694e96910ff94c1d1f8085
+      internalID: 3000000000001107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c117eb1db24b1bb98646092773a482
+      internalID: 3000000000001108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a361f385fc64e68bc727b1fd1a88d38
+      internalID: 3000000000001109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afca09e8b4f64ca1b3527a8bb550b487
+      internalID: 3000000000001110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherPinningShot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 640
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1529804f663b4a60b5314c4b62547eb8
+      internalID: 3000000000001111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb637ea357564f628e699c2451b9c1a1
+      internalID: 3000000000001200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5c518abb534380a492cfeb01b19010
+      internalID: 3000000000001201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60feae630664f6485e00dd3d07514e9
+      internalID: 3000000000001202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9761694102b748208608da0fffacc2ce
+      internalID: 3000000000001203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0168da7b3e5460790847492627c7e02
+      internalID: 3000000000001204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223373894bb44e6ca17538d195fce2e6
+      internalID: 3000000000001205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb54e61fb5b4347a2dfae7b1ece1ef5
+      internalID: 3000000000001206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe86d592b7764b3fa5fd70f290e25ffe
+      internalID: 3000000000001207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b4057899564773b0d01912d0925829
+      internalID: 3000000000001208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a2684bad1247b7b6f5cc51870e6fdd
+      internalID: 3000000000001209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c39a8b96b9540c2bba733dd201325a3
+      internalID: 3000000000001210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 576
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb8c5557a734b3781ab74c7c9a1c672
+      internalID: 3000000000001211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173bfec4862a4009a7b70f9a409fbaca
+      internalID: 3000000000001300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a87b92ca1f412392c7f119dbae88e7
+      internalID: 3000000000001301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17c855e0e7e4416a402ebfbe5861f30
+      internalID: 3000000000001302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18499b00fa734524bfcbc607ea5aaa2b
+      internalID: 3000000000001303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4335114af7a47e688ac15482ccc879d
+      internalID: 3000000000001304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81242f9432b641c18e4813d44a7a5ebc
+      internalID: 3000000000001305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cf3077e4ab47f5ac0bd2d89d3ea3a8
+      internalID: 3000000000001306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff73ad95383d4c93bd863139a0cbbc47
+      internalID: 3000000000001307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0faeecc78e94d7a95ac6d671ff4f251
+      internalID: 3000000000001308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed70a6e86c6649f98f08714cf387ea44
+      internalID: 3000000000001309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbec39afba3d454b82538e8248c5e526
+      internalID: 3000000000001310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRepellingShot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a9c6f47c024dfeb6cc2b63491b8eba
+      internalID: 3000000000001311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46978657f725462bba6dc9064ab36f51
+      internalID: 3000000000001400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef09082eefa4fa484f15e6ea9ed1076
+      internalID: 3000000000001401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac71d1402f24f69a668d84839cdbf1b
+      internalID: 3000000000001402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff327d5186a4606995f2ad880d19033
+      internalID: 3000000000001403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28dd6b3c83d943a5aab73178817a56d9
+      internalID: 3000000000001404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d31598abae41efac0ad5aa82397d66
+      internalID: 3000000000001405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4366b8fb1e945b694a21cc05f11f692
+      internalID: 3000000000001406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db67150e0824904923aba4287cd8c63
+      internalID: 3000000000001407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1305e300bf4fb7aeb97f7b088062e5
+      internalID: 3000000000001408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c6657635604cc39b08c9c1cfcf6e26
+      internalID: 3000000000001409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f2476284c24790bda3ed652549f1d7
+      internalID: 3000000000001410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64980e77047d4c4e806cf23342b7f19d
+      internalID: 3000000000001411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26970794ef974e1aab61cf2dc3e1656c
+      internalID: 3000000000001500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2884945c5f64edf8e3ffdd7202ed6ee
+      internalID: 3000000000001501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da14d18d0e0c4ce7b5c4b2a294ce0351
+      internalID: 3000000000001502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d99e457cb5b4bfd9a0250a2d3802651
+      internalID: 3000000000001503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902ad37807ee4f1c9942084cbe63257d
+      internalID: 3000000000001504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264ea4656e13445abfc117bcaaf7c032
+      internalID: 3000000000001505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4389f381d42b4ea08e532eb8d3eb613f
+      internalID: 3000000000001506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480da66167234b42b320ce72b1e9dd05
+      internalID: 3000000000001507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b20458f988d42eca12d78fe8397540a
+      internalID: 3000000000001508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cda1b621384071b3178436e38726d7
+      internalID: 3000000000001509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414f208e8098416db3e87e646b9c2355
+      internalID: 3000000000001510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherRetreatingShot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edb0c7be6f94b28a54a4d2f77d1ea30
+      internalID: 3000000000001511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c0fd9896114473afe2f37e9c8ea6d1
+      internalID: 3000000000001600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3643740bbfcf429d984307b098597b89
+      internalID: 3000000000001601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc400023bb26477fb89531397ba46bc3
+      internalID: 3000000000001602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d216017e4f2c4b2eadfb5d601d06140c
+      internalID: 3000000000001603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94136768cda74681af19be3659f19139
+      internalID: 3000000000001604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5acb8c5a5b44f0b88defde337dccda4
+      internalID: 3000000000001605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12177be5ffa402da34c8e6ea811d5b3
+      internalID: 3000000000001606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a929ee0e7dca4d98ae6e852bc77a62f0
+      internalID: 3000000000001607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a185376c43194b4480b8cb5f498b0f09
+      internalID: 3000000000001608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89916b88499c4a53beea06e3c6242c88
+      internalID: 3000000000001609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9cbe0329a94ee891498d19fed824ae
+      internalID: 3000000000001610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489b1a1b2d4344eb9864d5556e6d9cdf
+      internalID: 3000000000001611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9ca981604d4dc98840edbbd8ee52fe
+      internalID: 3000000000001700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef917faca8c4bdaa27ca68528b94d30
+      internalID: 3000000000001701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c258667ad349d5a51a1afd39aac8a5
+      internalID: 3000000000001702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbb2bb0e35d404880e6e56009b7bddc
+      internalID: 3000000000001703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d808d2f3cc472e8d524fdb0bc1b2e2
+      internalID: 3000000000001704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7f903d7d3d4a03908d4d27a2f4ce91
+      internalID: 3000000000001705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4a91daa2f84f9997081588c5d9f3dd
+      internalID: 3000000000001706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de96b61963734144ac745fb7c6b2524b
+      internalID: 3000000000001707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33990b772f304f9280052eb06165118e
+      internalID: 3000000000001708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078b3f7712e94c7bb7b353eb0bd58b8a
+      internalID: 3000000000001709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf96894f61a545bbb71aa8a74f79665b
+      internalID: 3000000000001710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherScatterShot_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329c243e0109425eb0bf08cc74d62dbd
+      internalID: 3000000000001711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3fc940bb5148c0a254f9410fb8dba6
+      internalID: 3000000000001800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab2fd8b1801479d948e7124a0e6a68f
+      internalID: 3000000000001801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38ad63782a946329bbbe7c2e69aaa5c
+      internalID: 3000000000001802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284d8093cdca4251ba9b41b40faf1ca1
+      internalID: 3000000000001803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899d56c50ac24377b5b2fe04e86c5843
+      internalID: 3000000000001804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3df6fec8fd4c3da88562c16cacf830
+      internalID: 3000000000001805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac9df6d720c449d83ac9ab6393d728c
+      internalID: 3000000000001806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0207f05ebd014e56a65c7905051a4f37
+      internalID: 3000000000001807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdb077aee2b49f89f0fc95400640da3
+      internalID: 3000000000001808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a69ba49c0284ec2891fb05b1e379c80
+      internalID: 3000000000001809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5685e298d8cc4033adf39a072766ad01
+      internalID: 3000000000001810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8492444c8b4d54bc36554836251231
+      internalID: 3000000000001811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faca9a2ab6d45029e7d8209af657789
+      internalID: 3000000000001900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b439e926d47d4c069dbbca0140148d33
+      internalID: 3000000000001901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765f7332d9a74798a8a7243f24b1c62c
+      internalID: 3000000000001902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f62fe2703c3406f9ff7e24e4188f62f
+      internalID: 3000000000001903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c76660acfc34f228fe5fe24f1ea7ebb
+      internalID: 3000000000001904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953f3b8f07a046c7b3b9124c4d9b1253
+      internalID: 3000000000001905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549d78c1e16f4d689c5a8f0fd0dc6941
+      internalID: 3000000000001906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3446764ec44f42b8d8f617b65acc94
+      internalID: 3000000000001907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1645e8ef7cc04ff8bf7d76e53391d91d
+      internalID: 3000000000001908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa53c9c6403940c8bf00244b2218e922
+      internalID: 3000000000001909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c071af08205406d8972e407a77bf7ff
+      internalID: 3000000000001910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherStormVolley_impact_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b5c6ceedfb46b0855ccac17a9d320d
+      internalID: 3000000000001911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaeb86d6c3c405e8bc1c004e82ed66b
+      internalID: 3000000000002000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140b5086da2943c497ca2416d106f9d9
+      internalID: 3000000000002001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1af9a2c95504a6cb0117551d0424e6e
+      internalID: 3000000000002002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10ff3a1302a4d6e917c1735c28c368d
+      internalID: 3000000000002003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0c5207680e418e8e0ae46ead809694
+      internalID: 3000000000002004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4807466523a64d18ac8132b2a740aa25
+      internalID: 3000000000002005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bec67ac71348909ba494d981d45ea8
+      internalID: 3000000000002006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35df6da9d53f4297adedd0d0ccd433ec
+      internalID: 3000000000002007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45a9ca78e2f44cc92a79ccd5d9ae864
+      internalID: 3000000000002008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d31d4559fee4a4d8afd69e30d45c63c
+      internalID: 3000000000002009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea2dd327c27455bb2ae3a817132bafd
+      internalID: 3000000000002010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherMarkTarget_flight_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07863b6de8c4b2984b697de1712beeb
+      internalID: 3000000000002011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa22323711bc4e7fb638e591ff1fbb47
+      internalID: 3000000000002100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0843e4e10d24ed9b7ba121ef8c60ebb
+      internalID: 3000000000002101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a4acda2fcc426f968a64a3eb6bf313
+      internalID: 3000000000002102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7ac709ce684ab8a0d11762065f6d78
+      internalID: 3000000000002103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c89f469ff0f436aa847a58a3c1ea270
+      internalID: 3000000000002104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb4e1a65f0a493c8f5645c19f889784
+      internalID: 3000000000002105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535af2cb2a754335b10df1fadc2e5e1d
+      internalID: 3000000000002106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6134711dd12445da964296c9858582d8
+      internalID: 3000000000002107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf817cee13c441fb2a0b8778842a5e8
+      internalID: 3000000000002108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d3f36b8f634870ab3b035c3337b4c6
+      internalID: 3000000000002109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a335cb24fe4566bdae98c606923b4f
+      internalID: 3000000000002110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArcherFocus_self_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abd2e2a11e54cdd82c0ec3156861678
+      internalID: 3000000000002111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f4b2e19d7f1a080461ee9b7189f1677e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ArcherShoot_flight_0: 3000000000000000
+      ArcherShoot_flight_1: 3000000000000001
+      ArcherShoot_flight_2: 3000000000000002
+      ArcherShoot_flight_3: 3000000000000003
+      ArcherShoot_flight_4: 3000000000000004
+      ArcherShoot_flight_5: 3000000000000005
+      ArcherShoot_flight_6: 3000000000000006
+      ArcherShoot_flight_7: 3000000000000007
+      ArcherShoot_flight_8: 3000000000000008
+      ArcherShoot_flight_9: 3000000000000009
+      ArcherShoot_flight_10: 3000000000000010
+      ArcherShoot_flight_11: 3000000000000011
+      ArcherShoot_impact_0: 3000000000000100
+      ArcherShoot_impact_1: 3000000000000101
+      ArcherShoot_impact_2: 3000000000000102
+      ArcherShoot_impact_3: 3000000000000103
+      ArcherShoot_impact_4: 3000000000000104
+      ArcherShoot_impact_5: 3000000000000105
+      ArcherShoot_impact_6: 3000000000000106
+      ArcherShoot_impact_7: 3000000000000107
+      ArcherShoot_impact_8: 3000000000000108
+      ArcherShoot_impact_9: 3000000000000109
+      ArcherShoot_impact_10: 3000000000000110
+      ArcherShoot_impact_11: 3000000000000111
+      ArcherDoubleShot_flight_0: 3000000000000200
+      ArcherDoubleShot_flight_1: 3000000000000201
+      ArcherDoubleShot_flight_2: 3000000000000202
+      ArcherDoubleShot_flight_3: 3000000000000203
+      ArcherDoubleShot_flight_4: 3000000000000204
+      ArcherDoubleShot_flight_5: 3000000000000205
+      ArcherDoubleShot_flight_6: 3000000000000206
+      ArcherDoubleShot_flight_7: 3000000000000207
+      ArcherDoubleShot_flight_8: 3000000000000208
+      ArcherDoubleShot_flight_9: 3000000000000209
+      ArcherDoubleShot_flight_10: 3000000000000210
+      ArcherDoubleShot_flight_11: 3000000000000211
+      ArcherDoubleShot_impact_0: 3000000000000300
+      ArcherDoubleShot_impact_1: 3000000000000301
+      ArcherDoubleShot_impact_2: 3000000000000302
+      ArcherDoubleShot_impact_3: 3000000000000303
+      ArcherDoubleShot_impact_4: 3000000000000304
+      ArcherDoubleShot_impact_5: 3000000000000305
+      ArcherDoubleShot_impact_6: 3000000000000306
+      ArcherDoubleShot_impact_7: 3000000000000307
+      ArcherFocusedShot_flight_0: 3000000000000400
+      ArcherFocusedShot_flight_1: 3000000000000401
+      ArcherFocusedShot_flight_2: 3000000000000402
+      ArcherFocusedShot_flight_3: 3000000000000403
+      ArcherFocusedShot_flight_4: 3000000000000404
+      ArcherFocusedShot_flight_5: 3000000000000405
+      ArcherFocusedShot_flight_6: 3000000000000406
+      ArcherFocusedShot_flight_7: 3000000000000407
+      ArcherFocusedShot_flight_8: 3000000000000408
+      ArcherFocusedShot_flight_9: 3000000000000409
+      ArcherFocusedShot_flight_10: 3000000000000410
+      ArcherFocusedShot_flight_11: 3000000000000411
+      ArcherFocusedShot_impact_0: 3000000000000500
+      ArcherFocusedShot_impact_1: 3000000000000501
+      ArcherFocusedShot_impact_2: 3000000000000502
+      ArcherFocusedShot_impact_3: 3000000000000503
+      ArcherFocusedShot_impact_4: 3000000000000504
+      ArcherFocusedShot_impact_5: 3000000000000505
+      ArcherFocusedShot_impact_6: 3000000000000506
+      ArcherFocusedShot_impact_7: 3000000000000507
+      ArcherFocusedShot_impact_8: 3000000000000508
+      ArcherFocusedShot_impact_9: 3000000000000509
+      ArcherFocusedShot_impact_10: 3000000000000510
+      ArcherFocusedShot_impact_11: 3000000000000511
+      ArcherMultishot_flight_0: 3000000000000600
+      ArcherMultishot_flight_1: 3000000000000601
+      ArcherMultishot_flight_2: 3000000000000602
+      ArcherMultishot_flight_3: 3000000000000603
+      ArcherMultishot_flight_4: 3000000000000604
+      ArcherMultishot_flight_5: 3000000000000605
+      ArcherMultishot_flight_6: 3000000000000606
+      ArcherMultishot_flight_7: 3000000000000607
+      ArcherMultishot_flight_8: 3000000000000608
+      ArcherMultishot_flight_9: 3000000000000609
+      ArcherMultishot_flight_10: 3000000000000610
+      ArcherMultishot_flight_11: 3000000000000611
+      ArcherMultishot_impact_0: 3000000000000700
+      ArcherMultishot_impact_1: 3000000000000701
+      ArcherMultishot_impact_2: 3000000000000702
+      ArcherMultishot_impact_3: 3000000000000703
+      ArcherMultishot_impact_4: 3000000000000704
+      ArcherMultishot_impact_5: 3000000000000705
+      ArcherMultishot_impact_6: 3000000000000706
+      ArcherMultishot_impact_7: 3000000000000707
+      ArcherMultishot_impact_8: 3000000000000708
+      ArcherMultishot_impact_9: 3000000000000709
+      ArcherMultishot_impact_10: 3000000000000710
+      ArcherMultishot_impact_11: 3000000000000711
+      ArcherPiercingShot_flight_0: 3000000000000800
+      ArcherPiercingShot_flight_1: 3000000000000801
+      ArcherPiercingShot_flight_2: 3000000000000802
+      ArcherPiercingShot_flight_3: 3000000000000803
+      ArcherPiercingShot_flight_4: 3000000000000804
+      ArcherPiercingShot_flight_5: 3000000000000805
+      ArcherPiercingShot_flight_6: 3000000000000806
+      ArcherPiercingShot_flight_7: 3000000000000807
+      ArcherPiercingShot_flight_8: 3000000000000808
+      ArcherPiercingShot_flight_9: 3000000000000809
+      ArcherPiercingShot_flight_10: 3000000000000810
+      ArcherPiercingShot_flight_11: 3000000000000811
+      ArcherPiercingShot_impact_0: 3000000000000900
+      ArcherPiercingShot_impact_1: 3000000000000901
+      ArcherPiercingShot_impact_2: 3000000000000902
+      ArcherPiercingShot_impact_3: 3000000000000903
+      ArcherPiercingShot_impact_4: 3000000000000904
+      ArcherPiercingShot_impact_5: 3000000000000905
+      ArcherPiercingShot_impact_6: 3000000000000906
+      ArcherPiercingShot_impact_7: 3000000000000907
+      ArcherPiercingShot_impact_8: 3000000000000908
+      ArcherPiercingShot_impact_9: 3000000000000909
+      ArcherPiercingShot_impact_10: 3000000000000910
+      ArcherPiercingShot_impact_11: 3000000000000911
+      ArcherPinningShot_flight_0: 3000000000001000
+      ArcherPinningShot_flight_1: 3000000000001001
+      ArcherPinningShot_flight_2: 3000000000001002
+      ArcherPinningShot_flight_3: 3000000000001003
+      ArcherPinningShot_flight_4: 3000000000001004
+      ArcherPinningShot_flight_5: 3000000000001005
+      ArcherPinningShot_flight_6: 3000000000001006
+      ArcherPinningShot_flight_7: 3000000000001007
+      ArcherPinningShot_flight_8: 3000000000001008
+      ArcherPinningShot_flight_9: 3000000000001009
+      ArcherPinningShot_flight_10: 3000000000001010
+      ArcherPinningShot_flight_11: 3000000000001011
+      ArcherPinningShot_impact_0: 3000000000001100
+      ArcherPinningShot_impact_1: 3000000000001101
+      ArcherPinningShot_impact_2: 3000000000001102
+      ArcherPinningShot_impact_3: 3000000000001103
+      ArcherPinningShot_impact_4: 3000000000001104
+      ArcherPinningShot_impact_5: 3000000000001105
+      ArcherPinningShot_impact_6: 3000000000001106
+      ArcherPinningShot_impact_7: 3000000000001107
+      ArcherPinningShot_impact_8: 3000000000001108
+      ArcherPinningShot_impact_9: 3000000000001109
+      ArcherPinningShot_impact_10: 3000000000001110
+      ArcherPinningShot_impact_11: 3000000000001111
+      ArcherRepellingShot_flight_0: 3000000000001200
+      ArcherRepellingShot_flight_1: 3000000000001201
+      ArcherRepellingShot_flight_2: 3000000000001202
+      ArcherRepellingShot_flight_3: 3000000000001203
+      ArcherRepellingShot_flight_4: 3000000000001204
+      ArcherRepellingShot_flight_5: 3000000000001205
+      ArcherRepellingShot_flight_6: 3000000000001206
+      ArcherRepellingShot_flight_7: 3000000000001207
+      ArcherRepellingShot_flight_8: 3000000000001208
+      ArcherRepellingShot_flight_9: 3000000000001209
+      ArcherRepellingShot_flight_10: 3000000000001210
+      ArcherRepellingShot_flight_11: 3000000000001211
+      ArcherRepellingShot_impact_0: 3000000000001300
+      ArcherRepellingShot_impact_1: 3000000000001301
+      ArcherRepellingShot_impact_2: 3000000000001302
+      ArcherRepellingShot_impact_3: 3000000000001303
+      ArcherRepellingShot_impact_4: 3000000000001304
+      ArcherRepellingShot_impact_5: 3000000000001305
+      ArcherRepellingShot_impact_6: 3000000000001306
+      ArcherRepellingShot_impact_7: 3000000000001307
+      ArcherRepellingShot_impact_8: 3000000000001308
+      ArcherRepellingShot_impact_9: 3000000000001309
+      ArcherRepellingShot_impact_10: 3000000000001310
+      ArcherRepellingShot_impact_11: 3000000000001311
+      ArcherRetreatingShot_flight_0: 3000000000001400
+      ArcherRetreatingShot_flight_1: 3000000000001401
+      ArcherRetreatingShot_flight_2: 3000000000001402
+      ArcherRetreatingShot_flight_3: 3000000000001403
+      ArcherRetreatingShot_flight_4: 3000000000001404
+      ArcherRetreatingShot_flight_5: 3000000000001405
+      ArcherRetreatingShot_flight_6: 3000000000001406
+      ArcherRetreatingShot_flight_7: 3000000000001407
+      ArcherRetreatingShot_flight_8: 3000000000001408
+      ArcherRetreatingShot_flight_9: 3000000000001409
+      ArcherRetreatingShot_flight_10: 3000000000001410
+      ArcherRetreatingShot_flight_11: 3000000000001411
+      ArcherRetreatingShot_impact_0: 3000000000001500
+      ArcherRetreatingShot_impact_1: 3000000000001501
+      ArcherRetreatingShot_impact_2: 3000000000001502
+      ArcherRetreatingShot_impact_3: 3000000000001503
+      ArcherRetreatingShot_impact_4: 3000000000001504
+      ArcherRetreatingShot_impact_5: 3000000000001505
+      ArcherRetreatingShot_impact_6: 3000000000001506
+      ArcherRetreatingShot_impact_7: 3000000000001507
+      ArcherRetreatingShot_impact_8: 3000000000001508
+      ArcherRetreatingShot_impact_9: 3000000000001509
+      ArcherRetreatingShot_impact_10: 3000000000001510
+      ArcherRetreatingShot_impact_11: 3000000000001511
+      ArcherScatterShot_flight_0: 3000000000001600
+      ArcherScatterShot_flight_1: 3000000000001601
+      ArcherScatterShot_flight_2: 3000000000001602
+      ArcherScatterShot_flight_3: 3000000000001603
+      ArcherScatterShot_flight_4: 3000000000001604
+      ArcherScatterShot_flight_5: 3000000000001605
+      ArcherScatterShot_flight_6: 3000000000001606
+      ArcherScatterShot_flight_7: 3000000000001607
+      ArcherScatterShot_flight_8: 3000000000001608
+      ArcherScatterShot_flight_9: 3000000000001609
+      ArcherScatterShot_flight_10: 3000000000001610
+      ArcherScatterShot_flight_11: 3000000000001611
+      ArcherScatterShot_impact_0: 3000000000001700
+      ArcherScatterShot_impact_1: 3000000000001701
+      ArcherScatterShot_impact_2: 3000000000001702
+      ArcherScatterShot_impact_3: 3000000000001703
+      ArcherScatterShot_impact_4: 3000000000001704
+      ArcherScatterShot_impact_5: 3000000000001705
+      ArcherScatterShot_impact_6: 3000000000001706
+      ArcherScatterShot_impact_7: 3000000000001707
+      ArcherScatterShot_impact_8: 3000000000001708
+      ArcherScatterShot_impact_9: 3000000000001709
+      ArcherScatterShot_impact_10: 3000000000001710
+      ArcherScatterShot_impact_11: 3000000000001711
+      ArcherStormVolley_flight_0: 3000000000001800
+      ArcherStormVolley_flight_1: 3000000000001801
+      ArcherStormVolley_flight_2: 3000000000001802
+      ArcherStormVolley_flight_3: 3000000000001803
+      ArcherStormVolley_flight_4: 3000000000001804
+      ArcherStormVolley_flight_5: 3000000000001805
+      ArcherStormVolley_flight_6: 3000000000001806
+      ArcherStormVolley_flight_7: 3000000000001807
+      ArcherStormVolley_flight_8: 3000000000001808
+      ArcherStormVolley_flight_9: 3000000000001809
+      ArcherStormVolley_flight_10: 3000000000001810
+      ArcherStormVolley_flight_11: 3000000000001811
+      ArcherStormVolley_impact_0: 3000000000001900
+      ArcherStormVolley_impact_1: 3000000000001901
+      ArcherStormVolley_impact_2: 3000000000001902
+      ArcherStormVolley_impact_3: 3000000000001903
+      ArcherStormVolley_impact_4: 3000000000001904
+      ArcherStormVolley_impact_5: 3000000000001905
+      ArcherStormVolley_impact_6: 3000000000001906
+      ArcherStormVolley_impact_7: 3000000000001907
+      ArcherStormVolley_impact_8: 3000000000001908
+      ArcherStormVolley_impact_9: 3000000000001909
+      ArcherStormVolley_impact_10: 3000000000001910
+      ArcherStormVolley_impact_11: 3000000000001911
+      ArcherMarkTarget_flight_0: 3000000000002000
+      ArcherMarkTarget_flight_1: 3000000000002001
+      ArcherMarkTarget_flight_2: 3000000000002002
+      ArcherMarkTarget_flight_3: 3000000000002003
+      ArcherMarkTarget_flight_4: 3000000000002004
+      ArcherMarkTarget_flight_5: 3000000000002005
+      ArcherMarkTarget_flight_6: 3000000000002006
+      ArcherMarkTarget_flight_7: 3000000000002007
+      ArcherMarkTarget_flight_8: 3000000000002008
+      ArcherMarkTarget_flight_9: 3000000000002009
+      ArcherMarkTarget_flight_10: 3000000000002010
+      ArcherMarkTarget_flight_11: 3000000000002011
+      ArcherFocus_self_0: 3000000000002100
+      ArcherFocus_self_1: 3000000000002101
+      ArcherFocus_self_2: 3000000000002102
+      ArcherFocus_self_3: 3000000000002103
+      ArcherFocus_self_4: 3000000000002104
+      ArcherFocus_self_5: 3000000000002105
+      ArcherFocus_self_6: 3000000000002106
+      ArcherFocus_self_7: 3000000000002107
+      ArcherFocus_self_8: 3000000000002108
+      ArcherFocus_self_9: 3000000000002109
+      ArcherFocus_self_10: 3000000000002110
+      ArcherFocus_self_11: 3000000000002111
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36b904c280494cc3b6d650b117a384ee, type: 3}
+  m_Name: BowsAndArrows_R1C5
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  displayName: "\uC544\uB2E4\uB9CC\uD0C0\uC774\uD2B8 \uC0AC\uB0E5 \uD65C"
+  icon: {fileID: -3889459459071485639, guid: 6ad89ec5f21740141a9bfdd61e692bc1, type: 3}
+  description: "\uC544\uB2E4\uB9CC\uD0C0\uC774\uD2B8 \uC7AC\uC9C8\uC758 \uC0AC\uB0E5 \uD65C. \uAD81\uC218 \uC2A4\uD0AC\uC5D0 \uC4F8 \uC218 \uC788\uB294 \uD65C."
+  category: 1
+  maxStack: 1
+  equipment: {fileID: 11400000, guid: 0eea2e28888897743b34c951bf6d19c4, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  recoveryTotalHp: 0
+  recoveryTotalMp: 0
+  recoveryTurns: 0
