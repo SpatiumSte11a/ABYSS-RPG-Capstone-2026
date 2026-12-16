@@ -58,7 +58,6 @@ ABYSS RPG는 Unity 엔진을 기반으로 개발한 2D 탑다운 턴제 던전 R
 
 <img width="640" height="360" alt="1" src="https://github.com/user-attachments/assets/6fb2d5fa-e51a-433a-8286-da4fe0d92f9d" />
 
-
 ### 4.2 절차적 던전 생성 (Procedural Dungeon Generation)
 
 방과 복도를 기반으로 던전의 구조를 생성하며, 다양한 방 프리셋과 분기 구조를 활용하여 탐험의 다양성을 제공합니다.
@@ -82,7 +81,7 @@ ABYSS RPG는 Unity 엔진을 기반으로 개발한 2D 탑다운 턴제 던전 R
 - 스킬 재사용 대기시간 및 마나 관리
 - 몬스터별 특수 공격 및 보스 패턴
 
-[Скриншот боя с монстрами]
+<img width="640" height="360" alt="2" src="https://github.com/user-attachments/assets/8210a86f-8fa1-4ce7-9cab-d5d631eece7d" />
 
 ### 4.4 몬스터 인공지능 (Monster AI)
 
@@ -103,8 +102,6 @@ Fog of War와 Line of Sight 시스템을 활용하여 플레이어의 시야 범
 
 벽과 장애물을 고려한 시야 판정을 통해 던전 탐험과 전투에서 위치 선정의 중요성을 높였습니다.
 
-[Скриншот Fog of War и Line of Sight]
-
 ### 4.6 성장 및 스킬 트리 (Progression & Skill Tree)
 
 플레이어는 전투와 탐험을 통해 경험치를 획득하고, 레벨 상승에 따라 캐릭터의 능력치와 스킬을 강화할 수 있습니다.
@@ -115,7 +112,9 @@ Fog of War와 Line of Sight 시스템을 활용하여 플레이어의 시야 범
 - 액티브 및 패시브 스킬
 - 캐릭터 육성 및 전투 방식 선택
 
-[Скриншот дерева навыков]
+<img width="720" height="406" alt="Skill_Tree_PowerPoint" src="https://github.com/user-attachments/assets/c95eb428-d122-480d-800d-d901b698149e" />
+
+<img width="2980" height="3842" alt="ABYSS_SkillTrees_KR_3x2_HQ" src="https://github.com/user-attachments/assets/affd5c44-8f18-4dd3-b3b2-ee2711daa3e7" />
 
 ### 4.7 아이템 및 장비 시스템 (Item & Equipment System)
 
@@ -128,8 +127,6 @@ Fog of War와 Line of Sight 시스템을 활용하여 플레이어의 시야 범
 - 장비 강화 및 재련
 - 골드 및 상점 시스템
 
-[Скриншот инвентаря и экипировки]
-
 ### 4.8 NPC 및 퀘스트 시스템 (NPC & Quest System)
 
 NPC와의 상호작용을 통해 게임 세계에 대한 정보를 얻고, 퀘스트를 수행하여 보상을 획득할 수 있습니다.
@@ -139,8 +136,6 @@ NPC와의 상호작용을 통해 게임 세계에 대한 정보를 얻고, 퀘�
 - 퀘스트 보상
 - 상점 및 마을 시스템
 - 튜토리얼 및 게임 진행 안내
-
-[Скриншот NPC или диалогового окна]
 
 ## 5. 던전 환경 (Dungeon Environments)
 
@@ -155,8 +150,6 @@ ABYSS RPG는 서로 다른 테마와 몬스터를 가진 다섯 가지 던전 �
 | Desert Dungeon | Desert Monsters & Dragon |
 
 각 던전은 고유한 환경, 몬스터 구성 및 보스 전투를 통해 서로 다른 전투 경험을 제공합니다.
-
-[Скриншоты различных подземелий и боссов]
 
 ## 6. 기술 스택 (Technology Stack)
 
